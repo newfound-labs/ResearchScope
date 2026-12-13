@@ -156,5 +156,7 @@ class Deduplicator:
                 existing = result[best_match]
                 if _completeness(result[i]) > _completeness(existing):
                     result[best_match] = _merge(result[i], existing)
+                else:
+                    _merge(existing, result[i])
 
         return [result[i] for i in kept]
