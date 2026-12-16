@@ -1,30 +1,6 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "top_papers": [
-    {
-      "id": "arxiv:2606.19874",
-      "title": "MMD-SLAM: Structure-Enhanced Multi-Meta Gaussian Distribution-Guided Visual SLAM",
-      "authors": [
-        "Fan Zhu",
-        "Ziyu Chen",
-        "Peichen Liu"
-      ],
-      "venue": "arXiv",
-      "year": 2026,
-      "tags": [
-        "3D Vision",
-        "Robotics",
-        "Computer Vision"
-      ],
-      "paper_score": 4.48,
-      "read_first_score": 5.61,
-      "content_potential_score": 1.0,
-      "difficulty_level": "L2",
-      "why_it_matters": "MMD-SLAM: Structure-Enhanced Multi-Meta Gaussian Distribution-Guided Visual SLAM advances machine perception, enabling better visual understanding in real-world applications.",
-      "one_line_takeaway": "3D Gaussian Splatting (3DGS) has significantly boosted novel view synthesis and high-fidelity scene reconstruction,…",
-      "content_hook": "A new paper that could change how we think about 3D Vision.",
-      "paper_url": "https://arxiv.org/abs/2606.19874"
-    },
     {
       "id": "arxiv:2606.22692",
       "title": "VISTA Architect: A graph database-oriented health AI system demonstrated in multidisciplinary tumor boards",
@@ -120,15 +96,40 @@
       "one_line_takeaway": "We propose Weight-Harness Alternating LEarning (WHALE), a simple recipe that alternates two phases: updating the model…",
       "content_hook": "A new paper that could change how we think about Reasoning.",
       "paper_url": "https://arxiv.org/abs/2609.00196"
+    },
+    {
+      "id": "arxiv:2609.38147",
+      "title": "Thinking Before Thinking: Scaling Agentic Inference Through Meta-Reasoning",
+      "authors": [
+        "Paras Dahal",
+        "Anton Bakhtin",
+        "Taco Cohen"
+      ],
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "Reasoning",
+        "AI Agents",
+        "Code Generation",
+        "Evaluation"
+      ],
+      "paper_score": 3.92,
+      "read_first_score": 5.12,
+      "content_potential_score": 0.0,
+      "difficulty_level": "L4",
+      "why_it_matters": "Thinking Before Thinking: Scaling Agentic Inference Through Meta-Reasoning represents a meaningful contribution to its field and opens new research directions.",
+      "one_line_takeaway": "We introduce agentic meta-reasoning, an inference-time harness that makes these choices an explicit and structured…",
+      "content_hook": "A new paper that could change how we think about Reasoning.",
+      "paper_url": "https://arxiv.org/abs/2609.38147"
     }
   ],
   "underrated_paper": {
-    "id": "arxiv:2606.19874",
-    "title": "MMD-SLAM: Structure-Enhanced Multi-Meta Gaussian Distribution-Guided Visual SLAM",
-    "paper_score": 4.48,
+    "id": "arxiv:2606.22692",
+    "title": "VISTA Architect: A graph database-oriented health AI system demonstrated in multidisciplinary tumor boards",
+    "paper_score": 4.2,
     "citations": 0,
     "reason": "Strong paper score with low citation count — possibly underexposed.",
-    "paper_url": "https://arxiv.org/abs/2606.19874"
+    "paper_url": "https://arxiv.org/abs/2606.22692"
   },
   "breakout_author": {
     "author_id": "wenxing_chen",
@@ -136,9 +137,9 @@
     "momentum_score": 7.03,
     "paper_count": 7,
     "topics": [
-      "Seawater",
-      "Catalysis",
-      "Ion"
+      "Ion",
+      "Iridium",
+      "Catalysis"
     ],
     "reason": "Rising researcher with momentum score 7.0/10."
   },
@@ -146,26 +147,26 @@
     "lab_id": "meta_ai__fair",
     "name": "Meta AI (FAIR)",
     "momentum_score": 10.0,
-    "paper_count": 3949,
+    "paper_count": 3941,
     "topics": [
       "Materials science",
-      "Optical fiber",
-      "Achromatic lens"
+      "Optics",
+      "Optical fiber"
     ]
   },
   "emerging_trend": {
     "topic_id": "evaluation",
     "name": "Evaluation",
     "trend_score": 10.0,
-    "paper_count": 8517,
+    "paper_count": 8474,
     "gap_summary": "No explicit gaps extracted yet for Evaluation."
   },
   "research_gap": {
-    "gap_id": "4318147f-2127-43ab-b820-f6a428b5c415",
+    "gap_id": "73d689e4-fe97-430c-b22d-bc2e79958ae3",
     "topic": "LLMs",
     "title": "Limitations in handling extensive item repositories",
     "description": "limitations in handling extensive item repositories and sequential collaborative signals.",
-    "frequency": 2053,
+    "frequency": 2042,
     "starter_idea": "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
     "gap_type": "explicit"
   }

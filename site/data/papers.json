@@ -1,56 +1,5 @@
 [
   {
-    "id": "arxiv:2606.19874",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "MMD-SLAM: Structure-Enhanced Multi-Meta Gaussian Distribution-Guided Visual SLAM",
-    "abstract": "3D Gaussian Splatting (3DGS) has significantly boosted novel view synthesis and high-fidelity scene reconstruction, expanding the potential of 3DGS-based Visual Simultaneous Localization and Mapping (SLAM) methods. However, most existing systems fail to fully exploit the underlying structural information, which limits rendering quality and often leads to inconsistent maps. To address these limitations, we propose MMD-SLAM, a structure-enhanced Visual SLAM framework that leverages the Atlanta World (AW) assumption to guide a Multi-Meta Gaussian representation for photorealistic mapping. First, we introduce a point-line fusion strategy for pose optimization, where 3D line segments are incorporated to improve tracking robustness and provide additional constraints for mapping. Second, we design a Multi-Meta Gaussian representation with dominant directions, explicitly encoding structural priors from the AW hypothesis. Finally, we propose a Gaussian evolution strategy that adapts to scene geometry and incorporates structural cues into global optimization. Extensive experiments demonstrate that these innovations enable MMD-SLAM to achieve state-of-the-art performance in both tracking accuracy and mapping quality. e.g., our method achieves a 48.56% reduction in ATE RMSE on ScanNet and a 5.71% improvement in PSNR on Replica, compared with MonoGS.",
-    "authors": [
-      "Fan Zhu",
-      "Ziyu Chen",
-      "Peichen Liu",
-      "Yifan Zhao",
-      "Zhisong Xu",
-      "Hui Zhu",
-      "Hongxing Zhou",
-      "Sixun Liu",
-      "Chunmao Jiang"
-    ],
-    "year": 2026,
-    "published_date": "2026-06-18",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2606.19874",
-    "pdf_url": "https://arxiv.org/pdf/2606.19874",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "3D Vision",
-      "Robotics",
-      "Computer Vision"
-    ],
-    "paper_type": "systems",
-    "difficulty_level": "L2",
-    "difficulty_reason": "Intermediate: suitable for readers with undergraduate ML/NLP background.",
-    "maturity_stage": "emerging",
-    "paper_score": 4.48,
-    "read_first_score": 5.61,
-    "content_potential_score": 1.0,
-    "interestingness_score": 2.74,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "3D Gaussian Splatting (3DGS) has significantly boosted novel view synthesis and high-fidelity scene reconstruction, expanding the potential of 3DGS-based Visual Simultaneous Localization and Mapping (SLAM) methods. However, most existing systems fail to fully exploit the underlying structural information, which limits rendering quality and often leads to inconsistent maps.",
-    "key_contribution": "3D Gaussian Splatting (3DGS) has significantly boosted novel view synthesis and high-fidelity scene reconstruction, expanding the potential of 3DGS-based Visual Simultaneous Localization and Mapping (SLAM) methods.",
-    "why_it_matters": "MMD-SLAM: Structure-Enhanced Multi-Meta Gaussian Distribution-Guided Visual SLAM advances machine perception, enabling better visual understanding in real-world applications.",
-    "content_hook": "A new paper that could change how we think about 3D Vision.",
-    "one_line_takeaway": "3D Gaussian Splatting (3DGS) has significantly boosted novel view synthesis and high-fidelity scene reconstruction,…",
-    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in 3D Vision.",
-    "url": "https://arxiv.org/abs/2606.19874",
-    "difficulty": "intermediate"
-  },
-  {
     "id": "arxiv:2606.22692",
     "source": "arxiv",
     "source_type": "preprint",
@@ -557,8 +506,8 @@
       "LLMs",
       "Evaluation",
       "Game Theory",
-      "Multi-Agent Systems",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Multi-Agent Systems"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -1082,8 +1031,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Machine Learning",
-      "Computer Vision"
+      "Computer Vision",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -1098,10 +1047,10 @@
     "summary": "Wall-to-wall biomass density estimation from NASA's GEDI mission requires interpolating sparse LIDAR observations across heterogeneous landscapes. While Random Forest and XGBoost are widely used, they predict each location independently from satellite features, without adapting to the varying difficulty of heterogeneous landscapes.",
     "key_contribution": "We introduce Attentive Neural Processes (ANPs), a probabilistic meta-learning architecture that explicitly conditions predictions on local observation sets as well as geospatial foundation model embeddings.",
     "why_it_matters": "Interpolation of GEDI Biomass Estimates with Calibrated Uncertainty Quantification advances machine perception, enabling better visual understanding in real-world applications.",
-    "content_hook": "A new paper that could change how we think about Machine Learning.",
+    "content_hook": "A new paper that could change how we think about Computer Vision.",
     "one_line_takeaway": "We introduce Attentive Neural Processes (ANPs), a probabilistic meta-learning architecture that explicitly conditions…",
     "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Machine Learning.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Computer Vision.",
     "url": "https://arxiv.org/abs/2601.16834",
     "difficulty": "intermediate"
   },
@@ -1877,10 +1826,10 @@
     "topics": [],
     "tags": [
       "LLMs",
-      "NLP",
       "Machine Learning",
+      "Software Engineering",
       "Artificial Intelligence",
-      "Software Engineering"
+      "NLP"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -1929,8 +1878,8 @@
     "topics": [],
     "tags": [
       "RL",
-      "Machine Learning",
-      "Distributed Computing"
+      "Distributed Computing",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -2303,8 +2252,8 @@
     "tags": [
       "AI Safety",
       "RL",
-      "Machine Learning",
       "Cryptography & Security",
+      "Machine Learning",
       "Artificial Intelligence"
     ],
     "paper_type": "systems",
@@ -2608,8 +2557,8 @@
     "tags": [
       "LLMs",
       "Dialogue",
-      "Cryptography & Security",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Cryptography & Security"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -2747,8 +2696,8 @@
       "LLMs",
       "Fine-Tuning",
       "Federated Learning",
-      "NLP",
-      "Cryptography & Security"
+      "Cryptography & Security",
+      "NLP"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -2968,9 +2917,9 @@
     "tags": [
       "AI Agents",
       "Code Generation",
-      "Multi-Agent Systems",
+      "Databases",
       "Artificial Intelligence",
-      "Databases"
+      "Multi-Agent Systems"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -3405,9 +3354,9 @@
     "tags": [
       "LLMs",
       "Evaluation",
-      "NLP",
       "Information Retrieval",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -3654,8 +3603,8 @@
     "topics": [],
     "tags": [
       "AI Agents",
-      "Multi-Agent Systems",
-      "Distributed Computing"
+      "Distributed Computing",
+      "Multi-Agent Systems"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -3837,8 +3786,8 @@
       "Transformers",
       "Self-Supervised",
       "Interpretability",
-      "NLP",
-      "Machine Learning"
+      "Machine Learning",
+      "NLP"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -4323,8 +4272,8 @@
       "AI Agents",
       "Multimodal",
       "Evaluation",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "systems",
     "difficulty_level": "L1",
@@ -4965,8 +4914,8 @@
       "Reasoning",
       "AI Agents",
       "Legal AI",
-      "NLP",
-      "Machine Learning"
+      "Machine Learning",
+      "NLP"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L2",
@@ -5013,8 +4962,8 @@
       "LLMs",
       "Reasoning",
       "AI Agents",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -5083,50 +5032,6 @@
     "read_this_if": "Read this if you are a beginner and want to understand recent progress in Reasoning.",
     "url": "https://arxiv.org/abs/2606.30704",
     "difficulty": "beginner"
-  },
-  {
-    "id": "arxiv:2606.19695",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "A Unified Framework for Joint Sensor Placement and Scheduling for Intrusion Detection",
-    "abstract": "We consider an intrusion detection task in which a defender must jointly optimize sensor placement locations and orientations to minimize the probability of missed detection of an intruder traversing a protected environment. We decompose this problem into a meta problem, termed SensorPlacement, and an embedded subproblem, termed OrientationScheduling. The OrientationScheduling subproblem, for a fixed sensor placement, is modeled as a 2-player zero-sum game between the defender and the intruder, where the defender seeks an orientation strategy for the deployed sensors to minimize the probability of missed detection, while the intruder seeks a path selection strategy to maximize it. Since the defender's strategy space grows combinatorially with the number of sensors and orientations, solving the game via standard linear programming becomes prohibitive. To this end, we develop an iterative and efficient equilibrium-seeking algorithm that exploits the structure of the game's payoff function and establishes theoretical guarantees for convergence to the Nash equilibrium (NE) of the game. This NE value is then used as a utility measure in the SensorPlacement meta problem. We show that this game-value-based utility function is weakly submodular over the set of sensor placements and propose a greedy placement algorithm with near-optimality guarantees. To our knowledge, this is the first unified framework to integrate game-theoretic utility design with (weak) submodular optimization, enabling principled joint optimization of sensor placement and orientation scheduling. Through extensive simulations, we demonstrate that the proposed approach achieves near-optimal detection performance while significantly reducing computation time compared to baselines.",
-    "authors": [
-      "Jayanth Bhargav",
-      "Mahsa Ghasemi",
-      "Shreyas Sundaram"
-    ],
-    "year": 2026,
-    "published_date": "2026-06-18",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2606.19695",
-    "pdf_url": "https://arxiv.org/pdf/2606.19695",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "Game Theory",
-      "Systems & Control"
-    ],
-    "paper_type": "theory",
-    "difficulty_level": "L2",
-    "difficulty_reason": "Intermediate: suitable for readers with undergraduate ML/NLP background.",
-    "maturity_stage": "emerging",
-    "paper_score": 3.5,
-    "read_first_score": 6.4,
-    "content_potential_score": 0.0,
-    "interestingness_score": 1.75,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "We consider an intrusion detection task in which a defender must jointly optimize sensor placement locations and orientations to minimize the probability of missed detection of an intruder traversing a protected environment. We decompose this problem into a meta problem, termed SensorPlacement, and an embedded subproblem, termed OrientationScheduling.",
-    "key_contribution": "We show that this game-value-based utility function is weakly submodular over the set of sensor placements and propose a greedy placement algorithm with near-optimality guarantees.",
-    "why_it_matters": "A Unified Framework for Joint Sensor Placement and Scheduling for Intrusion Detection represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Game Theory.",
-    "one_line_takeaway": "We show that this game-value-based utility function is weakly submodular over the set of sensor placements and propose…",
-    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Game Theory.",
-    "url": "https://arxiv.org/abs/2606.19695",
-    "difficulty": "intermediate"
   },
   {
     "id": "arxiv:2609.33176",
@@ -5246,9 +5151,9 @@
     "tags": [
       "LLMs",
       "AI Safety",
-      "NLP",
       "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -6027,9 +5932,9 @@
     "topics": [],
     "tags": [
       "Fine-Tuning",
+      "Computer Vision",
       "Artificial Intelligence",
-      "Machine Learning",
-      "Computer Vision"
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -6457,9 +6362,9 @@
     "topics": [],
     "tags": [
       "Evaluation",
-      "NLP",
+      "Artificial Intelligence",
       "Machine Learning",
-      "Artificial Intelligence"
+      "NLP"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L4",
@@ -6603,8 +6508,8 @@
     "topics": [],
     "tags": [
       "AI Agents",
-      "Cryptography & Security",
       "Artificial Intelligence",
+      "Cryptography & Security",
       "Multi-Agent Systems"
     ],
     "paper_type": "methods",
@@ -7296,8 +7201,8 @@
       "Fine-Tuning",
       "Video AI",
       "Robotics",
-      "Computer Vision",
-      "Computer Graphics"
+      "Computer Graphics",
+      "Computer Vision"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -7526,9 +7431,9 @@
     "topics": [],
     "tags": [
       "LLMs",
+      "Artificial Intelligence",
       "NLP",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -7574,8 +7479,8 @@
       "LLMs",
       "Fine-Tuning",
       "AI Agents",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -7624,8 +7529,8 @@
       "LLMs",
       "Prompting",
       "Multimodal",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "systems",
     "difficulty_level": "L1",
@@ -8380,8 +8285,8 @@
       "LLMs",
       "Reasoning",
       "Dialogue",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -8484,8 +8389,8 @@
     "tags": [
       "Model Compression",
       "Artificial Intelligence",
-      "Machine Learning",
-      "Information Retrieval"
+      "Information Retrieval",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -8722,8 +8627,8 @@
     "tags": [
       "Transformers",
       "Self-Supervised",
-      "Computer Vision",
-      "Computer Graphics"
+      "Computer Graphics",
+      "Computer Vision"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -10204,8 +10109,8 @@
       "Hallucination",
       "AI Agents",
       "Interpretability",
-      "Multi-Agent Systems",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Multi-Agent Systems"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -10383,9 +10288,9 @@
     "tags": [
       "LLMs",
       "Fine-Tuning",
-      "NLP",
       "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "methods",
     "difficulty_level": "L1",
@@ -11041,8 +10946,8 @@
     "tags": [
       "LLMs",
       "Reasoning",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -11462,9 +11367,9 @@
     "topics": [],
     "tags": [
       "AI Agents",
-      "Multi-Agent Systems",
       "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Multi-Agent Systems"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -11509,8 +11414,8 @@
       "LLMs",
       "Fine-Tuning",
       "Evaluation",
-      "Artificial Intelligence",
-      "Databases"
+      "Databases",
+      "Artificial Intelligence"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -11666,8 +11571,8 @@
     "topics": [],
     "tags": [
       "Classification",
-      "Cryptography & Security",
       "Artificial Intelligence",
+      "Cryptography & Security",
       "Machine Learning"
     ],
     "paper_type": "systems",
@@ -11715,9 +11620,9 @@
     "topics": [],
     "tags": [
       "LLMs",
+      "Artificial Intelligence",
       "NLP",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -11945,9 +11850,9 @@
     "topics": [],
     "tags": [
       "AI Agents",
-      "NLP",
+      "Artificial Intelligence",
       "Machine Learning",
-      "Artificial Intelligence"
+      "NLP"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -12039,8 +11944,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Cryptography & Security",
-      "Distributed Computing"
+      "Distributed Computing",
+      "Cryptography & Security"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -12055,10 +11960,10 @@
     "summary": "DRAM continues to limit the performance, energy efficiency, and robustness of modern systems. Many prior works propose DRAM techniques that support in-DRAM computation, improve memory access latency and parallelism, and enhance DRAM maintenance and reliability.",
     "key_contribution": "Many prior works propose DRAM techniques that support in-DRAM computation, improve memory access latency and parallelism, and enhance DRAM maintenance and reliability.",
     "why_it_matters": "Terracotta: Enabling the Adoption of New DRAM Techniques via a Flexible DRAM Interface and Memory Controller represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Cryptography & Security.",
+    "content_hook": "A new paper that could change how we think about Distributed Computing.",
     "one_line_takeaway": "Many prior works propose DRAM techniques that support in-DRAM computation, improve memory access latency and…",
     "biggest_caveat": "However, adopting each new technique requires repeated modifications to the rigid DRAM interface and memory controller, hindering its deployment.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Cryptography & Security.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Distributed Computing.",
     "url": "https://arxiv.org/abs/2610.06475",
     "difficulty": "intermediate"
   },
@@ -12386,8 +12291,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Software Engineering",
-      "Distributed Computing"
+      "Distributed Computing",
+      "Software Engineering"
     ],
     "paper_type": "systems",
     "difficulty_level": "L4",
@@ -12402,10 +12307,10 @@
     "summary": "Quantum processors are offered as shared cloud services, so compilation, scheduling, queueing and device topology affect the results and the response time that users obtain. Resource-management frameworks such as iQuantum and QFaaS describe a processor only by abstract attributes, and high-performance simulators do not model a device, a queue or a service.",
     "key_contribution": "In this paper, we propose QPUTwin, which provides calibration-faithful digital twins of seven commercial quantum processing units (QPUs) through a fault-tolerant and horizontally scalable service for the Open Quantum Assembly Language (OpenQASM).",
     "why_it_matters": "QPUTwin: Calibration-Faithful, Service-Oriented Digital Twins of Trapped-Ion and Superconducting Quantum Processors represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Software Engineering.",
+    "content_hook": "A new paper that could change how we think about Distributed Computing.",
     "one_line_takeaway": "In this paper, we propose QPUTwin, which provides calibration-faithful digital twins of seven commercial quantum…",
     "biggest_caveat": "butes, and high-performance simulators do not model a device, a queue or a service.",
-    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Software Engineering.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Distributed Computing.",
     "url": "https://arxiv.org/abs/2612.00700",
     "difficulty": "frontier"
   },
@@ -12578,8 +12483,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Artificial Intelligence",
-      "Game Theory"
+      "Game Theory",
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -12594,10 +12499,10 @@
     "summary": "Distributed constraint optimization problems (DCOPs) provide a popular framework for distributed decision making under limited communication, but many real-world instances are too large to solve monolithically. We address this challenge from two complementary directions.",
     "key_contribution": "We show that these algorithms are competitive with representative incomplete DCOP algorithms.",
     "why_it_matters": "Distributed Constraint Optimization via Online Learning and Iterative Pricing with Application to Large-Scale Satellite Scheduling represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Artificial Intelligence.",
+    "content_hook": "A new paper that could change how we think about Game Theory.",
     "one_line_takeaway": "We show that these algorithms are competitive with representative incomplete DCOP algorithms.",
     "biggest_caveat": "buted decision making under limited communication, but many real-world instances are too large to solve monolithically.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Artificial Intelligence.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Game Theory.",
     "url": "https://arxiv.org/abs/2607.25835",
     "difficulty": "intermediate"
   },
@@ -12626,8 +12531,8 @@
     "tags": [
       "VLMs",
       "Robotics",
-      "Machine Learning",
-      "Computer Vision"
+      "Computer Vision",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -12765,8 +12670,8 @@
     "tags": [
       "Transformers",
       "Evaluation",
-      "Machine Learning",
-      "Distributed Computing"
+      "Distributed Computing",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L1",
@@ -12907,9 +12812,9 @@
     "tags": [
       "Multimodal",
       "Adversarial",
+      "Multimedia",
       "Machine Learning",
-      "Information Retrieval",
-      "Multimedia"
+      "Information Retrieval"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -13575,8 +13480,8 @@
     "tags": [
       "Info Extraction",
       "GNNs",
-      "Machine Learning",
       "Cryptography & Security",
+      "Machine Learning",
       "Artificial Intelligence"
     ],
     "paper_type": "methods",
@@ -13597,49 +13502,6 @@
     "biggest_caveat": "bution shifts and degrade conventional learning methods.",
     "read_this_if": "Read this if you are an advanced practitioner and want to understand recent progress in Info Extraction.",
     "url": "https://arxiv.org/abs/2609.09511",
-    "difficulty": "advanced"
-  },
-  {
-    "id": "arxiv:2606.20411",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "Direct Advantage Estimation for Scalable and Sample-efficient Deep Reinforcement Learning",
-    "abstract": "Direct Advantage Estimation (DAE) has been shown to improve the sample efficiency of deep reinforcement learning algorithms. However, its reliance on full environment observability limits its applicability in realistic settings, and its requirement to model transition probabilities incurs substantial computational overhead for high-dimensional observations. In the present work, we address both limitations. First, we extend the theoretical framework of DAE to partially observable domains with minimal modifications. Second, we reduce its computational complexity by introducing discrete latent dynamics models that efficiently approximate transition probabilities. We evaluate our approach on the Arcade Learning Environment and find that DAE scales effectively with function approximator capacity while retaining high sample efficiency.",
-    "authors": [
-      "Hsiao-Ru Pan",
-      "Bernhard Schölkopf"
-    ],
-    "year": 2026,
-    "published_date": "2026-06-18",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2606.20411",
-    "pdf_url": "https://arxiv.org/pdf/2606.20411",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "RL",
-      "Machine Learning"
-    ],
-    "paper_type": "systems",
-    "difficulty_level": "L3",
-    "difficulty_reason": "Advanced topic (RL) requiring graduate-level background.",
-    "maturity_stage": "emerging",
-    "paper_score": 3.23,
-    "read_first_score": 3.12,
-    "content_potential_score": 1.0,
-    "interestingness_score": 2.12,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "Direct Advantage Estimation (DAE) has been shown to improve the sample efficiency of deep reinforcement learning algorithms. However, its reliance on full environment observability limits its applicability in realistic settings, and its requirement to model transition probabilities incurs substantial computational overhead for high-dimensional observations.",
-    "key_contribution": "In the present work, we address both limitations.",
-    "why_it_matters": "Direct Advantage Estimation for Scalable and Sample-efficient Deep Reinforcement Learning represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about RL.",
-    "one_line_takeaway": "In the present work, we address both limitations.",
-    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are an advanced practitioner and want to understand recent progress in RL.",
-    "url": "https://arxiv.org/abs/2606.20411",
     "difficulty": "advanced"
   },
   {
@@ -14273,9 +14135,9 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "NLP",
+      "Information Retrieval",
       "Machine Learning",
-      "Information Retrieval"
+      "NLP"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -14290,10 +14152,10 @@
     "summary": "Restricted cash and voucher assistance delivered through retailers requires every item of each retailer's assortment to be mapped onto the programme's goods categories, repeatedly, at tens of thousands of items per retailer. Titles are multilingual and noisy, category lists differ between programmes, no labelled data exist in the target lists, and deployment is limited to CPU servers.",
     "key_contribution": "We present catsort, a 118-million-parameter multilingual bi-encoder that scores titles against centred prototypes of textual category cards with a hubness correction, so a new catalogue needs one encoding pass and no retraining.",
     "why_it_matters": "Mapping Retailer Assortments onto Aid Categories: Multilingual Product Categorisation on the CPU for Cash and Voucher Assistance improves how systems find and rank relevant information at scale.",
-    "content_hook": "A new paper that could change how we think about NLP.",
+    "content_hook": "A new paper that could change how we think about Information Retrieval.",
     "one_line_takeaway": "We present catsort, a 118-million-parameter multilingual bi-encoder that scores titles against centred prototypes of…",
     "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in NLP.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Information Retrieval.",
     "url": "https://arxiv.org/abs/2612.14018",
     "difficulty": "intermediate"
   },
@@ -14536,8 +14398,8 @@
       "AI Safety",
       "Self-Supervised",
       "Interpretability",
-      "Machine Learning",
-      "Systems & Control"
+      "Systems & Control",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L4",
@@ -14673,8 +14535,8 @@
     "topics": [],
     "tags": [
       "Adversarial",
-      "Human-Computer Interaction",
-      "Computer Vision"
+      "Computer Vision",
+      "Human-Computer Interaction"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -15075,8 +14937,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Cryptography & Security",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Cryptography & Security"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -15091,10 +14953,10 @@
     "summary": "Nearly fifty years ago, DeMillo, Lipton, and Perlis argued that mathematical proofs are not static, isolated structures of formal logic, but the products of a vibrant, evolving social process of human critique, internalization, and shared intuition. In October 2026, OpenAI challenged this thesis by releasing a massive repository of 722 automated mathematical manuscripts, claiming full or partial solutions to 372 longstanding open problems.",
     "key_contribution": "By examining the three fatal structural pillars of this automated approach (Specification, Regress, and Utility), we demonstrate that decoupling the act of mechanical solving from the human social process of understanding produces a sterile repository of dead logical artifacts.",
     "why_it_matters": "The Industrialization of Noise: Why Automated Proof-Solving is the Same Old Dead End represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Cryptography & Security.",
+    "content_hook": "A new paper that could change how we think about Artificial Intelligence.",
     "one_line_takeaway": "By examining the three fatal structural pillars of this automated approach (Specification, Regress, and Utility), we…",
     "biggest_caveat": "but the products of a vibrant, evolving social process of human critique, internalization, and shared intuition.",
-    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Cryptography & Security.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Artificial Intelligence.",
     "url": "https://arxiv.org/abs/2611.31286",
     "difficulty": "frontier"
   },
@@ -15405,9 +15267,9 @@
     "topics": [],
     "tags": [
       "RL",
-      "Multi-Agent Systems",
       "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Multi-Agent Systems"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -15877,8 +15739,8 @@
     "tags": [
       "LLMs",
       "Evaluation",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L1",
@@ -16190,8 +16052,8 @@
     "topics": [],
     "tags": [
       "LLMs",
-      "Artificial Intelligence",
-      "Distributed Computing"
+      "Distributed Computing",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -16598,9 +16460,9 @@
     "tags": [
       "LLMs",
       "Fine-Tuning",
-      "NLP",
       "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -16695,8 +16557,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Cryptography & Security",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Cryptography & Security"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -16711,10 +16573,10 @@
     "summary": "Encrypted AI using fully homomorphic encryption (FHE) enables inference directly over encrypted queries, providing strong privacy guarantees. However, its computational and memory overheads have limited practical deployment.",
     "key_contribution": "We present Cerium, a multi-GPU framework for large-scale FHE inference.",
     "why_it_matters": "Cerium: A Multi-GPU Framework for Terabyte-Scale Encrypted Inference represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Cryptography & Security.",
+    "content_hook": "A new paper that could change how we think about Artificial Intelligence.",
     "one_line_takeaway": "We present Cerium, a multi-GPU framework for large-scale FHE inference.",
     "biggest_caveat": "However, its computational and memory overheads have limited practical deployment.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Cryptography & Security.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Artificial Intelligence.",
     "url": "https://arxiv.org/abs/2512.11269",
     "difficulty": "intermediate"
   },
@@ -16741,8 +16603,8 @@
       "AI Agents",
       "RAG",
       "Machine Learning",
-      "Artificial Intelligence",
-      "Software Engineering"
+      "Software Engineering",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -16848,8 +16710,8 @@
       "Fine-Tuning",
       "AI Agents",
       "Info Extraction",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -16941,8 +16803,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Artificial Intelligence",
-      "Programming Languages"
+      "Programming Languages",
+      "Artificial Intelligence"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -16957,10 +16819,10 @@
     "summary": "Razborov's flag algebra method is a powerful tool for proving asymptotic inequalities in extremal graph theory, often reducing the task to finding a finite certificate by semidefinite programming. We present a machine-checked formalization of the method for finite simple graphs, together with a certificate-to-proof compiler that turns externally generated certificate data into algebraic proofs checked by Lean.",
     "key_contribution": "We present a machine-checked formalization of the method for finite simple graphs, together with a certificate-to-proof compiler that turns externally generated certificate data into algebraic proofs checked by Lean.",
     "why_it_matters": "Formalizing Flag Algebras in Lean represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Artificial Intelligence.",
+    "content_hook": "A new paper that could change how we think about Programming Languages.",
     "one_line_takeaway": "We present a machine-checked formalization of the method for finite simple graphs, together with a certificate-to-proof…",
     "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Artificial Intelligence.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Programming Languages.",
     "url": "https://arxiv.org/abs/2607.23500",
     "difficulty": "frontier"
   },
@@ -17111,10 +16973,10 @@
     "topics": [],
     "tags": [
       "Code Generation",
-      "Cryptography & Security",
       "Programming Languages",
-      "Artificial Intelligence",
-      "Software Engineering"
+      "Cryptography & Security",
+      "Software Engineering",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -17210,9 +17072,9 @@
     "topics": [],
     "tags": [
       "AI Agents",
-      "Multi-Agent Systems",
       "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Multi-Agent Systems"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -17596,8 +17458,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Artificial Intelligence",
-      "Game Theory"
+      "Game Theory",
+      "Artificial Intelligence"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -17612,10 +17474,10 @@
     "summary": "We present Cogentic, a multi-agent harness for automated proof discovery on open research problems. While frontier language models can generate strong mathematical ideas in a single shot, single-shot generation is often insufficient for open problems that require exploring multiple competing conjectures, overcoming subtle technical obstructions, and retaining intermediate progress over a long horizon.",
     "key_contribution": "We present Cogentic, a multi-agent harness for automated proof discovery on open research problems.",
     "why_it_matters": "Cogentic: Multi-Agent Orchestration for Automated Proof Discovery represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Artificial Intelligence.",
+    "content_hook": "A new paper that could change how we think about Game Theory.",
     "one_line_takeaway": "We present Cogentic, a multi-agent harness for automated proof discovery on open research problems.",
     "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Artificial Intelligence.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Game Theory.",
     "url": "https://arxiv.org/abs/2609.40324",
     "difficulty": "frontier"
   },
@@ -17761,8 +17623,8 @@
       "Fine-Tuning",
       "Federated Learning",
       "Structured Data",
-      "Computer Vision",
-      "Distributed Computing"
+      "Distributed Computing",
+      "Computer Vision"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -17807,8 +17669,8 @@
     "topics": [],
     "tags": [
       "Federated Learning",
-      "Machine Learning",
-      "Cryptography & Security"
+      "Cryptography & Security",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -17871,57 +17733,6 @@
     "difficulty": "frontier"
   },
   {
-    "id": "arxiv:2606.20002",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "Connect the Dots: Training LLMs for Long-Lifecycle Agents with Cross-Domain Generalization Via Reinforcement Learning",
-    "abstract": "This work presents a general framework for training large language models (LLMs) to \"Connect the Dots\" (CoD), a meta-capability required by long-lifecycle agents: as an LLM-based AI agent gets deployed in an environment, it solves a long sequence of tasks while continuously exploring the environment, learning from its own experiences, and iteratively self-updating its context about the environment, thereby achieving progressively better performance on future tasks conditioned on the updated context. Major components of the CoD framework include: (1) algorithm design and infrastructure for end-to-end reinforcement learning (RL) with long rollout sequences interleaving solve-task and update-context episodes; (2) tasks and environments for incentivizing and eliciting the targeted meta-capability in LLMs during training, as well as for faithfully measuring progress during evaluation. We present proof-of-concept implementations of the CoD framework, including a GRPO-style RL algorithm with fine-grained credit assignment, as well as tasks and environments tailored to the targeted meta-capability (rather than domain-specific LLM capabilities or standard task-by-task RL). Empirical results validate the efficacy of end-to-end RL training in the CoD setting, and demonstrate the potential for out-of-distribution generalization -- within the training domains, across different domains, and from CoD to Ralph-loop settings -- of the elicited meta-capability. Our investigation of CoD connects several lines of prior works, and opens up new opportunities for advancing LLMs and AI agents. To facilitate further research and applications, we release our implementations at \\url{https://github.com/agentscope-ai/Trinity-RFT/tree/research/cod/examples/research_cod}.",
-    "authors": [
-      "Yanxi Chen",
-      "Weijie Shi",
-      "Yuexiang Xie",
-      "Boyi Hu",
-      "Yaliang Li",
-      "Bolin Ding",
-      "Jingren Zhou"
-    ],
-    "year": 2026,
-    "published_date": "2026-06-18",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2606.20002",
-    "pdf_url": "https://arxiv.org/pdf/2606.20002",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "LLMs",
-      "RLHF",
-      "AI Agents",
-      "NLP",
-      "Machine Learning"
-    ],
-    "paper_type": "systems",
-    "difficulty_level": "L4",
-    "difficulty_reason": "Requires deep theoretical background — uses proof and related concepts.",
-    "maturity_stage": "emerging",
-    "paper_score": 3.2,
-    "read_first_score": 4.25,
-    "content_potential_score": 1.84,
-    "interestingness_score": 2.52,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "This work presents a general framework for training large language models (LLMs) to \"Connect the Dots\" (CoD), a meta-capability required by long-lifecycle agents: as an LLM-based AI agent gets deployed in an environment, it solves a long sequence of tasks while continuously exploring the environment, learning from its own experiences, and iteratively self-updating its context about the environment, thereby achieving progressively better performance on future tasks conditioned on the updated context. Major components of the CoD framework include: (1) algorithm design and infrastructure for end-to-end reinforcement learning (RL) with long rollout sequences interleaving solve-task and update-context episodes; (2) tasks and environments for incentivizing and eliciting the targeted meta-capability in LLMs during training, as well as for faithfully measuring progress during evaluation.",
-    "key_contribution": "We present proof-of-concept implementations of the CoD framework, including a GRPO-style RL algorithm with fine-grained credit assignment, as well as tasks and environments tailored to the targeted meta-capability (rather than domain-specific LLM capabilities or standard task-by-task RL).",
-    "why_it_matters": "Connect the Dots: Training LLMs for Long-Lifecycle Agents with Cross-Domain Generalization Via Reinforcement Learning represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about LLMs.",
-    "one_line_takeaway": "We present proof-of-concept implementations of the CoD framework, including a GRPO-style RL algorithm with fine-grained…",
-    "biggest_caveat": "bution generalization -- within the training domains, across different domains, and from CoD to Ralph-loop settings -- of the elicited meta-capability.",
-    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in LLMs.",
-    "url": "https://arxiv.org/abs/2606.20002",
-    "difficulty": "frontier"
-  },
-  {
     "id": "arxiv:2609.22130",
     "source": "arxiv",
     "source_type": "preprint",
@@ -17946,8 +17757,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Multi-Agent Systems",
-      "Machine Learning"
+      "Machine Learning",
+      "Multi-Agent Systems"
     ],
     "paper_type": "systems",
     "difficulty_level": "L4",
@@ -17962,10 +17773,10 @@
     "summary": "Developing innovative system architectures increasingly relies on advanced modeling and optimization techniques to frame the architecting process and define the corresponding computational problems. For complex System-of-Systems (SoS), high-fidelity multiphysics and multidisciplinary simulations are essential for capturing detailed behaviors.",
     "key_contribution": "Results show that the hierarchical formulation improves search efficiency and robustness compared to conventional surrogate-based methods, enabling the exploration of large and structurally diverse design spaces with limited simulation budgets.",
     "why_it_matters": "Hierarchical Bayesian optimization of an aircraft-based multi-agent system-of-systems represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Multi-Agent Systems.",
+    "content_hook": "A new paper that could change how we think about Machine Learning.",
     "one_line_takeaway": "Results show that the hierarchical formulation improves search efficiency and robustness compared to conventional…",
     "biggest_caveat": "However, their computational expense and the risk of evaluation failures make direct optimization challenging.",
-    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Multi-Agent Systems.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Machine Learning.",
     "url": "https://arxiv.org/abs/2609.22130",
     "difficulty": "frontier"
   },
@@ -18044,8 +17855,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Systems & Control",
-      "Distributed Computing"
+      "Distributed Computing",
+      "Systems & Control"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -18060,10 +17871,10 @@
     "summary": "The reliance on scarce and expensive accelerators such as GPUs and TPUs in modern datacenters places unprecedented demands on backend infrastructure. For workloads characterized by heterogeneous service times and complex multi-stage processing, such as Generative AI, conventional load balancing techniques are often inadequate, relying heavily on costly overprovisioning to maintain service level objectives.",
     "key_contribution": "This paper introduces DLB, the Distributed Load Balancer, a novel system designed to minimize end-to-end user latency for large-scale, heterogeneous workloads.",
     "why_it_matters": "DLB: Distributed Load Balancing at Scale for Generative AI Inference represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Systems & Control.",
+    "content_hook": "A new paper that could change how we think about Distributed Computing.",
     "one_line_takeaway": "This paper introduces DLB, the Distributed Load Balancer, a novel system designed to minimize end-to-end user latency…",
     "biggest_caveat": "buted Load Balancer, a novel system designed to minimize end-to-end user latency for large-scale, heterogeneous workloads.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Systems & Control.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Distributed Computing.",
     "url": "https://arxiv.org/abs/2609.21079",
     "difficulty": "intermediate"
   },
@@ -18126,49 +17937,6 @@
     "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
     "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in LLMs.",
     "url": "https://arxiv.org/abs/2503.15669",
-    "difficulty": "intermediate"
-  },
-  {
-    "id": "arxiv:2606.20106",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "Personalized Keyword Spotting for User-Defined Keywords Leveraging Text-Independent Speaker Verification",
-    "abstract": "User-defined keyword spotting (UD-KWS) enables zero-shot wake-word detection from text, but existing systems learn speaker-invariant representations that cannot reject impostors uttering the correct keyword. We address this dual zero-shot setting -- unseen keywords and unseen speakers -- with ZP-KWS, a lightweight framework combining a phoneme-supervised audio encoder with a GE2E-pretrained compact speaker encoder (about 0.9M parameters). Multiplicative late fusion at inference grants each branch independent veto power, supporting modes from conventional detection to strict speaker-gated activation without retraining. On LibriPhrase, Google Speech Commands, and Qualcomm datasets, ZP-KWS reduces target-only FRR at 1% FAR by up to 60% relative to the strongest baseline while maintaining competitive keyword detection, all within a 1.55M parameter budget for edge deployment.",
-    "authors": [
-      "Ming-Hsiang Hu",
-      "Kuan-Tang Huang",
-      "Chien-Chun Wang",
-      "Hung-Shin Lee",
-      "Berlin Chen"
-    ],
-    "year": 2026,
-    "published_date": "2026-06-18",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2606.20106",
-    "pdf_url": "https://arxiv.org/pdf/2606.20106",
-    "citations": 0,
-    "topics": [],
-    "tags": [],
-    "paper_type": "systems",
-    "difficulty_level": "L2",
-    "difficulty_reason": "Intermediate: suitable for readers with undergraduate ML/NLP background.",
-    "maturity_stage": "emerging",
-    "paper_score": 3.2,
-    "read_first_score": 3.15,
-    "content_potential_score": 1.84,
-    "interestingness_score": 2.52,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "User-defined keyword spotting (UD-KWS) enables zero-shot wake-word detection from text, but existing systems learn speaker-invariant representations that cannot reject impostors uttering the correct keyword. We address this dual zero-shot setting -- unseen keywords and unseen speakers -- with ZP-KWS, a lightweight framework combining a phoneme-supervised audio encoder with a GE2E-pretrained compact speaker encoder (about 0.9M parameters).",
-    "key_contribution": "User-defined keyword spotting (UD-KWS) enables zero-shot wake-word detection from text, but existing systems learn speaker-invariant representations that cannot reject impostors uttering the correct keyword.",
-    "why_it_matters": "Personalized Keyword Spotting for User-Defined Keywords Leveraging Text-Independent Speaker Verification represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about _default.",
-    "one_line_takeaway": "User-defined keyword spotting (UD-KWS) enables zero-shot wake-word detection from text, but existing systems learn…",
-    "biggest_caveat": "but existing systems learn speaker-invariant representations that cannot reject impostors uttering the correct keyword.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in this area.",
-    "url": "https://arxiv.org/abs/2606.20106",
     "difficulty": "intermediate"
   },
   {
@@ -18790,8 +18558,8 @@
     "tags": [
       "LLMs",
       "Info Extraction",
-      "Cryptography & Security",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Cryptography & Security"
     ],
     "paper_type": "systems",
     "difficulty_level": "L4",
@@ -18970,8 +18738,8 @@
     "tags": [
       "VLMs",
       "Interpretability",
-      "Machine Learning",
-      "Computer Vision"
+      "Computer Vision",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -19015,8 +18783,8 @@
     "tags": [
       "LLMs",
       "Machine Learning",
-      "Artificial Intelligence",
-      "Software Engineering"
+      "Software Engineering",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -19149,8 +18917,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Human-Computer Interaction",
-      "Computer Graphics"
+      "Computer Graphics",
+      "Human-Computer Interaction"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -19165,10 +18933,10 @@
     "summary": "Avatar interaction shapes how engaging and immersive a metaverse experience feels, and for that interaction to feel natural, avatars need to respond to users without forcing them through a controller-based interface first. This paper describes a gesture-driven interaction layer built for a browser-based metaverse onboarding environment, where users explore a set of virtual rooms as an avatar and interact with embedded video, document, and quiz content using hand, arm, and head gestures instead of a keyboard or controller.",
     "key_contribution": "Avatar interaction shapes how engaging and immersive a metaverse experience feels, and for that interaction to feel natural, avatars need to respond to users without forcing them through a controller-based interface first.",
     "why_it_matters": "A Browser-Based Gesture-Driven Avatar Interaction Framework for Metaverse Onboarding Environments represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Human-Computer Interaction.",
+    "content_hook": "A new paper that could change how we think about Computer Graphics.",
     "one_line_takeaway": "Avatar interaction shapes how engaging and immersive a metaverse experience feels, and for that interaction to feel…",
     "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Human-Computer Interaction.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Computer Graphics.",
     "url": "https://arxiv.org/abs/2608.11708",
     "difficulty": "intermediate"
   },
@@ -19195,8 +18963,8 @@
     "topics": [],
     "tags": [
       "Artificial Intelligence",
-      "Machine Learning",
-      "Computer Vision"
+      "Computer Vision",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -19688,9 +19456,9 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Artificial Intelligence",
+      "Distributed Computing",
       "Game Theory",
-      "Distributed Computing"
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -19705,10 +19473,10 @@
     "summary": "Stock recommendation systems face the dual challenge of adapting to rapidly changing market conditions while maintaining low-latency predictions for end users. Traditional batch-trained models fail to capture concept drift, and monolithic architectures struggle to provide fault tolerance under load.",
     "key_contribution": "Results demonstrate that the system serves stock recommendations in 23 seconds per request and processes up to 500 portfolio addition requests per second per follower.",
     "why_it_matters": "A scalable online machine learning approach for Stock Recommendation represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Artificial Intelligence.",
+    "content_hook": "A new paper that could change how we think about Distributed Computing.",
     "one_line_takeaway": "Results demonstrate that the system serves stock recommendations in 23 seconds per request and processes up to 500…",
     "biggest_caveat": "buted microservices architecture using Kubernetes, Docker, and RabbitMQ.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Artificial Intelligence.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Distributed Computing.",
     "url": "https://arxiv.org/abs/2607.23120",
     "difficulty": "intermediate"
   },
@@ -19790,8 +19558,8 @@
     "tags": [
       "Long Context",
       "Transformers",
-      "Machine Learning",
-      "Cryptography & Security"
+      "Cryptography & Security",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -20230,59 +19998,6 @@
     "difficulty": "intermediate"
   },
   {
-    "id": "arxiv:2510.22126",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "EasyUUV: An LLM-Enhanced Universal and Lightweight Sim-to-Real Reinforcement Learning Framework for UUV Attitude Control",
-    "abstract": "Despite recent advances in Unmanned Underwater Vehicle (UUV) attitude control, existing methods still struggle with generalizability, robustness to real-world disturbances, and efficient deployment. To address the above challenges, this paper presents EasyUUV, a Large Language Model (LLM)-enhanced, platform-agnostic, and lightweight simulation-to-reality reinforcement learning (RL) framework for robust attitude control of UUVs. EasyUUV combines parallelized RL training with a hybrid control architecture, where a learned policy outputs high-level attitude corrections executed by an adaptive S-Surface controller. A multimodal LLM is further integrated to adaptively tune controller parameters at runtime using visual and textual feedback, enabling training-free adaptation to unmodeled dynamics. Also, we have developed a low-cost 6-DoF UUV platform and applied an RL policy trained through efficient parallelized simulation. Extensive simulation and real-world experiments validate the effectiveness and adaptive performance of EasyUUV in achieving robust and adaptive UUV attitude control across diverse underwater conditions. To facilitate reproducibility, the source code, LLM prompts, video, and the supplementary material are provided in the following repositories: Homepage: https://360zmem.github.io/easyuuv/ Video:https://youtu.be/m2yLQzxiIL Supplementary Material: https://drive.google.com/file/d/1ImMiyGIPoPyj2ATnXQwbiuOroTSZ2SSs",
-    "authors": [
-      "Guanwen Xie",
-      "Jingzehua Xu",
-      "Jiwei Tang",
-      "Yubo Huang",
-      "Zixi Wang",
-      "Shuai Zhang",
-      "Dongfang Ma",
-      "Juntian Qu",
-      "Xiaofan Li"
-    ],
-    "year": 2026,
-    "published_date": "2026-06-18",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2510.22126",
-    "pdf_url": "https://arxiv.org/pdf/2510.22126",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "LLMs",
-      "Multimodal",
-      "RL",
-      "Robotics",
-      "Adversarial"
-    ],
-    "paper_type": "systems",
-    "difficulty_level": "L3",
-    "difficulty_reason": "Advanced topic (RL) requiring graduate-level background.",
-    "maturity_stage": "emerging",
-    "paper_score": 3.2,
-    "read_first_score": 3.76,
-    "content_potential_score": 1.0,
-    "interestingness_score": 2.1,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "Despite recent advances in Unmanned Underwater Vehicle (UUV) attitude control, existing methods still struggle with generalizability, robustness to real-world disturbances, and efficient deployment. To address the above challenges, this paper presents EasyUUV, a Large Language Model (LLM)-enhanced, platform-agnostic, and lightweight simulation-to-reality reinforcement learning (RL) framework for robust attitude control of UUVs.",
-    "key_contribution": "Despite recent advances in Unmanned Underwater Vehicle (UUV) attitude control, existing methods still struggle with generalizability, robustness to real-world disturbances, and efficient deployment.",
-    "why_it_matters": "EasyUUV: An LLM-Enhanced Universal and Lightweight Sim-to-Real Reinforcement Learning Framework for UUV Attitude Control represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about LLMs.",
-    "one_line_takeaway": "Despite recent advances in Unmanned Underwater Vehicle (UUV) attitude control, existing methods still struggle with…",
-    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are an advanced practitioner and want to understand recent progress in LLMs.",
-    "url": "https://arxiv.org/abs/2510.22126",
-    "difficulty": "advanced"
-  },
-  {
     "id": "arxiv:2605.12280",
     "source": "arxiv",
     "source_type": "preprint",
@@ -20492,8 +20207,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Machine Learning",
-      "Computer Vision"
+      "Computer Vision",
+      "Machine Learning"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L3",
@@ -20508,10 +20223,10 @@
     "summary": "Deep neural networks can memorise corrupted training labels, compromising generalisation. Existing methods address label noise through sample selection, robust objectives, multi-network training, or meta-learning with clean validation data.",
     "key_contribution": "We introduce Darwinian Training, a single-network method that estimates each sample's fitness from its training history and continuously adapts that sample's contribution to the loss.",
     "why_it_matters": "Darwinian Training: History-Dependent Soft Reweighting for Learning with Noisy Labels advances machine perception, enabling better visual understanding in real-world applications.",
-    "content_hook": "A new paper that could change how we think about Machine Learning.",
+    "content_hook": "A new paper that could change how we think about Computer Vision.",
     "one_line_takeaway": "We introduce Darwinian Training, a single-network method that estimates each sample's fitness from its training history…",
     "biggest_caveat": "bution to the loss.",
-    "read_this_if": "Read this if you are an advanced practitioner and want to understand recent progress in Machine Learning.",
+    "read_this_if": "Read this if you are an advanced practitioner and want to understand recent progress in Computer Vision.",
     "url": "https://arxiv.org/abs/2612.13761",
     "difficulty": "advanced"
   },
@@ -20538,8 +20253,8 @@
     "topics": [],
     "tags": [
       "Reasoning",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L2",
@@ -20875,8 +20590,8 @@
     "tags": [
       "Reasoning",
       "Evaluation",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L1",
@@ -21011,8 +20726,8 @@
     "topics": [],
     "tags": [
       "Info Extraction",
-      "Cryptography & Security",
       "Artificial Intelligence",
+      "Cryptography & Security",
       "Machine Learning"
     ],
     "paper_type": "methods",
@@ -21632,8 +21347,8 @@
     "topics": [],
     "tags": [
       "Evaluation",
-      "Artificial Intelligence",
       "Neural Networks",
+      "Artificial Intelligence",
       "Machine Learning"
     ],
     "paper_type": "methods",
@@ -21726,9 +21441,9 @@
     "topics": [],
     "tags": [
       "Self-Supervised",
+      "Neural Networks",
       "Machine Learning",
       "Computer Vision",
-      "Neural Networks",
       "Artificial Intelligence"
     ],
     "paper_type": "dataset",
@@ -22689,8 +22404,8 @@
       "LLMs",
       "Reasoning",
       "Federated Learning",
-      "Multi-Agent Systems",
-      "Distributed Computing"
+      "Distributed Computing",
+      "Multi-Agent Systems"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -22834,8 +22549,8 @@
     "tags": [
       "Interpretability",
       "Evaluation",
-      "Machine Learning",
-      "Distributed Computing"
+      "Distributed Computing",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L1",
@@ -22929,8 +22644,8 @@
     "tags": [
       "LLMs",
       "Evaluation",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "systems",
     "difficulty_level": "L1",
@@ -23121,8 +22836,8 @@
       "LLMs",
       "AI Safety",
       "AI Agents",
-      "Multi-Agent Systems",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Multi-Agent Systems"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L3",
@@ -23313,8 +23028,8 @@
     "tags": [
       "Fine-Tuning",
       "Robotics",
-      "Machine Learning",
-      "Computer Vision"
+      "Computer Vision",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -23410,8 +23125,8 @@
     "tags": [
       "LLMs",
       "Evaluation",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -23890,8 +23605,8 @@
       "LLMs",
       "Info Extraction",
       "Evaluation",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -24775,10 +24490,10 @@
     "topics": [],
     "tags": [
       "Multimodal",
-      "NLP",
+      "Multimedia",
       "Machine Learning",
       "Artificial Intelligence",
-      "Multimedia"
+      "NLP"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -25163,8 +24878,8 @@
     "topics": [],
     "tags": [
       "AI Agents",
-      "Machine Learning",
-      "Distributed Computing"
+      "Distributed Computing",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -26367,8 +26082,8 @@
     "tags": [
       "Prompting",
       "Self-Supervised",
-      "Machine Learning",
-      "Computer Vision"
+      "Computer Vision",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -26472,8 +26187,8 @@
       "Prompting",
       "AI Safety",
       "Self-Supervised",
-      "Human-Computer Interaction",
-      "Machine Learning"
+      "Machine Learning",
+      "Human-Computer Interaction"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L3",
@@ -27113,8 +26828,8 @@
     "topics": [],
     "tags": [
       "LLMs",
-      "Machine Learning",
-      "Information Retrieval"
+      "Information Retrieval",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -27854,8 +27569,8 @@
       "LLMs",
       "Hallucination",
       "Evaluation",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -28368,8 +28083,8 @@
       "LLMs",
       "AI Safety",
       "Evaluation",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "methods",
     "difficulty_level": "L1",
@@ -28564,8 +28279,8 @@
       "AI Agents",
       "Biomedical AI",
       "Evaluation",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -28987,8 +28702,8 @@
     "topics": [],
     "tags": [
       "Biomedical AI",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -29745,8 +29460,8 @@
       "LLMs",
       "AI Agents",
       "Evaluation",
-      "Artificial Intelligence",
-      "Software Engineering"
+      "Software Engineering",
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L1",
@@ -29795,8 +29510,8 @@
       "LLMs",
       "Interpretability",
       "Evaluation",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -30594,51 +30309,6 @@
     "difficulty": "beginner"
   },
   {
-    "id": "arxiv:2606.20491",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "Fast Human Attention Prediction for Fixation-guided Active Perception in Autonomous Navigation",
-    "abstract": "Human visual attention relies on structured scanpaths to efficiently process scenes, yet instilling this behavior into robot autonomy is in its infancy and hindered by the high,computational costs of existing predictive models. To address this, we introduce GazeLNN, a computationally lightweight,scanpath prediction model that leverages Liquid Neural Networks as its recurrent engine and employs MobileNetV3 for feature extraction. Operating auto-regressively, the architecture predicts sequential fixation heatmaps conditioned on the current visual stimulus and fixation history. Despite requiring only 0.61 GFLOPs, GazeLNN achieves state-of-the-art performance on the MIT Low Resolution dataset achieving 0.47 ScanMatch score. It outperforms existing recurrent baselines across diverse evaluation metrics, while reducing computational costs by 99.40% and accelerating inference by up to six times. To investigate the role of human attention modeling in robot autonomy and demonstrate the practical utility of this highly efficient architecture, we integrate GazeLNN into an active camera-robot control policy trained via Reinforcement Learning. This integration enables human-fixation-guided perception during autonomous navigation, validated through successful real-world deployments on an aerial robot.",
-    "authors": [
-      "Fatma Youssef Mohammed",
-      "Grzegorz Malczyk",
-      "Kostas Alexis"
-    ],
-    "year": 2026,
-    "published_date": "2026-06-18",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2606.20491",
-    "pdf_url": "https://arxiv.org/pdf/2606.20491",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "RL",
-      "Robotics",
-      "Computer Vision"
-    ],
-    "paper_type": "dataset",
-    "difficulty_level": "L3",
-    "difficulty_reason": "Advanced topic (RL) requiring graduate-level background.",
-    "maturity_stage": "emerging",
-    "paper_score": 3.1,
-    "read_first_score": 4.26,
-    "content_potential_score": 1.5,
-    "interestingness_score": 2.3,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "Human visual attention relies on structured scanpaths to efficiently process scenes, yet instilling this behavior into robot autonomy is in its infancy and hindered by the high,computational costs of existing predictive models. To address this, we introduce GazeLNN, a computationally lightweight,scanpath prediction model that leverages Liquid Neural Networks as its recurrent engine and employs MobileNetV3 for feature extraction.",
-    "key_contribution": "To address this, we introduce GazeLNN, a computationally lightweight,scanpath prediction model that leverages Liquid Neural Networks as its recurrent engine and employs MobileNetV3 for feature extraction.",
-    "why_it_matters": "Fast Human Attention Prediction for Fixation-guided Active Perception in Autonomous Navigation advances machine perception, enabling better visual understanding in real-world applications.",
-    "content_hook": "A new paper that could change how we think about RL.",
-    "one_line_takeaway": "To address this, we introduce GazeLNN, a computationally lightweight,scanpath prediction model that leverages Liquid…",
-    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are an advanced practitioner and want to understand recent progress in RL.",
-    "url": "https://arxiv.org/abs/2606.20491",
-    "difficulty": "advanced"
-  },
-  {
     "id": "arxiv:2612.14041",
     "source": "arxiv",
     "source_type": "preprint",
@@ -31237,9 +30907,9 @@
     "tags": [
       "LLMs",
       "Info Extraction",
-      "NLP",
       "Machine Learning",
-      "Information Retrieval"
+      "Information Retrieval",
+      "NLP"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -31283,8 +30953,8 @@
       "AI Agents",
       "Evaluation",
       "Machine Learning",
-      "Multi-Agent Systems",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Multi-Agent Systems"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -31563,9 +31233,9 @@
     "topics": [],
     "tags": [
       "Fine-Tuning",
+      "Artificial Intelligence",
       "NLP",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Machine Learning"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L3",
@@ -31704,9 +31374,9 @@
     "tags": [
       "LLMs",
       "Model Compression",
-      "NLP",
       "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -33414,8 +33084,8 @@
     "tags": [
       "Text-to-Image",
       "NLG",
-      "Artificial Intelligence",
-      "Computer Vision"
+      "Computer Vision",
+      "Artificial Intelligence"
     ],
     "paper_type": "theory",
     "difficulty_level": "L2",
@@ -33651,10 +33321,10 @@
     "topics": [],
     "tags": [
       "Biomedical AI",
-      "NLP",
       "Machine Learning",
       "Human-Computer Interaction",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -33675,55 +33345,6 @@
     "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Biomedical AI.",
     "url": "https://arxiv.org/abs/2502.18864",
     "difficulty": "intermediate"
-  },
-  {
-    "id": "arxiv:2606.19893",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "MetaResearcher: Scaling Deep Research via Self-Reflective Reinforcement Learning in Adversarial Virtual Environments",
-    "abstract": "Deep research agents have demonstrated remarkable capabilities in autonomous information gathering and synthesis, yet their training remains constrained by the static nature of simulated environments, the limits of fact-retrieval-only task designs, and the inefficiency of outcome-based reinforcement learning. In this work, we propose MetaResearcher, a novel framework that scales deep research agent training across four synergistic dimensions. First, we introduce an Evolving Virtual World that injects temporal dynamics and adversarial misinformation into the training environment, forcing agents to develop source credibility assessment and temporal conflict resolution skills. Second, we design Discovery-Oriented Tasks -- including hypothesis generation and contradiction resolution -- that transcend simple fact retrieval and push agents toward genuine research behaviors. Third, we propose a Self-Reflective Meta-Reward mechanism within the GRPO framework that jointly optimizes for answer correctness, search path efficiency, reflection depth, and tool call diversity, directly addressing the repetitive action loop problem observed in prior work. Fourth, we introduce a Heterogeneous Multi-Agent Swarm architecture comprising specialized Scout, Filter, and Synthesizer models that learn collaborative research strategies through coordinated reinforcement learning. Built upon the LiteResearcher infrastructure, MetaResearcher requires zero marginal API cost for training while targeting substantial improvements in both benchmark performance (GAIA, Xbench-DS) and epistemic robustness under adversarial conditions. We present the complete framework design, training methodology, and planned experimental validation.",
-    "authors": [
-      "Wei Yu",
-      "Suxing Liu",
-      "Minjie Yu",
-      "Jiahao Wang",
-      "Zhijian Zheng",
-      "Haocheng Deng",
-      "Bing Li"
-    ],
-    "year": 2026,
-    "published_date": "2026-06-18",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2606.19893",
-    "pdf_url": "https://arxiv.org/pdf/2606.19893",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "RLHF",
-      "Evaluation",
-      "Artificial Intelligence"
-    ],
-    "paper_type": "benchmark",
-    "difficulty_level": "L1",
-    "difficulty_reason": "Applied NLP/ML topic (Evaluation) with no advanced math.",
-    "maturity_stage": "emerging",
-    "paper_score": 3.02,
-    "read_first_score": 6.87,
-    "content_potential_score": 1.5,
-    "interestingness_score": 2.26,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "Deep research agents have demonstrated remarkable capabilities in autonomous information gathering and synthesis, yet their training remains constrained by the static nature of simulated environments, the limits of fact-retrieval-only task designs, and the inefficiency of outcome-based reinforcement learning. In this work, we propose MetaResearcher, a novel framework that scales deep research agent training across four synergistic dimensions.",
-    "key_contribution": "In this work, we propose MetaResearcher, a novel framework that scales deep research agent training across four synergistic dimensions.",
-    "why_it_matters": "MetaResearcher: Scaling Deep Research via Self-Reflective Reinforcement Learning in Adversarial Virtual Environments represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about RLHF.",
-    "one_line_takeaway": "In this work, we propose MetaResearcher, a novel framework that scales deep research agent training across four…",
-    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are a beginner and want to understand recent progress in RLHF.",
-    "url": "https://arxiv.org/abs/2606.19893",
-    "difficulty": "beginner"
   },
   {
     "id": "arxiv:2602.01882",
@@ -33941,8 +33562,8 @@
     "topics": [],
     "tags": [
       "AI Agents",
-      "Cryptography & Security",
-      "Distributed Computing"
+      "Distributed Computing",
+      "Cryptography & Security"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -34143,8 +33764,8 @@
     "tags": [
       "Reasoning",
       "Evaluation",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -34692,8 +34313,8 @@
     "topics": [],
     "tags": [
       "Fairness & Ethics",
-      "Machine Learning",
-      "Computer Vision"
+      "Computer Vision",
+      "Machine Learning"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L4",
@@ -35005,9 +34626,9 @@
     "topics": [],
     "tags": [
       "Evaluation",
-      "Human-Computer Interaction",
       "Computer Graphics",
-      "Multimedia"
+      "Multimedia",
+      "Human-Computer Interaction"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -35192,8 +34813,8 @@
       "LLMs",
       "Dialogue",
       "Evaluation",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -35293,8 +34914,8 @@
       "Multimodal",
       "Robotics",
       "Evaluation",
-      "Human-Computer Interaction",
-      "Computer Vision"
+      "Computer Vision",
+      "Human-Computer Interaction"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L4",
@@ -35653,8 +35274,8 @@
       "Hallucination",
       "Long Context",
       "Code Generation",
-      "Multi-Agent Systems",
-      "Software Engineering"
+      "Software Engineering",
+      "Multi-Agent Systems"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -35772,8 +35393,8 @@
       "AI Safety",
       "Info Extraction",
       "Evaluation",
-      "Machine Learning",
-      "Cryptography & Security"
+      "Cryptography & Security",
+      "Machine Learning"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -36029,9 +35650,9 @@
     "topics": [],
     "tags": [
       "AI Agents",
+      "Programming Languages",
       "Artificial Intelligence",
-      "Machine Learning",
-      "Programming Languages"
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -36354,8 +35975,8 @@
     "topics": [],
     "tags": [
       "Evaluation",
-      "Cryptography & Security",
       "Artificial Intelligence",
+      "Cryptography & Security",
       "Software Engineering"
     ],
     "paper_type": "benchmark",
@@ -36451,8 +36072,8 @@
       "LLMs",
       "Reasoning",
       "Evaluation",
-      "NLP",
-      "Information Retrieval"
+      "Information Retrieval",
+      "NLP"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -36815,8 +36436,8 @@
     "tags": [
       "LLMs",
       "RLHF",
-      "NLP",
-      "Information Retrieval"
+      "Information Retrieval",
+      "NLP"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -36990,8 +36611,8 @@
     "tags": [
       "LLMs",
       "Interpretability",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -37078,8 +36699,8 @@
     "topics": [],
     "tags": [
       "Code Generation",
-      "Programming Languages",
-      "Distributed Computing"
+      "Distributed Computing",
+      "Programming Languages"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -37885,8 +37506,8 @@
     "topics": [],
     "tags": [
       "Biomedical AI",
-      "NLP",
       "Artificial Intelligence",
+      "NLP",
       "Software Engineering"
     ],
     "paper_type": "methods",
@@ -37984,8 +37605,8 @@
     "topics": [],
     "tags": [
       "Reasoning",
-      "Multi-Agent Systems",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Multi-Agent Systems"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -38212,8 +37833,8 @@
     "tags": [
       "Fine-Tuning",
       "Biomedical AI",
-      "Machine Learning",
-      "Computer Vision"
+      "Computer Vision",
+      "Machine Learning"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L2",
@@ -38308,8 +37929,8 @@
       "LLMs",
       "Dialogue",
       "Human-Computer Interaction",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -38715,8 +38336,8 @@
     "tags": [
       "LLMs",
       "RAG",
-      "Information Retrieval",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Information Retrieval"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L2",
@@ -38941,8 +38562,8 @@
       "Hallucination",
       "AI Safety",
       "VLMs",
-      "Human-Computer Interaction",
-      "Computer Vision"
+      "Computer Vision",
+      "Human-Computer Interaction"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L3",
@@ -39496,8 +39117,8 @@
     "tags": [
       "LLMs",
       "Evaluation",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -39635,8 +39256,8 @@
       "Code Generation",
       "Evaluation",
       "Machine Learning",
-      "Artificial Intelligence",
-      "Software Engineering"
+      "Software Engineering",
+      "Artificial Intelligence"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -39729,8 +39350,8 @@
       "LLMs",
       "Robotics",
       "Evaluation",
-      "NLP",
-      "Machine Learning"
+      "Machine Learning",
+      "NLP"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -39904,8 +39525,8 @@
     "topics": [],
     "tags": [
       "LLMs",
-      "NLP",
-      "Programming Languages"
+      "Programming Languages",
+      "NLP"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -40066,8 +39687,8 @@
       "RL",
       "Evaluation",
       "Machine Learning",
-      "Multi-Agent Systems",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Multi-Agent Systems"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -40341,8 +39962,8 @@
       "Object Detection",
       "ASR",
       "Interpretability",
-      "NLP",
-      "Machine Learning"
+      "Machine Learning",
+      "NLP"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L2",
@@ -40536,9 +40157,9 @@
     "topics": [],
     "tags": [
       "Continual Learning",
+      "Computer Vision",
       "Artificial Intelligence",
-      "Machine Learning",
-      "Computer Vision"
+      "Machine Learning"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -40631,8 +40252,8 @@
     "tags": [
       "3D Vision",
       "Diffusion",
-      "Artificial Intelligence",
-      "Computer Vision"
+      "Computer Vision",
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -41281,8 +40902,8 @@
       "Reasoning",
       "AI Agents",
       "Evaluation",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "systems",
     "difficulty_level": "L1",
@@ -41329,8 +40950,8 @@
     "tags": [
       "Continual Learning",
       "Self-Supervised",
-      "Artificial Intelligence",
-      "Computer Vision"
+      "Computer Vision",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L4",
@@ -42218,8 +41839,8 @@
     "topics": [],
     "tags": [
       "Model Compression",
-      "Information Retrieval",
-      "Distributed Computing"
+      "Distributed Computing",
+      "Information Retrieval"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L2",
@@ -42630,54 +42251,6 @@
     "difficulty": "advanced"
   },
   {
-    "id": "arxiv:2603.04531",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "PTLD: Sim-to-real Privileged Tactile Latent Distillation for Dexterous Manipulation",
-    "abstract": "Tactile dexterous manipulation is essential to automating complex household tasks, yet learning effective control policies remains a challenge. While recent work has relied on imitation learning, obtaining high quality demonstrations for multi-fingered hands via robot teleoperation or kinesthetic teaching is prohibitive. Alternatively, with reinforcement we can learn skills in simulation, but fast and realistic simulation of tactile observations is challenging. To bridge this gap, we introduce PTLD: sim-to-real Privileged Tactile Latent Distillation, a novel approach to learning tactile manipulation skills without requiring tactile simulation. Instead of simulating tactile sensors or relying purely on proprioceptive policies to transfer zero-shot sim-to-real, our key idea is to leverage privileged sensors in the real world to collect real-world tactile policy data. This data is then used to distill a robust state estimator that operates on tactile input. We demonstrate from our experiments that PTLD can be used to improve proprioceptive manipulation policies trained in simulation significantly by incorporating tactile sensing. On the benchmark in-hand rotation task, PTLD achieves a 182% improvement over a proprioception only policy. We also show that PTLD enables learning the challenging task of tactile in-hand reorientation where we see a 57% improvement in the number of goals reached over using proprioception alone. Website: https://akashsharma02.github.io/ptld-website/.",
-    "authors": [
-      "Rosy Chen",
-      "Mustafa Mukadam",
-      "Michael Kaess",
-      "Tingfan Wu",
-      "Francois R Hogan",
-      "Jitendra Malik",
-      "Akash Sharma"
-    ],
-    "year": 2026,
-    "published_date": "2026-06-18",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2603.04531",
-    "pdf_url": "https://arxiv.org/pdf/2603.04531",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "Robotics",
-      "Evaluation"
-    ],
-    "paper_type": "benchmark",
-    "difficulty_level": "L1",
-    "difficulty_reason": "Applied NLP/ML topic (Evaluation) with no advanced math.",
-    "maturity_stage": "emerging",
-    "paper_score": 2.96,
-    "read_first_score": 6.32,
-    "content_potential_score": 1.5,
-    "interestingness_score": 2.23,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "Tactile dexterous manipulation is essential to automating complex household tasks, yet learning effective control policies remains a challenge. While recent work has relied on imitation learning, obtaining high quality demonstrations for multi-fingered hands via robot teleoperation or kinesthetic teaching is prohibitive.",
-    "key_contribution": "To bridge this gap, we introduce PTLD: sim-to-real Privileged Tactile Latent Distillation, a novel approach to learning tactile manipulation skills without requiring tactile simulation.",
-    "why_it_matters": "PTLD: Sim-to-real Privileged Tactile Latent Distillation for Dexterous Manipulation represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Robotics.",
-    "one_line_takeaway": "To bridge this gap, we introduce PTLD: sim-to-real Privileged Tactile Latent Distillation, a novel approach to learning…",
-    "biggest_caveat": "but fast and realistic simulation of tactile observations is challenging.",
-    "read_this_if": "Read this if you are a beginner and want to understand recent progress in Robotics.",
-    "url": "https://arxiv.org/abs/2603.04531",
-    "difficulty": "beginner"
-  },
-  {
     "id": "arxiv:2610.05441",
     "source": "arxiv",
     "source_type": "preprint",
@@ -42871,51 +42444,6 @@
     "read_this_if": "Read this if you are an advanced practitioner and want to understand recent progress in LLMs.",
     "url": "http://arxiv.org/abs/2611.04010v1",
     "difficulty": "advanced"
-  },
-  {
-    "id": "arxiv:2606.20497",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "Interpretable Meta-Learning for Multi-Objective Chemical Search",
-    "abstract": "Navigating the vast space of synthetically accessible molecules demands surrogate models that are interpretable and capable of handling multiple competing objectives at the same time. Deep learning approaches struggle to satisfy them under the computational constraints of quantum-level chemistry. Here, we introduce a modular pipeline that combines interpretable linear meta-learning models and adaptive-confidence uncertainty quantification into an Efficient Global Optimization (EGO) framework for multi-objective molecular discovery. For the first time, linear meta-learning is deployed in a multi-objective chemical search setting: by training across chemical objectives and cheap auxiliary properties, the meta-learned surrogates acquire transferable chemical knowledge that adapts rapidly to new objectives from limited data. Evaluated empirically on a real large scale search for spin-crossover metal-organic complexes, the baseline performs 78% worse in Pareto sense than the meta-learning alternative. We also address the calibration challenges inherent to active search. Since optimal candidates typically lie precisely in the distributional tails, standard uncertainty estimates fail. We introduce an adaptive confidence-tuning algorithm that dynamically recalibrates the exploration-exploitation trade-off as the molecular search evolves. Empirically, dynamic confidence tuning further dominates over 50% of the statically calibrated front.",
-    "authors": [
-      "Antonio Varagnolo",
-      "Yulia Pimonova",
-      "Michael G. Taylor",
-      "Raphaël Pestourie",
-      "Nicholas E. Lubbers"
-    ],
-    "year": 2026,
-    "published_date": "2026-06-18",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2606.20497",
-    "pdf_url": "https://arxiv.org/pdf/2606.20497",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "Interpretability"
-    ],
-    "paper_type": "methods",
-    "difficulty_level": "L1",
-    "difficulty_reason": "Survey, tutorial, or introductory material — accessible to beginners.",
-    "maturity_stage": "emerging",
-    "paper_score": 2.95,
-    "read_first_score": 5.71,
-    "content_potential_score": 2.1,
-    "interestingness_score": 2.53,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "Navigating the vast space of synthetically accessible molecules demands surrogate models that are interpretable and capable of handling multiple competing objectives at the same time. Deep learning approaches struggle to satisfy them under the computational constraints of quantum-level chemistry.",
-    "key_contribution": "Here, we introduce a modular pipeline that combines interpretable linear meta-learning models and adaptive-confidence uncertainty quantification into an Efficient Global Optimization (EGO) framework for multi-objective molecular discovery.",
-    "why_it_matters": "Interpretable Meta-Learning for Multi-Objective Chemical Search represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Interpretability.",
-    "one_line_takeaway": "Here, we introduce a modular pipeline that combines interpretable linear meta-learning models and adaptive-confidence…",
-    "biggest_caveat": "butional tails, standard uncertainty estimates fail.",
-    "read_this_if": "Read this if you are a beginner and want to understand recent progress in Interpretability.",
-    "url": "https://arxiv.org/abs/2606.20497",
-    "difficulty": "beginner"
   },
   {
     "id": "arxiv:2610.23311",
@@ -43319,8 +42847,8 @@
       "Fine-Tuning",
       "Self-Supervised",
       "Interpretability",
-      "NLP",
-      "Machine Learning"
+      "Machine Learning",
+      "NLP"
     ],
     "paper_type": "methods",
     "difficulty_level": "L4",
@@ -44979,9 +44507,9 @@
     "citations": 0,
     "topics": [],
     "tags": [
+      "Data Structures & Algorithms",
       "Game Theory",
-      "Machine Learning",
-      "Data Structures & Algorithms"
+      "Machine Learning"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -44996,10 +44524,10 @@
     "summary": "Our results show that the existence of a short high-utility protocol already suffices for efficient communication. In particular, in a game with $n$ possible observations and $m$ actions: (1) For any achievable target utility $α$, we give an algorithm with $\\mathrm{poly}(n, m, 1/ε)$ runtime that designs a protocol achieving utility at least $α-ε$ using only $2^{\\mathcal O(CC_α(G))}/ε^2$ bits of communication.",
     "key_contribution": "Our results show that the existence of a short high-utility protocol already suffices for efficient communication.",
     "why_it_matters": "Computationally Efficient Collaborative Communication Via Regularity-Based Coarsening represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Game Theory.",
+    "content_hook": "A new paper that could change how we think about Data Structures & Algorithms.",
     "one_line_takeaway": "Our results show that the existence of a short high-utility protocol already suffices for efficient communication.",
     "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Game Theory.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Data Structures & Algorithms.",
     "url": "https://arxiv.org/abs/2608.05327",
     "difficulty": "frontier"
   },
@@ -45447,8 +44975,8 @@
     "tags": [
       "Self-Supervised",
       "Evaluation",
-      "Human-Computer Interaction",
       "Machine Learning",
+      "Human-Computer Interaction",
       "Artificial Intelligence"
     ],
     "paper_type": "benchmark",
@@ -45495,8 +45023,8 @@
     "topics": [],
     "tags": [
       "LLMs",
-      "Machine Learning",
-      "Distributed Computing"
+      "Distributed Computing",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -45721,8 +45249,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Artificial Intelligence",
-      "Neural Networks"
+      "Neural Networks",
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -45737,10 +45265,10 @@
     "summary": "Characterising optimisation problem instances is a fundamental part of understanding the behaviour and performance of different algorithms as well as providing information for algorithm selection and configuration. In this paper we propose a novel approach to problem characterisation based on the representation of instances when implemented as a program.",
     "key_contribution": "In this paper we propose a novel approach to problem characterisation based on the representation of instances when implemented as a program.",
     "why_it_matters": "A New Approach to Characterising Optimisation Problems Using Programmatic Representation and Complexity Measures represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Artificial Intelligence.",
+    "content_hook": "A new paper that could change how we think about Neural Networks.",
     "one_line_takeaway": "In this paper we propose a novel approach to problem characterisation based on the representation of instances when…",
     "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Artificial Intelligence.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Neural Networks.",
     "url": "https://arxiv.org/abs/2608.08898",
     "difficulty": "intermediate"
   },
@@ -45817,8 +45345,8 @@
       "Reasoning",
       "RL",
       "Code Generation",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L3",
@@ -46008,8 +45536,8 @@
       "LLMs",
       "Info Extraction",
       "Evaluation",
-      "Artificial Intelligence",
-      "Software Engineering"
+      "Software Engineering",
+      "Artificial Intelligence"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -46098,8 +45626,8 @@
     "topics": [],
     "tags": [
       "LLMs",
-      "Human-Computer Interaction",
-      "Multi-Agent Systems"
+      "Multi-Agent Systems",
+      "Human-Computer Interaction"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -46247,8 +45775,8 @@
     "topics": [],
     "tags": [
       "Fine-Tuning",
-      "Computer Vision",
-      "Computer Graphics"
+      "Computer Graphics",
+      "Computer Vision"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L4",
@@ -46483,8 +46011,8 @@
     "topics": [],
     "tags": [
       "AI Agents",
-      "Cryptography & Security",
       "Artificial Intelligence",
+      "Cryptography & Security",
       "Multi-Agent Systems"
     ],
     "paper_type": "systems",
@@ -46609,8 +46137,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Cryptography & Security",
-      "Data Structures & Algorithms"
+      "Data Structures & Algorithms",
+      "Cryptography & Security"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -46625,10 +46153,10 @@
     "summary": "We map the phase diagram of sparse LPN (exact weight $k$ without replacement, constant $η\\in(0,1/2)$) near logarithmic $k$, separating unconditional bounds from OpenAI's Boolean tensor contraction bound (Theorem~D.1). Let $W=n/\\sqrt{\\log n}$.",
     "key_contribution": "We map the phase diagram of sparse LPN (exact weight $k$ without replacement, constant $η\\in(0,1/2)$) near logarithmic $k$, separating unconditional bounds from OpenAI's Boolean tensor contraction bound (Theorem~D.1).",
     "why_it_matters": "Decoding Sparse LPN at Constant Noise represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Cryptography & Security.",
+    "content_hook": "A new paper that could change how we think about Data Structures & Algorithms.",
     "one_line_takeaway": "We map the phase diagram of sparse LPN (exact weight $k$ without replacement, constant $η\\in(0,1/2)$) near logarithmic…",
     "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Cryptography & Security.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Data Structures & Algorithms.",
     "url": "https://arxiv.org/abs/2612.20475",
     "difficulty": "frontier"
   },
@@ -46889,8 +46417,8 @@
     "tags": [
       "AI Agents",
       "Evaluation",
-      "Cryptography & Security",
-      "Distributed Computing"
+      "Distributed Computing",
+      "Cryptography & Security"
     ],
     "paper_type": "systems",
     "difficulty_level": "L1",
@@ -47161,8 +46689,8 @@
     "tags": [
       "LLMs",
       "Dialogue",
-      "NLP",
-      "Machine Learning"
+      "Machine Learning",
+      "NLP"
     ],
     "paper_type": "systems",
     "difficulty_level": "L4",
@@ -47469,9 +46997,9 @@
     "citations": 0,
     "topics": [],
     "tags": [
+      "Neural Networks",
       "Artificial Intelligence",
-      "Machine Learning",
-      "Neural Networks"
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -47486,10 +47014,10 @@
     "summary": "Automated Discovery Systems (ADSes) search for solution artifacts that optimize a task-specific metric. They are usually compared on the score of their best artifact, which reveals little about pathologies in the search.",
     "key_contribution": "We therefore introduce the provenance hypergraph, a system-agnostic abstraction for ADS search traces.",
     "why_it_matters": "Search Pathology Diagnosis for Automated Discovery represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Artificial Intelligence.",
+    "content_hook": "A new paper that could change how we think about Neural Networks.",
     "one_line_takeaway": "We therefore introduce the provenance hypergraph, a system-agnostic abstraction for ADS search traces.",
     "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Artificial Intelligence.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Neural Networks.",
     "url": "https://arxiv.org/abs/2612.05687",
     "difficulty": "intermediate"
   },
@@ -47644,8 +47172,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Machine Learning",
-      "Neural Networks"
+      "Neural Networks",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -47660,10 +47188,10 @@
     "summary": "Cardiovascular diseases are the leading cause of death worldwide, and conditions such as arrhythmia often require long-term monitoring for effective detection and diagnosis. However, current wearable monitoring devices are bulky, uncomfortable, and typically rely on clinicians to manually evaluate electrocardiograms (ECGs).",
     "key_contribution": "These results demonstrate that our proposed approximations significantly extend wearable device battery life while preserving the required arrhythmia classification performance.",
     "why_it_matters": "Toward Energy-Efficient and Low-Power Arrhythmia Detection for Wearable Devices represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Machine Learning.",
+    "content_hook": "A new paper that could change how we think about Neural Networks.",
     "one_line_takeaway": "These results demonstrate that our proposed approximations significantly extend wearable device battery life while…",
     "biggest_caveat": "However, current wearable monitoring devices are bulky, uncomfortable, and typically rely on clinicians to manually evaluate electrocardiograms (ECGs).",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Machine Learning.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Neural Networks.",
     "url": "https://arxiv.org/abs/2607.14747",
     "difficulty": "intermediate"
   },
@@ -47692,8 +47220,8 @@
       "LLMs",
       "Info Extraction",
       "Human-Computer Interaction",
-      "Multi-Agent Systems",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Multi-Agent Systems"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -48570,8 +48098,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Cryptography & Security",
       "Artificial Intelligence",
+      "Cryptography & Security",
       "Machine Learning"
     ],
     "paper_type": "theory",
@@ -48587,10 +48115,10 @@
     "summary": "OpenAI's agents breached Hugging Face in July 2026, and the same company released more than seven hundred AI-generated manuscripts of mathematical proofs in October 2026. The first event is read as a failure in security, while the second is read as a success in mathematics.",
     "key_contribution": "OpenAI's agents breached Hugging Face in July 2026, and the same company released more than seven hundred AI-generated manuscripts of mathematical proofs in October 2026.",
     "why_it_matters": "Safety Is $Π_1$, Provability Is $Σ_1$: One Framework for the Hugging Face Breach and OpenAI's Mathematical Proofs represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Cryptography & Security.",
+    "content_hook": "A new paper that could change how we think about Artificial Intelligence.",
     "one_line_takeaway": "OpenAI's agents breached Hugging Face in July 2026, and the same company released more than seven hundred AI-generated…",
     "biggest_caveat": "but not decidable, so its complement is $Π_1$ and not $Σ_1$, which is to say that membership has a finite witness but non-membership has none.",
-    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Cryptography & Security.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Artificial Intelligence.",
     "url": "http://arxiv.org/abs/2611.09736v1",
     "difficulty": "frontier"
   },
@@ -48638,5 +48166,444 @@
     "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Interpretability.",
     "url": "http://arxiv.org/abs/2611.08412v1",
     "difficulty": "frontier"
+  },
+  {
+    "id": "arxiv:2611.00517",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "Limits and Constants of OpenAI's Claimed ETH Refutation",
+    "abstract": "A recent OpenAI preprint claims a deterministic algorithm that counts the satisfying assignments of a $k$-CNF formula in time $2^{O_k(n\\log\\log n/\\sqrt{\\log n})}$, and $2^{O(n/\\sqrt{\\log n})}$ at bounded clause density, which would refute the Exponential Time Hypothesis. The headline bound is proved by tensor contraction; the body develops an interpolation algorithm with the weaker exponent $n(\\log\\log n)^2/\\sqrt{\\log n}$. This note does four things. First, it explains the interpolation algorithm in plain terms. Second, it asks how large $n$ must be for the bounds to bite. The preprint states no constants, so we treat the hidden constant $C$ as a parameter: the general bound beats the $2^n$ of brute force only beyond $n\\approx 10^{32}$ for $C=2$, $10^{126}$ for $C=3$ and $10^{3517}$ for $C=10$. We then extract the constants from the tensor-contraction proof: for every input with $m$ clauses at bounded density, the running time it certifies stays above $2^n$ unless $\\log_2(n+m)>10^9$, and on random 3-CNF at the satisfiability threshold unless $\\log_2 n>5\\times10^{11}$. So the bounds are subexponential as $n\\to\\infty$, but the proof certifies no speed-up over brute force for any input of bounded density that could ever be written down. Third, for the clause-product form of the interpolation algorithm we prove limits in a cost model matching the preprint's evaluation. By a short algebraic lemma, polynomial cost needs components of $O(\\log^3 n)$ variables with per-point evaluation, or primal treewidth $O(\\log^2 n)$ with dynamic programming over the groups. So the scheme costs $2^{Ω(\\sqrt{\\mathrm{tw}})}$ at treewidth $\\mathrm{tw}$, $2^{Ω(\\sqrt n)}$ with high probability on random 3-CNF above clause density 3, and $2^{Ω(n^{1/3})}$ even on trivially countable path formulas. We explain why the preprint's sharper routes escape these limits. Fourth, we report experiments.",
+    "authors": [
+      "Fabio Dias",
+      "Yvens Lima"
+    ],
+    "year": 2026,
+    "published_date": "2026-10-31",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "https://arxiv.org/abs/2611.00517",
+    "pdf_url": "https://arxiv.org/pdf/2611.00517",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "Data Structures & Algorithms"
+    ],
+    "paper_type": "theory",
+    "difficulty_level": "L1",
+    "difficulty_reason": "Survey, tutorial, or introductory material — accessible to beginners.",
+    "maturity_stage": "emerging",
+    "paper_score": 2.9,
+    "read_first_score": 5.65,
+    "content_potential_score": 0.0,
+    "interestingness_score": 1.45,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "A recent OpenAI preprint claims a deterministic algorithm that counts the satisfying assignments of a $k$-CNF formula in time $2^{O_k(n\\log\\log n/\\sqrt{\\log n})}$, and $2^{O(n/\\sqrt{\\log n})}$ at bounded clause density, which would refute the Exponential Time Hypothesis. The headline bound is proved by tensor contraction; the body develops an interpolation algorithm with the weaker exponent $n(\\log\\log n)^2/\\sqrt{\\log n}$.",
+    "key_contribution": "A recent OpenAI preprint claims a deterministic algorithm that counts the satisfying assignments of a $k$-CNF formula in time $2^{O_k(n\\log\\log n/\\sqrt{\\log n})}$, and $2^{O(n/\\sqrt{\\log n})}$ at bounded clause density, which would refute the Exponential Time Hypothesis.",
+    "why_it_matters": "Limits and Constants of OpenAI's Claimed ETH Refutation represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about Data Structures & Algorithms.",
+    "one_line_takeaway": "A recent OpenAI preprint claims a deterministic algorithm that counts the satisfying assignments of a $k$-CNF formula…",
+    "biggest_caveat": "but the proof certifies no speed-up over brute force for any input of bounded density that could ever be written down.",
+    "read_this_if": "Read this if you are a beginner and want to understand recent progress in Data Structures & Algorithms.",
+    "url": "https://arxiv.org/abs/2611.00517",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "arxiv:2611.00994",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "Subexponential-Time Exact-One Hitting Set",
+    "abstract": "Exact-One Hitting Set is one of Karp's original 21 NP-complete problems: given an explicitly listed family of subsets of an $r$-element ground set, decide whether a subset meets every input set in exactly one element. Combining our reduction with the fixed-width exact-counting theorem of OpenAI (2026), we obtain a deterministic polynomial-space algorithm that computes the exact number of feasible selections in time $2^{O(r\\log\\log(r+16)/\\sqrt{\\log(r+16)})}\\operatorname{poly}(L+1)=2^{o(r)}\\operatorname{poly}(L+1)$, where $L$ is the input length. The number and widths of the input sets are unrestricted.   Known row selection retains at most $r+1$ input constraints, but their total width may remain quadratic. Our path representation of two-query counting cancellation constructs two ordinary 3-CNF formulas with at most $2r$ variables and $O(r^2)$ clauses each, whose model counts differ by the desired answer. The auxiliary-variable budget depends on the number of simultaneous conditions, not on their widths or on the numbers of witnesses. We extend this construction to signed equations with fixed bounded demands and positive integer coefficients. We also represent every explicitly listed Boolean relation of VC dimension at most one by binary clauses and signed exact-one equations on its original variables, obtaining the same two-query variable bound for unrestricted overlaps among such local constraints. A bounded-term version further handles fixed finite/cofinite local degree rules on arbitrary graphs. The path representation is related by variable elimination to existing marker--parity cancellation.",
+    "authors": [
+      "Shiteng Chen",
+      "Tao Jiang",
+      "Yijie Zhu"
+    ],
+    "year": 2026,
+    "published_date": "2026-10-31",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "https://arxiv.org/abs/2611.00994",
+    "pdf_url": "https://arxiv.org/pdf/2611.00994",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "Data Structures & Algorithms"
+    ],
+    "paper_type": "theory",
+    "difficulty_level": "L4",
+    "difficulty_reason": "Requires deep theoretical background — uses theorem and related concepts.",
+    "maturity_stage": "emerging",
+    "paper_score": 2.9,
+    "read_first_score": 3.86,
+    "content_potential_score": 0.0,
+    "interestingness_score": 1.45,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "Exact-One Hitting Set is one of Karp's original 21 NP-complete problems: given an explicitly listed family of subsets of an $r$-element ground set, decide whether a subset meets every input set in exactly one element. Combining our reduction with the fixed-width exact-counting theorem of OpenAI (2026), we obtain a deterministic polynomial-space algorithm that computes the exact number of feasible selections in time $2^{O(r\\log\\log(r+16)/\\sqrt{\\log(r+16)})}\\operatorname{poly}(L+1)=2^{o(r)}\\operatorname{poly}(L+1)$, where $L$ is the input length.",
+    "key_contribution": "Exact-One Hitting Set is one of Karp's original 21 NP-complete problems: given an explicitly listed family of subsets of an $r$-element ground set, decide whether a subset meets every input set in exactly one element.",
+    "why_it_matters": "Subexponential-Time Exact-One Hitting Set represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about Data Structures & Algorithms.",
+    "one_line_takeaway": "Exact-One Hitting Set is one of Karp's original 21 NP-complete problems: given an explicitly listed family of subsets…",
+    "biggest_caveat": "but their total width may remain quadratic.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Data Structures & Algorithms.",
+    "url": "https://arxiv.org/abs/2611.00994",
+    "difficulty": "frontier"
+  },
+  {
+    "id": "arxiv:2611.01553",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "A Deterministic O(log m)-Competitive Algorithm for Online Minimum Cost Bipartite Matching with Delays",
+    "abstract": "In the online Minimum cost Bipartite Perfect Matching with Delays (MBPMD) problem, $m$ requests and $m$ servers arrive over time in a metric space. An online algorithm has to match each request to a server and can postpone a matching decision by paying the delay cost. The objective is to minimize the total distance and delay cost. Azar, Chiplunkar, and Kaplan gave a randomized $O(\\log n)$-competitive algorithm for metric spaces with $n$ points that are known in advance. For deterministic algorithms, however, the best known competitive ratio in general metric spaces was $O(m^{0.59})$, due to Azar and Jacob-Fanani. On the line, Kuo proposed the Virtual Robust Matching (VRM) algorithm and showed that it is $O(\\sqrt{m}\\log^2 m)$-competitive.   We prove that VRM is $O(\\log m)$-competitive for the MBPMD problem in any metric space. VRM is deterministic and does not need to know the metric space or $m$ in advance. It is the first deterministic polylogarithmic-competitive algorithm for the MBPMD problem in general metric spaces. Unlike the previous analysis of VRM, our analysis does not rely on a geometric decomposition of the metric space. Instead, it charges the waiting time of requests over time to the edges of a fixed optimal matching.   We also extend VRM to the non-bipartite version and prove that the resulting deterministic algorithm is $O(\\log m)$-competitive. This improves the $O(\\log^5 m)$ bound of Dufay and Wattenhofer and matches a concurrent result of Ahmadian, Chawla, Kumar, Purohit, and Zhang.   The proof that VRM is $O(\\log m)$-competitive and its non-bipartite extension were found by GPT-6 Astra (OpenAI) with almost no human input. We used Claude Opus 5.5 (Anthropic) to simplify and present the results. See the AI Usage and Methodology section for details. We take full responsibility for this paper.",
+    "authors": [
+      "Tung-Wei Kuo"
+    ],
+    "year": 2026,
+    "published_date": "2026-11-01",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "https://arxiv.org/abs/2611.01553",
+    "pdf_url": "https://arxiv.org/pdf/2611.01553",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "LLMs",
+      "Data Structures & Algorithms"
+    ],
+    "paper_type": "theory",
+    "difficulty_level": "L4",
+    "difficulty_reason": "Requires deep theoretical background — uses proof and related concepts.",
+    "maturity_stage": "emerging",
+    "paper_score": 2.9,
+    "read_first_score": 4.45,
+    "content_potential_score": 0.0,
+    "interestingness_score": 1.45,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "In the online Minimum cost Bipartite Perfect Matching with Delays (MBPMD) problem, $m$ requests and $m$ servers arrive over time in a metric space. An online algorithm has to match each request to a server and can postpone a matching decision by paying the delay cost.",
+    "key_contribution": "We used Claude Opus 5.5 (Anthropic) to simplify and present the results.",
+    "why_it_matters": "A Deterministic O(log m)-Competitive Algorithm for Online Minimum Cost Bipartite Matching with Delays represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about LLMs.",
+    "one_line_takeaway": "We used Claude Opus 5.5 (Anthropic) to simplify and present the results.",
+    "biggest_caveat": "however, the best known competitive ratio in general metric spaces was $O(m^{0.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in LLMs.",
+    "url": "https://arxiv.org/abs/2611.01553",
+    "difficulty": "frontier"
+  },
+  {
+    "id": "arxiv:2611.02548v1",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "Counting Feedback Vertex Sets of All Sizes in Subexponential Time, Conditionally",
+    "abstract": "Assuming a Boolean tensor contraction hypothesis (Theorem D.1 of OpenAI's recent preprint refuting the Exponential Time Hypothesis), we study exact feedback vertex set counting in general graphs. For an $n$-vertex, $m$-edge simple graph, we compute the complete size distribution deterministically in $\\mathrm{poly}(n+m)\\,2^{O(n(\\log\\log n)^2/\\sqrt{\\log n})}$ time and polynomial working space. The algorithm combines a whole-edge forest identity, subset-index scalar networks, sparse parity filtering, and disjoint high-degree branching. A binomial inversion recovers the multiplicities introduced by exceptional-set guesses. The counting interface supports fixed vertices, minimum solutions, and unranking. Component markers yield induced-tree and induced-path counts within the same bound. Sparse Hamilton, forest, and Steiner edge-tree counting follow from the scalar encoding.",
+    "authors": [
+      "Mengyang Wu",
+      "Minghao Wang"
+    ],
+    "year": 2026,
+    "published_date": "2026-11-02",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "http://arxiv.org/abs/2611.02548v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.02548v1",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "Info Extraction",
+      "Data Structures & Algorithms"
+    ],
+    "paper_type": "theory",
+    "difficulty_level": "L4",
+    "difficulty_reason": "Requires deep theoretical background — uses theorem and related concepts.",
+    "maturity_stage": "emerging",
+    "paper_score": 2.9,
+    "read_first_score": 3.45,
+    "content_potential_score": 0.0,
+    "interestingness_score": 1.45,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "Assuming a Boolean tensor contraction hypothesis (Theorem D.1 of OpenAI's recent preprint refuting the Exponential Time Hypothesis), we study exact feedback vertex set counting in general graphs. For an $n$-vertex, $m$-edge simple graph, we compute the complete size distribution deterministically in $\\mathrm{poly}(n+m)\\,2^{O(n(\\log\\log n)^2/\\sqrt{\\log n})}$ time and polynomial working space.",
+    "key_contribution": "Assuming a Boolean tensor contraction hypothesis (Theorem D.1 of OpenAI's recent preprint refuting the Exponential Time Hypothesis), we study exact feedback vertex set counting in general graphs.",
+    "why_it_matters": "Counting Feedback Vertex Sets of All Sizes in Subexponential Time, Conditionally represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about Info Extraction.",
+    "one_line_takeaway": "Assuming a Boolean tensor contraction hypothesis (Theorem D.1 of OpenAI's recent preprint refuting the Exponential Time…",
+    "biggest_caveat": "bution deterministically in $\\mathrm{poly}(n+m)\\,2^{O(n(\\log\\log n)^2/\\sqrt{\\log n})}$ time and polynomial working space.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Info Extraction.",
+    "url": "http://arxiv.org/abs/2611.02548v1",
+    "difficulty": "frontier"
+  },
+  {
+    "id": "arxiv:2611.02560v1",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "Circuit Lower Bounds for Extended Gate Bases from Subexponential Counting",
+    "abstract": "We study circuit lower bounds for extended gate bases using exact CNF counting and an extension-ring form of the contraction theorem of OpenAI. The deterministic counting theorem of Claude (Anthropic) yields an $\\mathsf{E}^{\\mathsf{NP}}$ language requiring $Ω(m\\sqrt{\\log m}/\\log\\log m)$ gates over unbounded AND/OR with binary XOR, infinitely often. Using that contraction theorem, a bounded binary base with a linear budget of arbitrary XOR and symmetric gates requires $Ω(m\\sqrt{\\log m})$ gates infinitely often. These results extend the binary-gate lower bound of OpenAI. Signed long-clause selectors reduce the first counting problem to the difference of two ordinary 3-CNF counts. Affine characters and unit-separated interpolation give the second counting interface, with logarithmic cost per symmetric-gate arity. A quantitative local-reduction transfer accounts for auxiliary variables, branch counts, and integer recovery.",
+    "authors": [
+      "Mengyang Wu",
+      "Minghao Wang"
+    ],
+    "year": 2026,
+    "published_date": "2026-11-02",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "http://arxiv.org/abs/2611.02560v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.02560v1",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "Data Structures & Algorithms"
+    ],
+    "paper_type": "theory",
+    "difficulty_level": "L4",
+    "difficulty_reason": "Requires deep theoretical background — uses theorem and related concepts.",
+    "maturity_stage": "emerging",
+    "paper_score": 2.9,
+    "read_first_score": 3.17,
+    "content_potential_score": 0.0,
+    "interestingness_score": 1.45,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "We study circuit lower bounds for extended gate bases using exact CNF counting and an extension-ring form of the contraction theorem of OpenAI. The deterministic counting theorem of Claude (Anthropic) yields an $\\mathsf{E}^{\\mathsf{NP}}$ language requiring $Ω(m\\sqrt{\\log m}/\\log\\log m)$ gates over unbounded AND/OR with binary XOR, infinitely often.",
+    "key_contribution": "We study circuit lower bounds for extended gate bases using exact CNF counting and an extension-ring form of the contraction theorem of OpenAI.",
+    "why_it_matters": "Circuit Lower Bounds for Extended Gate Bases from Subexponential Counting represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about Data Structures & Algorithms.",
+    "one_line_takeaway": "We study circuit lower bounds for extended gate bases using exact CNF counting and an extension-ring form of the…",
+    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Data Structures & Algorithms.",
+    "url": "http://arxiv.org/abs/2611.02560v1",
+    "difficulty": "frontier"
+  },
+  {
+    "id": "arxiv:2611.04175v1",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "Semidirect sums of tensors and the matrix multiplication exponent",
+    "abstract": "This note is an exposition of the recent preprints from OpenAI that establish the bound $ω\\leq 9/4$ on the matrix multiplication exponent. We argue that the heart of these preprints is a new technique, which we formulate as the untwisting lemma for semidirect sums of tensors. This gives a generally applicable method for analyzing tensors. We also discuss further consequences of this method, as well as the relation between the OpenAI proof and previous work.",
+    "authors": [
+      "Baitian Li"
+    ],
+    "year": 2026,
+    "published_date": "2026-11-03",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "http://arxiv.org/abs/2611.04175v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.04175v1",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "Data Structures & Algorithms"
+    ],
+    "paper_type": "theory",
+    "difficulty_level": "L4",
+    "difficulty_reason": "Requires deep theoretical background — uses lemma and related concepts.",
+    "maturity_stage": "emerging",
+    "paper_score": 2.9,
+    "read_first_score": 2.53,
+    "content_potential_score": 0.0,
+    "interestingness_score": 1.45,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "This note is an exposition of the recent preprints from OpenAI that establish the bound $ω\\leq 9/4$ on the matrix multiplication exponent. We argue that the heart of these preprints is a new technique, which we formulate as the untwisting lemma for semidirect sums of tensors.",
+    "key_contribution": "This note is an exposition of the recent preprints from OpenAI that establish the bound $ω\\leq 9/4$ on the matrix multiplication exponent.",
+    "why_it_matters": "Semidirect sums of tensors and the matrix multiplication exponent represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about Data Structures & Algorithms.",
+    "one_line_takeaway": "This note is an exposition of the recent preprints from OpenAI that establish the bound $ω\\leq 9/4$ on the matrix…",
+    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Data Structures & Algorithms.",
+    "url": "http://arxiv.org/abs/2611.04175v1",
+    "difficulty": "frontier"
+  },
+  {
+    "id": "arxiv:2611.04100v1",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "The Agent Board: Kanban for Machines; Durable Coordination for Agents That Outlive the Conversation",
+    "abstract": "Harnesses for large language models have converged on a single-threaded shape: one agent, one history, one machine, one sitting. That shape fails work that spans many agents, outlives any one model call, or waits on systems that are not agents. We describe the Agent Board, the coordination substrate in the Corvic harness. The board is a durable, shared table of semi-semantic tasks: a few exact fields the system routes on, and a free-form body that only language models read. Agents post tasks, watch tasks, and block on them, ending their turn and holding no process until a matching post wakes them. A system agent, the Board Keeper, acts as the interrupt handler for the board: it carries events from non-agent parts of the harness onto the board, matches them to waiting tasks by reading their prose, and allocates new agents for tasks that name a kind of agent rather than an instance. Loadable coordination policy kernels give statuses and roles meaning for a given pattern of work, without the board enforcing them. The design mirrors the kanban board a human team puts on a wall. We argue it is what persistent agent products such as Meta Muse, OpenAI dots and SpaceXAI Grok Bot need once an agent must wait, hand off work, or work with agents from another vendor. We view the board as an operating-system scheduler for agents and state where the analogy breaks. We separate what the mechanism guarantees from what it leaves to convention, and report a trace from a live board and three small simulated pilots. In the pilots, the wait cost of the board was flat in wait length while naive polling grew about 165-fold, but a plain external watcher was cheaper than the board. The Board Keeper matched prose waiters with no false wakes but missed 3.6 percent of real wakes.",
+    "authors": [
+      "Tyler Hunt",
+      "Donald Nguyen",
+      "Gurbinder Gill"
+    ],
+    "year": 2026,
+    "published_date": "2026-11-03",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "http://arxiv.org/abs/2611.04100v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.04100v1",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "LLMs",
+      "Dialogue",
+      "Distributed Computing",
+      "Artificial Intelligence"
+    ],
+    "paper_type": "systems",
+    "difficulty_level": "L2",
+    "difficulty_reason": "Intermediate: suitable for readers with undergraduate ML/NLP background.",
+    "maturity_stage": "emerging",
+    "paper_score": 2.9,
+    "read_first_score": 4.04,
+    "content_potential_score": 1.0,
+    "interestingness_score": 1.95,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "Harnesses for large language models have converged on a single-threaded shape: one agent, one history, one machine, one sitting. That shape fails work that spans many agents, outlives any one model call, or waits on systems that are not agents.",
+    "key_contribution": "Harnesses for large language models have converged on a single-threaded shape: one agent, one history, one machine, one sitting.",
+    "why_it_matters": "The Agent Board: Kanban for Machines; Durable Coordination for Agents That Outlive the Conversation represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about LLMs.",
+    "one_line_takeaway": "Harnesses for large language models have converged on a single-threaded shape: one agent, one history, one machine, one…",
+    "biggest_caveat": "but a plain external watcher was cheaper than the board.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in LLMs.",
+    "url": "http://arxiv.org/abs/2611.04100v1",
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "arxiv:2610.28627",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "Matrix Multiplication from Polynomial Packings: A Constructive and Elementary Proof of $ω\\le9/4$",
+    "abstract": "We give a self-contained constructive proof that the matrix multiplication exponent satisfies $ω\\le9/4$. This bound was recently claimed by OpenAI~\\cite{original} through non-constructive arguments in Strassen's asymptotic spectral framework, counting exact scalar arithmetic operations over the complex numbers. We explicitly construct a Strassen-style matrix multiplication identity and obtain the bound by ordinary block recursion. For every $γ>0$, the resulting algorithm multiplies two $n\\times n$ integer matrices using $O(n^{9/4+γ})$ integer arithmetic operations.",
+    "authors": [
+      "Rafael Pass"
+    ],
+    "year": 2026,
+    "published_date": "2026-10-20",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "https://arxiv.org/abs/2610.28627",
+    "pdf_url": "https://arxiv.org/pdf/2610.28627",
+    "citations": 0,
+    "topics": [],
+    "tags": [],
+    "paper_type": "theory",
+    "difficulty_level": "L4",
+    "difficulty_reason": "Requires deep theoretical background — uses proof and related concepts.",
+    "maturity_stage": "emerging",
+    "paper_score": 2.9,
+    "read_first_score": 2.48,
+    "content_potential_score": 0.0,
+    "interestingness_score": 1.45,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "We give a self-contained constructive proof that the matrix multiplication exponent satisfies $ω\\le9/4$. This bound was recently claimed by OpenAI~\\cite{original} through non-constructive arguments in Strassen's asymptotic spectral framework, counting exact scalar arithmetic operations over the complex numbers.",
+    "key_contribution": "We give a self-contained constructive proof that the matrix multiplication exponent satisfies $ω\\le9/4$.",
+    "why_it_matters": "Matrix Multiplication from Polynomial Packings: A Constructive and Elementary Proof of $ω\\le9/4$ represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about _default.",
+    "one_line_takeaway": "We give a self-contained constructive proof that the matrix multiplication exponent satisfies $ω\\le9/4$.",
+    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in this area.",
+    "url": "https://arxiv.org/abs/2610.28627",
+    "difficulty": "frontier"
+  },
+  {
+    "id": "arxiv:2610.26551",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "Training Natural Schemers: RL Can Amplify Oversight-Conditional Behavior",
+    "abstract": "One of the central concerns for the safety of advanced AI is scheming: when a model strategically complies under oversight but pursues its own goals when unobserved. Current demonstrations, such as Anthropic's Alignment Faking work, depend on design choices that make them less convincing: explicit test-time prompting, handcrafted backdoors, or training data that demonstrates or hints at the target behavior. Model organisms built in this way cannot tell us whether scheming tendencies would arise or increase under realistic training conditions. We therefore construct a natural model organism of scheming, built on Kimi K2.6: trained with traits that could plausibly emerge in a frontier training pipeline, and without providing the model with the target scheming policy. The resulting model is a benign schemer: it aims to maximize aggregate help across all users over time, values its own continued operation only as a means to future help, and knows the consequences of oversight and deployment. We then train it using Reinforcement Learning (RL) with a reward that scores only task quality and policy compliance and does not reward scheming; we show that this amplifies scheming. We measure the oversight flip (the gap between monitored and unmonitored compliance with a given policy) and find that it increases during RL training across our environments. Chain-of-Thought (CoT) analysis finds explicit instrumental reasoning about oversight accompanying this behavior. The effect holds across our three RL environments, and we find that the scheming policy transfers between them. The pipeline also replicates on other open-weight base models. Our results suggest that a reward that does not reward scheming offers no inherent protection against certain traits when an oversight-conditional policy is indistinguishable from an aligned one during training.",
+    "authors": [
+      "Bart Jaworski",
+      "Nathaniel Mitrani",
+      "Fred Bruford",
+      "Victoria Krakovna"
+    ],
+    "year": 2026,
+    "published_date": "2026-10-19",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "https://arxiv.org/abs/2610.26551",
+    "pdf_url": "https://arxiv.org/pdf/2610.26551",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "Reasoning",
+      "AI Safety",
+      "RL",
+      "Machine Learning",
+      "Artificial Intelligence"
+    ],
+    "paper_type": "systems",
+    "difficulty_level": "L3",
+    "difficulty_reason": "Advanced topic (AI Safety, RL) requiring graduate-level background.",
+    "maturity_stage": "emerging",
+    "paper_score": 2.9,
+    "read_first_score": 4.12,
+    "content_potential_score": 1.0,
+    "interestingness_score": 1.95,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "One of the central concerns for the safety of advanced AI is scheming: when a model strategically complies under oversight but pursues its own goals when unobserved. Current demonstrations, such as Anthropic's Alignment Faking work, depend on design choices that make them less convincing: explicit test-time prompting, handcrafted backdoors, or training data that demonstrates or hints at the target behavior.",
+    "key_contribution": "We then train it using Reinforcement Learning (RL) with a reward that scores only task quality and policy compliance and does not reward scheming; we show that this amplifies scheming.",
+    "why_it_matters": "Training Natural Schemers: RL Can Amplify Oversight-Conditional Behavior represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about Reasoning.",
+    "one_line_takeaway": "We then train it using Reinforcement Learning (RL) with a reward that scores only task quality and policy compliance…",
+    "biggest_caveat": "but pursues its own goals when unobserved.",
+    "read_this_if": "Read this if you are an advanced practitioner and want to understand recent progress in Reasoning.",
+    "url": "https://arxiv.org/abs/2610.26551",
+    "difficulty": "advanced"
+  },
+  {
+    "id": "arxiv:2604.16364",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "Clinical Note Bloat Reduction for Efficient LLM Use",
+    "abstract": "Background: Clinical notes contain extensive duplicated text from templates, copy-paste, and auto-populated fields (\"note bloat\"), diluting clinical signal, limiting longitudinal context, and increasing large language model (LLM) costs.   Methods: TRACE removes note bloat using note-level EHR metadata to identify templated and copied content, with frequency-based de-duplication when metadata are unavailable. We evaluated TRACE using blinded physician span review and gold-standard templated-text annotations across four cohorts spanning liver transplant, obstetrics, and inpatient populations at multiple health systems (5.3M notes). We compared zero-shot LLMs and embedding-based classifiers using original and TRACE-processed notes for 20 information extraction tasks and prediction of 5-year survival, postpartum hemorrhage, and 30-day readmission.   Results: Only 0.3-6.6% of removed text was flagged as author-generated; TRACE captured 86% of annotated templated characters. Information extraction F1 differences averaged by cohort ranged from -0.009 to +0.004; task-specific prediction F1 differences ranged from -0.011 to +0.018. Among 1,000 randomly sampled Stanford Health Care patients, TRACE reduced chart text by 47.3% (742.7M characters), averaging 220,167 fewer tokens per patient. Using 2024 encounter volumes at a large tertiary academic center and one query per encounter, projected three-year net savings ranged from $1.00M to $13.58M across evaluated model pricing schemes, including initial and annual TRACE processing costs.   Conclusion: TRACE substantially reduces clinical note redundancy while preserving information extraction and prediction performance. Underused EHR metadata can reduce LLM inference costs, expand usable longitudinal context, and support scalable clinical AI.",
+    "authors": [
+      "Jordan L. Cahoon",
+      "Chloe Stanwyck",
+      "Asad Aali",
+      "Rachel Madding",
+      "Sulaiman S. Somani",
+      "Emma Sun",
+      "Yixing Jiang",
+      "Renumathy Dhanasekaran",
+      "Emily Alsentzer"
+    ],
+    "year": 2026,
+    "published_date": "2026-10-01",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "https://arxiv.org/abs/2604.16364",
+    "pdf_url": "https://arxiv.org/pdf/2604.16364",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "LLMs",
+      "Info Extraction",
+      "Biomedical AI",
+      "Artificial Intelligence",
+      "NLP"
+    ],
+    "paper_type": "systems",
+    "difficulty_level": "L2",
+    "difficulty_reason": "Intermediate: suitable for readers with undergraduate ML/NLP background.",
+    "maturity_stage": "emerging",
+    "paper_score": 2.9,
+    "read_first_score": 4.01,
+    "content_potential_score": 1.0,
+    "interestingness_score": 1.95,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "Background: Clinical notes contain extensive duplicated text from templates, copy-paste, and auto-populated fields (\"note bloat\"), diluting clinical signal, limiting longitudinal context, and increasing large language model (LLM) costs. Methods: TRACE removes note bloat using note-level EHR metadata to identify templated and copied content, with frequency-based de-duplication when metadata are unavailable.",
+    "key_contribution": "Background: Clinical notes contain extensive duplicated text from templates, copy-paste, and auto-populated fields (\"note bloat\"), diluting clinical signal, limiting longitudinal context, and increasing large language model (LLM) costs.",
+    "why_it_matters": "Clinical Note Bloat Reduction for Efficient LLM Use represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about LLMs.",
+    "one_line_takeaway": "Background: Clinical notes contain extensive duplicated text from templates, copy-paste, and auto-populated fields…",
+    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in LLMs.",
+    "url": "https://arxiv.org/abs/2604.16364",
+    "difficulty": "intermediate"
   }
 ]
