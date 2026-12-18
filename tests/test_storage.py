@@ -5,7 +5,10 @@ from pathlib import Path
 import pytest
 
 from researchscope.models.paper import Paper
-from researchscope.storage.store import PaperStore
+
+pytest.importorskip("tinydb", reason="The prototype storage tests require tinydb")
+
+from researchscope.storage.store import PaperStore  # noqa: E402
 
 
 @pytest.fixture

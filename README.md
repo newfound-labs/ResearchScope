@@ -325,6 +325,7 @@ python src/pipeline.py
 python src/pipeline.py --conferences-only
 
 # Run tests
+pip install -r backend/requirements.txt pytest
 python -m pytest tests/ -v
 
 # Serve the frontend
