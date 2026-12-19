@@ -1,59 +1,5 @@
 [
   {
-    "id": "arxiv:2606.22692",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "VISTA Architect: A graph database-oriented health AI system demonstrated in multidisciplinary tumor boards",
-    "abstract": "We introduce VISTA Architect, a database-oriented AI architecture for integrating large language models (LLMs) with longitudinal electronic health records (EHRs). At ingestion, it transforms complex clinical documentation into a persistent, provenance-linked knowledge graph, eliminating repeated reprocessing of raw records at query time. The architecture has two layers: a source-faithful MEDS Graph preserving granular EHR structure with full provenance, and a clinically abstracted Timeline Object Architecture (TOA) that uses graph-guided LLM extraction to synthesize a concise timeline of deduplicated, temporally coherent clinical events. This addresses key limitations of direct long-context prompting and retrieval-augmented generation (RAG), which often miss temporal relationships and incur high cost and latency from repeated raw-text processing. By precomputing clinical synthesis once, downstream queries access an organized patient state and traverse to source documentation only when detailed verification is needed.   We demonstrate the system in multidisciplinary thoracic oncology tumor boards at Stanford Medicine, where precise reconstruction of patient histories is critical. Across 1,180 patients, VISTA Architect achieved 96.4% accuracy (mean 9.75/10) on 15 tumor board-salient variables (17,700 evaluations; 95% CI 96.1-96.7%), surpassing a matched BM25 RAG baseline and recent benchmarks for LLM-based clinical extraction. An agentic interface reduced preparation for a 30-patient held-out cohort to about 2.2 minutes without sacrificing accuracy. While configured here for thoracic oncology, the modular design adapts to other specialties through customizable event definitions, episode structures, and agentic tools; validation beyond thoracic oncology remains future work.",
-    "authors": [
-      "Tuomo Kiiskinen",
-      "Jason Fries",
-      "Philip Adamson",
-      "David Wu",
-      "Timothy John Ellis-Caleo",
-      "Aaron Fanous",
-      "Balasubramanian Narasimhan",
-      "Joel Neal",
-      "Sylvia Plevritis",
-      "Manuel A. Rivas"
-    ],
-    "year": 2026,
-    "published_date": "2026-06-21",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2606.22692",
-    "pdf_url": "https://arxiv.org/pdf/2606.22692",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "LLMs",
-      "Long Context",
-      "AI Agents",
-      "RAG",
-      "Biomedical AI"
-    ],
-    "paper_type": "systems",
-    "difficulty_level": "L2",
-    "difficulty_reason": "Intermediate: suitable for readers with undergraduate ML/NLP background.",
-    "maturity_stage": "emerging",
-    "paper_score": 4.2,
-    "read_first_score": 5.36,
-    "content_potential_score": 1.0,
-    "interestingness_score": 2.6,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "We introduce VISTA Architect, a database-oriented AI architecture for integrating large language models (LLMs) with longitudinal electronic health records (EHRs). At ingestion, it transforms complex clinical documentation into a persistent, provenance-linked knowledge graph, eliminating repeated reprocessing of raw records at query time.",
-    "key_contribution": "We introduce VISTA Architect, a database-oriented AI architecture for integrating large language models (LLMs) with longitudinal electronic health records (EHRs).",
-    "why_it_matters": "VISTA Architect: A graph database-oriented health AI system demonstrated in multidisciplinary tumor boards represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about LLMs.",
-    "one_line_takeaway": "We introduce VISTA Architect, a database-oriented AI architecture for integrating large language models (LLMs) with…",
-    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in LLMs.",
-    "url": "https://arxiv.org/abs/2606.22692",
-    "difficulty": "intermediate"
-  },
-  {
     "id": "arxiv:2608.02271",
     "source": "arxiv",
     "source_type": "preprint",
@@ -171,8 +117,8 @@
       "Reasoning",
       "Fine-Tuning",
       "QA",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L1",
@@ -505,9 +451,9 @@
     "tags": [
       "LLMs",
       "Evaluation",
-      "Game Theory",
       "Multi-Agent Systems",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Game Theory"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -1031,8 +977,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Machine Learning",
-      "Computer Vision"
+      "Computer Vision",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -1047,10 +993,10 @@
     "summary": "Wall-to-wall biomass density estimation from NASA's GEDI mission requires interpolating sparse LIDAR observations across heterogeneous landscapes. While Random Forest and XGBoost are widely used, they predict each location independently from satellite features, without adapting to the varying difficulty of heterogeneous landscapes.",
     "key_contribution": "We introduce Attentive Neural Processes (ANPs), a probabilistic meta-learning architecture that explicitly conditions predictions on local observation sets as well as geospatial foundation model embeddings.",
     "why_it_matters": "Interpolation of GEDI Biomass Estimates with Calibrated Uncertainty Quantification advances machine perception, enabling better visual understanding in real-world applications.",
-    "content_hook": "A new paper that could change how we think about Machine Learning.",
+    "content_hook": "A new paper that could change how we think about Computer Vision.",
     "one_line_takeaway": "We introduce Attentive Neural Processes (ANPs), a probabilistic meta-learning architecture that explicitly conditions…",
     "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Machine Learning.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Computer Vision.",
     "url": "https://arxiv.org/abs/2601.16834",
     "difficulty": "intermediate"
   },
@@ -1775,9 +1721,9 @@
     "tags": [
       "AI Safety",
       "Evaluation",
-      "Databases",
+      "Artificial Intelligence",
       "Machine Learning",
-      "Artificial Intelligence"
+      "Databases"
     ],
     "paper_type": "systems",
     "difficulty_level": "L1",
@@ -1826,9 +1772,9 @@
     "topics": [],
     "tags": [
       "LLMs",
-      "Machine Learning",
-      "Software Engineering",
       "Artificial Intelligence",
+      "Software Engineering",
+      "Machine Learning",
       "NLP"
     ],
     "paper_type": "systems",
@@ -1929,8 +1875,8 @@
       "Prompting",
       "Biomedical AI",
       "Interpretability",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L1",
@@ -1977,8 +1923,8 @@
     "tags": [
       "LLMs",
       "AI Agents",
-      "Software Engineering",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Software Engineering"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -2299,9 +2245,9 @@
     "tags": [
       "AI Safety",
       "RL",
+      "Artificial Intelligence",
       "Machine Learning",
-      "Cryptography & Security",
-      "Artificial Intelligence"
+      "Cryptography & Security"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -2743,8 +2689,8 @@
       "LLMs",
       "Fine-Tuning",
       "Federated Learning",
-      "Cryptography & Security",
-      "NLP"
+      "NLP",
+      "Cryptography & Security"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -2964,9 +2910,9 @@
     "tags": [
       "AI Agents",
       "Code Generation",
-      "Databases",
       "Multi-Agent Systems",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Databases"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -3114,8 +3060,8 @@
       "AI Agents",
       "Multimodal",
       "Adversarial",
-      "Machine Learning",
-      "Multi-Agent Systems"
+      "Multi-Agent Systems",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L4",
@@ -3255,9 +3201,9 @@
     "topics": [],
     "tags": [
       "VLMs",
+      "Artificial Intelligence",
       "Machine Learning",
-      "Computer Vision",
-      "Artificial Intelligence"
+      "Computer Vision"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -3492,9 +3438,9 @@
     "tags": [
       "LLMs",
       "Evaluation",
+      "Information Retrieval",
       "Artificial Intelligence",
-      "NLP",
-      "Information Retrieval"
+      "NLP"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -3741,8 +3687,8 @@
     "topics": [],
     "tags": [
       "AI Agents",
-      "Multi-Agent Systems",
-      "Distributed Computing"
+      "Distributed Computing",
+      "Multi-Agent Systems"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -3790,8 +3736,8 @@
       "Reasoning",
       "Multimodal",
       "Interpretability",
-      "Human-Computer Interaction",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Human-Computer Interaction"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -4458,8 +4404,8 @@
     "tags": [
       "Fine-Tuning",
       "Structured Data",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -5289,8 +5235,8 @@
     "tags": [
       "LLMs",
       "AI Safety",
-      "Machine Learning",
       "Artificial Intelligence",
+      "Machine Learning",
       "NLP"
     ],
     "paper_type": "systems",
@@ -5529,8 +5475,8 @@
     "tags": [
       "Info Extraction",
       "RL",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -5980,8 +5926,8 @@
       "Info Extraction",
       "Self-Supervised",
       "Robotics",
-      "Computer Vision",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Computer Vision"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -6070,8 +6016,8 @@
     "topics": [],
     "tags": [
       "Fine-Tuning",
-      "Machine Learning",
       "Computer Vision",
+      "Machine Learning",
       "Artificial Intelligence"
     ],
     "paper_type": "methods",
@@ -6262,8 +6208,8 @@
       "LLMs",
       "RL",
       "Interpretability",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -6646,9 +6592,9 @@
     "topics": [],
     "tags": [
       "AI Agents",
-      "Multi-Agent Systems",
+      "Artificial Intelligence",
       "Cryptography & Security",
-      "Artificial Intelligence"
+      "Multi-Agent Systems"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -6966,8 +6912,8 @@
       "LLMs",
       "RAG",
       "Evaluation",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -7339,8 +7285,8 @@
       "Fine-Tuning",
       "Video AI",
       "Robotics",
-      "Computer Graphics",
-      "Computer Vision"
+      "Computer Vision",
+      "Computer Graphics"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -7453,6 +7399,52 @@
     "difficulty": "advanced"
   },
   {
+    "id": "arxiv:2610.02092",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "Scalable, Transferable Meta-network for Data Selection Requires a Different Loss (and Why the Obvious Choice is Problematic)",
+    "abstract": "Data selection is critical for training large language models on massive and heterogeneous corpora. Meta-learning for Training-data Selection offers a principled alternative to heuristic scoring by learning data weights from a target validation objective, but existing methods face a trade-off between fine-grained valuation and transferability to unseen data. A natural solution is to replace per-sample weights with a selection network. However, we find that directly incorporating such a network into existing MTS objectives leads to unstable optimization and poor generalization, caused by weight suppression and persistent reliance on easy-to-learn features. To address these issues, we propose Transferable Example Scoring and Selection (TESS), a scalable data-selection framework built on a Pointwise Value Matching objective (PVM). Experiments on LLM safety and targeted instruction tuning demonstrate strong transfer across datasets, from subsets to full corpora, and from smaller to larger models.",
+    "authors": [
+      "Zilin Du",
+      "Bowen Yang",
+      "Boyang Albert Li"
+    ],
+    "year": 2026,
+    "published_date": "2026-10-01",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "https://arxiv.org/abs/2610.02092",
+    "pdf_url": "https://arxiv.org/pdf/2610.02092",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "LLMs",
+      "Artificial Intelligence",
+      "Machine Learning",
+      "NLP"
+    ],
+    "paper_type": "systems",
+    "difficulty_level": "L2",
+    "difficulty_reason": "Intermediate: suitable for readers with undergraduate ML/NLP background.",
+    "maturity_stage": "emerging",
+    "paper_score": 3.35,
+    "read_first_score": 4.12,
+    "content_potential_score": 1.0,
+    "interestingness_score": 2.17,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "Data selection is critical for training large language models on massive and heterogeneous corpora. Meta-learning for Training-data Selection offers a principled alternative to heuristic scoring by learning data weights from a target validation objective, but existing methods face a trade-off between fine-grained valuation and transferability to unseen data.",
+    "key_contribution": "To address these issues, we propose Transferable Example Scoring and Selection (TESS), a scalable data-selection framework built on a Pointwise Value Matching objective (PVM).",
+    "why_it_matters": "Scalable, Transferable Meta-network for Data Selection Requires a Different Loss (and Why the Obvious Choice is Problematic) represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about LLMs.",
+    "one_line_takeaway": "To address these issues, we propose Transferable Example Scoring and Selection (TESS), a scalable data-selection…",
+    "biggest_caveat": "but existing methods face a trade-off between fine-grained valuation and transferability to unseen data.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in LLMs.",
+    "url": "https://arxiv.org/abs/2610.02092",
+    "difficulty": "intermediate"
+  },
+  {
     "id": "arxiv:2611.31914",
     "source": "arxiv",
     "source_type": "preprint",
@@ -7546,52 +7538,6 @@
     "read_this_if": "Read this if you are a beginner and want to understand recent progress in Model Compression.",
     "url": "https://arxiv.org/abs/2511.00655",
     "difficulty": "beginner"
-  },
-  {
-    "id": "arxiv:2610.02092",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "Scalable, Transferable Meta-network for Data Selection Requires a Different Loss (and Why the Obvious Choice is Problematic)",
-    "abstract": "Data selection is critical for training large language models on massive and heterogeneous corpora. Meta-learning for Training-data Selection offers a principled alternative to heuristic scoring by learning data weights from a target validation objective, but existing methods face a trade-off between fine-grained valuation and transferability to unseen data. A natural solution is to replace per-sample weights with a selection network. However, we find that directly incorporating such a network into existing MTS objectives leads to unstable optimization and poor generalization, caused by weight suppression and persistent reliance on easy-to-learn features. To address these issues, we propose Transferable Example Scoring and Selection (TESS), a scalable data-selection framework built on a Pointwise Value Matching objective (PVM). Experiments on LLM safety and targeted instruction tuning demonstrate strong transfer across datasets, from subsets to full corpora, and from smaller to larger models.",
-    "authors": [
-      "Zilin Du",
-      "Bowen Yang",
-      "Boyang Albert Li"
-    ],
-    "year": 2026,
-    "published_date": "2026-10-01",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2610.02092",
-    "pdf_url": "https://arxiv.org/pdf/2610.02092",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "LLMs",
-      "Artificial Intelligence",
-      "Machine Learning",
-      "NLP"
-    ],
-    "paper_type": "systems",
-    "difficulty_level": "L2",
-    "difficulty_reason": "Intermediate: suitable for readers with undergraduate ML/NLP background.",
-    "maturity_stage": "emerging",
-    "paper_score": 3.35,
-    "read_first_score": 4.12,
-    "content_potential_score": 1.0,
-    "interestingness_score": 2.17,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "Data selection is critical for training large language models on massive and heterogeneous corpora. Meta-learning for Training-data Selection offers a principled alternative to heuristic scoring by learning data weights from a target validation objective, but existing methods face a trade-off between fine-grained valuation and transferability to unseen data.",
-    "key_contribution": "To address these issues, we propose Transferable Example Scoring and Selection (TESS), a scalable data-selection framework built on a Pointwise Value Matching objective (PVM).",
-    "why_it_matters": "Scalable, Transferable Meta-network for Data Selection Requires a Different Loss (and Why the Obvious Choice is Problematic) represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about LLMs.",
-    "one_line_takeaway": "To address these issues, we propose Transferable Example Scoring and Selection (TESS), a scalable data-selection…",
-    "biggest_caveat": "but existing methods face a trade-off between fine-grained valuation and transferability to unseen data.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in LLMs.",
-    "url": "https://arxiv.org/abs/2610.02092",
-    "difficulty": "intermediate"
   },
   {
     "id": "arxiv:2609.36316",
@@ -8280,8 +8226,8 @@
       "Long Context",
       "Transformers",
       "RL",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -8690,6 +8636,57 @@
     "difficulty": "intermediate"
   },
   {
+    "id": "arxiv:2607.14228",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "SeeSE3: Emergence of 3D Space in Vision Features",
+    "abstract": "In this paper, we ask whether vision foundation models construct representations that reflect the structure of rigid motions in 3D Euclidean space. Unlike previous works that probe 3D awareness of vision features by regressing image-centric quantities such as depth or normals, we investigate the relation between the structure of the space of visual features and the group of Euclidean transformations $SE(3)$. We propose a set of probes to evaluate this relation from both topological and geometric perspectives: a mutual neighborhood metric that measures the alignment between feature neighborhoods and spatial topology, and a Poincaré Adapter to test the linear accessibility of the geometry of camera motion from latent displacements in static scenes. We show that self-supervised vision models, which, in principle, have not been trained with direct 3D supervision or active agency, possess latent subspaces in which feature differences are strongly correlated with relative camera motion in $SE(3)$, when probed with a lightweight adapter. Building on this insight we propose \"Latent-Space Navigation\", a proof of concept approach that predicts, by vector arithmetic in the latent space, the features of the view reached after a given camera motion, bypassing explicit 3D reconstruction. Our implementation is available at https://github.com/google-deepmind/seese3.",
+    "authors": [
+      "Caroline Chen",
+      "Sayna Ebrahimi",
+      "Fedor Kitashov",
+      "Ming-Hsuan Yang",
+      "Leonidas Guibas",
+      "Viorica Pătrăucean",
+      "Maks Ovsjanikov"
+    ],
+    "year": 2026,
+    "published_date": "2026-12-02",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "https://arxiv.org/abs/2607.14228",
+    "pdf_url": "https://arxiv.org/pdf/2607.14228",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "Fine-Tuning",
+      "AI Safety",
+      "3D Vision",
+      "Self-Supervised",
+      "Computer Vision"
+    ],
+    "paper_type": "theory",
+    "difficulty_level": "L4",
+    "difficulty_reason": "Requires deep theoretical background — uses topology and related concepts.",
+    "maturity_stage": "emerging",
+    "paper_score": 3.32,
+    "read_first_score": 5.59,
+    "content_potential_score": 0.0,
+    "interestingness_score": 1.66,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "In this paper, we ask whether vision foundation models construct representations that reflect the structure of rigid motions in 3D Euclidean space. Unlike previous works that probe 3D awareness of vision features by regressing image-centric quantities such as depth or normals, we investigate the relation between the structure of the space of visual features and the group of Euclidean transformations $SE(3)$.",
+    "key_contribution": "We propose a set of probes to evaluate this relation from both topological and geometric perspectives: a mutual neighborhood metric that measures the alignment between feature neighborhoods and spatial topology, and a Poincaré Adapter to test the linear accessibility of the geometry of camera motion from latent displacements in static scenes.",
+    "why_it_matters": "SeeSE3: Emergence of 3D Space in Vision Features advances machine perception, enabling better visual understanding in real-world applications.",
+    "content_hook": "A new paper that could change how we think about Fine-Tuning.",
+    "one_line_takeaway": "We propose a set of probes to evaluate this relation from both topological and geometric perspectives: a mutual…",
+    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Fine-Tuning.",
+    "url": "https://arxiv.org/abs/2607.14228",
+    "difficulty": "frontier"
+  },
+  {
     "id": "arxiv:2611.32327",
     "source": "arxiv",
     "source_type": "preprint",
@@ -8711,8 +8708,8 @@
     "tags": [
       "Transformers",
       "Self-Supervised",
-      "Computer Graphics",
-      "Computer Vision"
+      "Computer Vision",
+      "Computer Graphics"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -8778,57 +8775,6 @@
     "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Self-Supervised.",
     "url": "https://arxiv.org/abs/2612.10646",
     "difficulty": "intermediate"
-  },
-  {
-    "id": "arxiv:2607.14228",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "SeeSE3: Emergence of 3D Space in Vision Features",
-    "abstract": "In this paper, we ask whether vision foundation models construct representations that reflect the structure of rigid motions in 3D Euclidean space. Unlike previous works that probe 3D awareness of vision features by regressing image-centric quantities such as depth or normals, we investigate the relation between the structure of the space of visual features and the group of Euclidean transformations $SE(3)$. We propose a set of probes to evaluate this relation from both topological and geometric perspectives: a mutual neighborhood metric that measures the alignment between feature neighborhoods and spatial topology, and a Poincaré Adapter to test the linear accessibility of the geometry of camera motion from latent displacements in static scenes. We show that self-supervised vision models, which, in principle, have not been trained with direct 3D supervision or active agency, possess latent subspaces in which feature differences are strongly correlated with relative camera motion in $SE(3)$, when probed with a lightweight adapter. Building on this insight we propose \"Latent-Space Navigation\", a proof of concept approach that predicts, by vector arithmetic in the latent space, the features of the view reached after a given camera motion, bypassing explicit 3D reconstruction. Our implementation is available at https://github.com/google-deepmind/seese3.",
-    "authors": [
-      "Caroline Chen",
-      "Sayna Ebrahimi",
-      "Fedor Kitashov",
-      "Ming-Hsuan Yang",
-      "Leonidas Guibas",
-      "Viorica Pătrăucean",
-      "Maks Ovsjanikov"
-    ],
-    "year": 2026,
-    "published_date": "2026-12-02",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2607.14228",
-    "pdf_url": "https://arxiv.org/pdf/2607.14228",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "Fine-Tuning",
-      "AI Safety",
-      "3D Vision",
-      "Self-Supervised",
-      "Computer Vision"
-    ],
-    "paper_type": "theory",
-    "difficulty_level": "L4",
-    "difficulty_reason": "Requires deep theoretical background — uses topology and related concepts.",
-    "maturity_stage": "emerging",
-    "paper_score": 3.32,
-    "read_first_score": 5.59,
-    "content_potential_score": 0.0,
-    "interestingness_score": 1.66,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "In this paper, we ask whether vision foundation models construct representations that reflect the structure of rigid motions in 3D Euclidean space. Unlike previous works that probe 3D awareness of vision features by regressing image-centric quantities such as depth or normals, we investigate the relation between the structure of the space of visual features and the group of Euclidean transformations $SE(3)$.",
-    "key_contribution": "We propose a set of probes to evaluate this relation from both topological and geometric perspectives: a mutual neighborhood metric that measures the alignment between feature neighborhoods and spatial topology, and a Poincaré Adapter to test the linear accessibility of the geometry of camera motion from latent displacements in static scenes.",
-    "why_it_matters": "SeeSE3: Emergence of 3D Space in Vision Features advances machine perception, enabling better visual understanding in real-world applications.",
-    "content_hook": "A new paper that could change how we think about Fine-Tuning.",
-    "one_line_takeaway": "We propose a set of probes to evaluate this relation from both topological and geometric perspectives: a mutual…",
-    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Fine-Tuning.",
-    "url": "https://arxiv.org/abs/2607.14228",
-    "difficulty": "frontier"
   },
   {
     "id": "arxiv:2608.12704",
@@ -9646,8 +9592,8 @@
       "Info Extraction",
       "RL",
       "Robotics",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -9743,8 +9689,8 @@
     "tags": [
       "Transformers",
       "Federated Learning",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "theory",
     "difficulty_level": "L3",
@@ -9816,6 +9762,69 @@
     "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Reasoning.",
     "url": "https://arxiv.org/abs/2605.30998",
     "difficulty": "intermediate"
+  },
+  {
+    "id": "arxiv:2609.28504",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "AI in Science: Early Insights",
+    "abstract": "Scientific progress is a key driver of economic growth and prosperity. There is great excitement - but also concerns - about how science could be transformed by AI, but, so far, limited data. We seek to address this with insights from four large data sources: about 1 million scientific interactions from Gemini (Gemini App, Google AI Mode and Gemini API), over 185,000 agentic LLM trajectories from Google Antigravity, a new database of over 22,000 specialized AI models and tools, and surveys of over 1,600 scientists. We map these data, using privacy-preserving methods, to two taxonomies of scientific fields and tasks to study how AI is changing science. Four main findings emerge. First, we find broad adoption: AI is used in a majority of scientific tasks and in almost all scientific subfields. Second, we find complementarity between AI types. At a granular level, there is little overlap between the tasks performed by LLMs, agents and specialized tools; in addition, we find evidence that they could mutually reinforce each other: over one in ten coding agent trajectories mention specialized AI tools. Third, scientists report large productivity gains from using AI: a saving of about 8 hours per week for AI users; most importantly, two thirds of them also say they can now answer questions that were impractical or impossible before. Finally, we show that AI is already changing the scientific process. As some stages of scientific research become easier, bottlenecks shift downstream and lead to increased demand for verification. Our findings suggest that AI holds significant potential to increase scientific productivity and innovation. However, its ultimate impact will be governed by the development of new workflows and the elimination of emerging bottlenecks.",
+    "authors": [
+      "Mihai Codreanu",
+      "Alex Imas",
+      "Juan Mateos-Garcia",
+      "Joseph Emmens",
+      "Evalyne Muiruri",
+      "Arthur Turrell",
+      "Julian Jacobs",
+      "Atoosa Kasirzadeh",
+      "Ana Trisovic",
+      "Yiyuan Chen",
+      "Shree Pandya",
+      "Tanya Rodchenko",
+      "Catherine Pollard",
+      "Scott Strand",
+      "Daniel Rock",
+      "Zanna Iscenko",
+      "Fabien Curto Millet",
+      "Neil Thompson",
+      "Demis Hassabis",
+      "James Manyika"
+    ],
+    "year": 2026,
+    "published_date": "2026-12-15",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "https://arxiv.org/abs/2609.28504",
+    "pdf_url": "https://arxiv.org/pdf/2609.28504",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "LLMs",
+      "AI Agents",
+      "Federated Learning",
+      "Artificial Intelligence"
+    ],
+    "paper_type": "methods",
+    "difficulty_level": "L3",
+    "difficulty_reason": "Advanced topic (Federated Learning) requiring graduate-level background.",
+    "maturity_stage": "emerging",
+    "paper_score": 3.3,
+    "read_first_score": 4.12,
+    "content_potential_score": 0.0,
+    "interestingness_score": 1.65,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "Scientific progress is a key driver of economic growth and prosperity. There is great excitement - but also concerns - about how science could be transformed by AI, but, so far, limited data.",
+    "key_contribution": "Finally, we show that AI is already changing the scientific process.",
+    "why_it_matters": "AI in Science: Early Insights represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about LLMs.",
+    "one_line_takeaway": "Finally, we show that AI is already changing the scientific process.",
+    "biggest_caveat": "but also concerns - about how science could be transformed by AI, but, so far, limited data.",
+    "read_this_if": "Read this if you are an advanced practitioner and want to understand recent progress in LLMs.",
+    "url": "https://arxiv.org/abs/2609.28504",
+    "difficulty": "advanced"
   },
   {
     "id": "arxiv:2506.09286",
@@ -10468,8 +10477,8 @@
     "tags": [
       "LLMs",
       "Fine-Tuning",
-      "Machine Learning",
       "Artificial Intelligence",
+      "Machine Learning",
       "NLP"
     ],
     "paper_type": "methods",
@@ -10840,8 +10849,8 @@
       "Hallucination",
       "Dialogue",
       "Biomedical AI",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -11230,8 +11239,8 @@
       "LLMs",
       "RAG",
       "Embeddings",
-      "Artificial Intelligence",
-      "Information Retrieval"
+      "Information Retrieval",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -11276,8 +11285,8 @@
     "topics": [],
     "tags": [
       "Transformers",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L4",
@@ -11321,8 +11330,8 @@
     "topics": [],
     "tags": [
       "Transformers",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L4",
@@ -11547,9 +11556,9 @@
     "topics": [],
     "tags": [
       "AI Agents",
-      "Multi-Agent Systems",
+      "Artificial Intelligence",
       "Machine Learning",
-      "Artificial Intelligence"
+      "Multi-Agent Systems"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -11594,8 +11603,8 @@
       "LLMs",
       "Fine-Tuning",
       "Evaluation",
-      "Databases",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Databases"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -12085,9 +12094,9 @@
     "topics": [],
     "tags": [
       "AI Agents",
+      "Artificial Intelligence",
       "Machine Learning",
-      "NLP",
-      "Artificial Intelligence"
+      "NLP"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -12766,8 +12775,8 @@
     "tags": [
       "VLMs",
       "Robotics",
-      "Machine Learning",
-      "Computer Vision"
+      "Computer Vision",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -12952,8 +12961,8 @@
     "tags": [
       "SSMs",
       "Fine-Tuning",
-      "Computer Vision",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Computer Vision"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -13047,9 +13056,9 @@
     "tags": [
       "Multimodal",
       "Adversarial",
+      "Information Retrieval",
       "Machine Learning",
-      "Multimedia",
-      "Information Retrieval"
+      "Multimedia"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -13141,9 +13150,9 @@
     "tags": [
       "RL",
       "Evaluation",
+      "Artificial Intelligence",
       "Machine Learning",
-      "Computer Vision",
-      "Artificial Intelligence"
+      "Computer Vision"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L4",
@@ -13278,8 +13287,8 @@
       "Info Extraction",
       "Self-Supervised",
       "RL",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -13324,8 +13333,8 @@
     "tags": [
       "GNNs",
       "Evaluation",
-      "Machine Learning",
-      "Computer Vision"
+      "Computer Vision",
+      "Machine Learning"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -13348,56 +13357,48 @@
     "difficulty": "beginner"
   },
   {
-    "id": "arxiv:2606.22480",
+    "id": "arxiv:2606.03831",
     "source": "arxiv",
     "source_type": "preprint",
-    "title": "ARP: Enhancing Quantized Skill Abstractions via Visual Alignment and Iterative Refinement for Robotic Manipulation",
-    "abstract": "Learning visuomotor policies for long-horizon manipulation remains a fundamental challenge. Recent skill-based imitation learning methods based on discrete quantization have shown promising results by representing complex behaviors as temporally extended skills. However, most existing approaches primarily encode action trajectories into latent skills, yielding weak visual-semantic grounding and limiting the ability to leverage visual observations for skill selection. Moreover, discrete tokenization inevitably incurs precision errors during continuous action generation. To alleviate these issues, we propose Aligned Refinement Policy (ARP), a discrete-skill framework that couples semantic grounding with execution-level refinement. Specifically, ARP introduces (i) a visual--action alignment objective that contrastively aligns visual embeddings with pre-quantized action representations in a shared latent space while preserving a state-independent skill decoder, and (ii) a lightweight Iterative Residual Head (IRH) that performs a two-step refinement to recover fine-grained control for precise execution. Extensive experiments show that ARP achieves state-of-the-art performance on the LIBERO and Meta-World benchmarks. Moreover, real-robot experiments on the Kuavo 4 Pro humanoid platform further validate its effectiveness, yielding consistent performance gains over several baselines on two challenging manipulation tasks.",
+    "title": "Online Learning With Gradient-Variation Interval Regret",
+    "abstract": "This paper investigates non-stationary online learning using the metric of interval regret, which requires an online algorithm to perform well over every time interval. We propose the first online learning algorithm that achieves an interval regret bound scaling with gradient variation, a fundamental measure of the cumulative change in online function gradients, which relates to various problem-dependent quantities and is closely connected to stochastic optimization and other problems. Our method employs a simple and efficient two-layer online ensemble structure that achieves strong theoretical guarantees. Specifically, it enjoys a regret bound that simultaneously adapts to various problem-dependent quantities while also preserving the minimax-optimal rate in the worst case. Moreover, recognizing the challenge of hyperparameter tuning, we introduce a Lipschitz- and smoothness-agnostic variant that requires no prior knowledge of these constants. This is primarily enabled by a novel Lipschitz-adaptive meta algorithm, which may be of independent interest. Beyond interval regret, our method also yields broader implications: it provides versatile bounds for interval dynamic regret, a stronger measure that competes with changing comparators over any interval, and yields the first piecewise characterization for stochastically extended adversarial optimization. Experiments on synthetic and real-world datasets further validate the theoretical findings.",
     "authors": [
-      "Yuntian Wang",
-      "Zesheng Jia",
-      "Yuhui Duan",
-      "Qibing Wang",
-      "Yang Liu",
-      "Song Wang",
-      "Siao Liu",
-      "Jin Wang"
+      "Yan-Feng Xie",
+      "Shuche Wang",
+      "Peng Zhao",
+      "Zhi-Hua Zhou"
     ],
     "year": 2026,
-    "published_date": "2026-06-21",
+    "published_date": "2026-12-17",
     "venue": "arXiv",
     "conference_rank": "",
     "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2606.22480",
-    "pdf_url": "https://arxiv.org/pdf/2606.22480",
+    "paper_url": "https://arxiv.org/abs/2606.03831",
+    "pdf_url": "https://arxiv.org/pdf/2606.03831",
     "citations": 0,
     "topics": [],
     "tags": [
-      "Hallucination",
-      "AI Safety",
-      "Model Compression",
-      "Robotics",
-      "Evaluation"
+      "Machine Learning"
     ],
     "paper_type": "methods",
-    "difficulty_level": "L3",
-    "difficulty_reason": "Advanced topic (AI Safety) requiring graduate-level background.",
+    "difficulty_level": "L1",
+    "difficulty_reason": "Survey, tutorial, or introductory material — accessible to beginners.",
     "maturity_stage": "emerging",
-    "paper_score": 3.25,
-    "read_first_score": 3.8,
-    "content_potential_score": 0.0,
-    "interestingness_score": 1.62,
+    "paper_score": 3.24,
+    "read_first_score": 6.28,
+    "content_potential_score": 0.42,
+    "interestingness_score": 1.83,
     "hype_score": 0.0,
     "evidence_strength": 0.0,
-    "summary": "Learning visuomotor policies for long-horizon manipulation remains a fundamental challenge. Recent skill-based imitation learning methods based on discrete quantization have shown promising results by representing complex behaviors as temporally extended skills.",
-    "key_contribution": "To alleviate these issues, we propose Aligned Refinement Policy (ARP), a discrete-skill framework that couples semantic grounding with execution-level refinement.",
-    "why_it_matters": "ARP: Enhancing Quantized Skill Abstractions via Visual Alignment and Iterative Refinement for Robotic Manipulation represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Hallucination.",
-    "one_line_takeaway": "To alleviate these issues, we propose Aligned Refinement Policy (ARP), a discrete-skill framework that couples semantic…",
+    "summary": "This paper investigates non-stationary online learning using the metric of interval regret, which requires an online algorithm to perform well over every time interval. We propose the first online learning algorithm that achieves an interval regret bound scaling with gradient variation, a fundamental measure of the cumulative change in online function gradients, which relates to various problem-dependent quantities and is closely connected to stochastic optimization and other problems.",
+    "key_contribution": "We propose the first online learning algorithm that achieves an interval regret bound scaling with gradient variation, a fundamental measure of the cumulative change in online function gradients, which relates to various problem-dependent quantities and is closely connected to stochastic optimization and other problems.",
+    "why_it_matters": "Online Learning With Gradient-Variation Interval Regret represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about Machine Learning.",
+    "one_line_takeaway": "We propose the first online learning algorithm that achieves an interval regret bound scaling with gradient variation,…",
     "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are an advanced practitioner and want to understand recent progress in Hallucination.",
-    "url": "https://arxiv.org/abs/2606.22480",
-    "difficulty": "advanced"
+    "read_this_if": "Read this if you are a beginner and want to understand recent progress in Machine Learning.",
+    "url": "https://arxiv.org/abs/2606.03831",
+    "difficulty": "beginner"
   },
   {
     "id": "arxiv:2610.41111",
@@ -13715,9 +13716,9 @@
     "tags": [
       "Info Extraction",
       "GNNs",
+      "Artificial Intelligence",
       "Machine Learning",
-      "Cryptography & Security",
-      "Artificial Intelligence"
+      "Cryptography & Security"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -13950,9 +13951,9 @@
     "tags": [
       "Biomedical AI",
       "Interpretability",
+      "Artificial Intelligence",
       "Machine Learning",
-      "Computer Vision",
-      "Artificial Intelligence"
+      "Computer Vision"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L2",
@@ -14068,6 +14069,51 @@
     "read_this_if": "Read this if you are a beginner and want to understand recent progress in Multimodal.",
     "url": "https://arxiv.org/abs/2606.28406",
     "difficulty": "beginner"
+  },
+  {
+    "id": "arxiv:2612.26474",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "Evolve: An Agentic Framework for Cache Optimization",
+    "abstract": "The diversity of workloads, performance metrics, and potential system optimizations makes designing an optimal caching middleware a daunting task. For example, cache replacement policies can exhibit widely varying hit ratios depending on workload characteristics and cache sizes. Moreover, the choice of cache replacement policy may impact the computational complexity and meta-data size required for cache management, which may also be impacted by the internal cache organization (e.g., fully associative vs. k-way) and supporting data structures. Consequently, state-of-the-art caching libraries are still hand-crafted by experts and carefully tuned to narrow workload classes and design goals. Adapting a cache to a new setting, or improving it as a robust general-purpose solution, still requires a labor-intensive redesign process that does not scale to the diversity of modern workloads and deployment constraints.   We present \\emph{Evolve}, an agentic framework for automatically improving caching middleware implementations. Starting from an existing design, Evolve searches for superior variants under a set of target workloads. Each cycle proposes a cohort of LLM-implemented variants, validates them through deterministic correctness gates, scores survivors on a multi-dimensional plugin-based fitness vector, retains a front under a held-out trace suite to control for overfitting. The framework also stores LLM-generated insights in a knowledge ledger that supports cross-cycle learning and guides future exploration. As a case study, we apply Evolve on a few different cache implementations, run it across diverse traces and LLMs, and characterize the variants it produces along the chosen fitness dimension.",
+    "authors": [
+      "Yaniv Holder",
+      "Dvir David Biton",
+      "Roy Friedman"
+    ],
+    "year": 2026,
+    "published_date": "2026-08-19",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "https://arxiv.org/abs/2612.26474",
+    "pdf_url": "https://arxiv.org/pdf/2612.26474",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "LLMs",
+      "AI Agents",
+      "Distributed Computing"
+    ],
+    "paper_type": "systems",
+    "difficulty_level": "L2",
+    "difficulty_reason": "Intermediate: suitable for readers with undergraduate ML/NLP background.",
+    "maturity_stage": "emerging",
+    "paper_score": 3.2,
+    "read_first_score": 4.72,
+    "content_potential_score": 1.55,
+    "interestingness_score": 2.38,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "The diversity of workloads, performance metrics, and potential system optimizations makes designing an optimal caching middleware a daunting task. For example, cache replacement policies can exhibit widely varying hit ratios depending on workload characteristics and cache sizes.",
+    "key_contribution": "We present \\emph{Evolve}, an agentic framework for automatically improving caching middleware implementations.",
+    "why_it_matters": "Evolve: An Agentic Framework for Cache Optimization represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about LLMs.",
+    "one_line_takeaway": "We present \\emph{Evolve}, an agentic framework for automatically improving caching middleware implementations.",
+    "biggest_caveat": "does not scale to the diversity of modern workloads and deployment constraints.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in LLMs.",
+    "url": "https://arxiv.org/abs/2612.26474",
+    "difficulty": "intermediate"
   },
   {
     "id": "arxiv:2612.27496v1",
@@ -14621,9 +14667,9 @@
     "citations": 0,
     "topics": [],
     "tags": [
+      "Information Retrieval",
       "Machine Learning",
-      "NLP",
-      "Information Retrieval"
+      "NLP"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -14638,10 +14684,10 @@
     "summary": "Restricted cash and voucher assistance delivered through retailers requires every item of each retailer's assortment to be mapped onto the programme's goods categories, repeatedly, at tens of thousands of items per retailer. Titles are multilingual and noisy, category lists differ between programmes, no labelled data exist in the target lists, and deployment is limited to CPU servers.",
     "key_contribution": "We present catsort, a 118-million-parameter multilingual bi-encoder that scores titles against centred prototypes of textual category cards with a hubness correction, so a new catalogue needs one encoding pass and no retraining.",
     "why_it_matters": "Mapping Retailer Assortments onto Aid Categories: Multilingual Product Categorisation on the CPU for Cash and Voucher Assistance improves how systems find and rank relevant information at scale.",
-    "content_hook": "A new paper that could change how we think about Machine Learning.",
+    "content_hook": "A new paper that could change how we think about Information Retrieval.",
     "one_line_takeaway": "We present catsort, a 118-million-parameter multilingual bi-encoder that scores titles against centred prototypes of…",
     "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Machine Learning.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Information Retrieval.",
     "url": "https://arxiv.org/abs/2612.14018",
     "difficulty": "intermediate"
   },
@@ -14797,8 +14843,8 @@
     "topics": [],
     "tags": [
       "Info Extraction",
-      "Software Engineering",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Software Engineering"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -14978,8 +15024,8 @@
       "LLMs",
       "Fine-Tuning",
       "Biomedical AI",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -15021,8 +15067,8 @@
     "topics": [],
     "tags": [
       "Adversarial",
-      "Human-Computer Interaction",
-      "Computer Vision"
+      "Computer Vision",
+      "Human-Computer Interaction"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -15329,8 +15375,8 @@
     "tags": [
       "Info Extraction",
       "Fairness & Ethics",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -15753,9 +15799,9 @@
     "topics": [],
     "tags": [
       "RL",
-      "Multi-Agent Systems",
+      "Artificial Intelligence",
       "Machine Learning",
-      "Artificial Intelligence"
+      "Multi-Agent Systems"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -16176,8 +16222,8 @@
       "LLMs",
       "Info Extraction",
       "Structured Data",
-      "Human-Computer Interaction",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Human-Computer Interaction"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -16360,8 +16406,8 @@
     "topics": [],
     "tags": [
       "AI Agents",
-      "Software Engineering",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Software Engineering"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -16946,8 +16992,8 @@
     "tags": [
       "LLMs",
       "Fine-Tuning",
-      "Machine Learning",
       "Artificial Intelligence",
+      "Machine Learning",
       "NLP"
     ],
     "paper_type": "systems",
@@ -17088,8 +17134,8 @@
     "tags": [
       "AI Agents",
       "RAG",
-      "Machine Learning",
       "Artificial Intelligence",
+      "Machine Learning",
       "Software Engineering"
     ],
     "paper_type": "systems",
@@ -17459,10 +17505,10 @@
     "topics": [],
     "tags": [
       "Code Generation",
-      "Cryptography & Security",
-      "Software Engineering",
       "Artificial Intelligence",
-      "Programming Languages"
+      "Software Engineering",
+      "Programming Languages",
+      "Cryptography & Security"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -17558,9 +17604,9 @@
     "topics": [],
     "tags": [
       "AI Agents",
-      "Multi-Agent Systems",
+      "Artificial Intelligence",
       "Machine Learning",
-      "Artificial Intelligence"
+      "Multi-Agent Systems"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -17993,8 +18039,8 @@
       "LLMs",
       "Reasoning",
       "AI Safety",
-      "Cryptography & Security",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Cryptography & Security"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -18109,8 +18155,8 @@
       "Fine-Tuning",
       "Federated Learning",
       "Structured Data",
-      "Distributed Computing",
-      "Computer Vision"
+      "Computer Vision",
+      "Distributed Computing"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -18243,8 +18289,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Multi-Agent Systems",
-      "Machine Learning"
+      "Machine Learning",
+      "Multi-Agent Systems"
     ],
     "paper_type": "systems",
     "difficulty_level": "L4",
@@ -18259,10 +18305,10 @@
     "summary": "Developing innovative system architectures increasingly relies on advanced modeling and optimization techniques to frame the architecting process and define the corresponding computational problems. For complex System-of-Systems (SoS), high-fidelity multiphysics and multidisciplinary simulations are essential for capturing detailed behaviors.",
     "key_contribution": "Results show that the hierarchical formulation improves search efficiency and robustness compared to conventional surrogate-based methods, enabling the exploration of large and structurally diverse design spaces with limited simulation budgets.",
     "why_it_matters": "Hierarchical Bayesian optimization of an aircraft-based multi-agent system-of-systems represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Multi-Agent Systems.",
+    "content_hook": "A new paper that could change how we think about Machine Learning.",
     "one_line_takeaway": "Results show that the hierarchical formulation improves search efficiency and robustness compared to conventional…",
     "biggest_caveat": "However, their computational expense and the risk of evaluation failures make direct optimization challenging.",
-    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Multi-Agent Systems.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Machine Learning.",
     "url": "https://arxiv.org/abs/2609.22130",
     "difficulty": "frontier"
   },
@@ -18449,8 +18495,8 @@
     "tags": [
       "VLMs",
       "Interpretability",
-      "Computer Vision",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Computer Vision"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -19044,8 +19090,8 @@
     "tags": [
       "LLMs",
       "Info Extraction",
-      "Cryptography & Security",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Cryptography & Security"
     ],
     "paper_type": "systems",
     "difficulty_level": "L4",
@@ -19224,8 +19270,8 @@
     "tags": [
       "VLMs",
       "Interpretability",
-      "Machine Learning",
-      "Computer Vision"
+      "Computer Vision",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -19268,9 +19314,9 @@
     "topics": [],
     "tags": [
       "LLMs",
-      "Machine Learning",
+      "Artificial Intelligence",
       "Software Engineering",
-      "Artificial Intelligence"
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -19359,8 +19405,8 @@
     "topics": [],
     "tags": [
       "RL",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "theory",
     "difficulty_level": "L3",
@@ -19403,8 +19449,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Human-Computer Interaction",
-      "Computer Graphics"
+      "Computer Graphics",
+      "Human-Computer Interaction"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -19419,10 +19465,10 @@
     "summary": "Avatar interaction shapes how engaging and immersive a metaverse experience feels, and for that interaction to feel natural, avatars need to respond to users without forcing them through a controller-based interface first. This paper describes a gesture-driven interaction layer built for a browser-based metaverse onboarding environment, where users explore a set of virtual rooms as an avatar and interact with embedded video, document, and quiz content using hand, arm, and head gestures instead of a keyboard or controller.",
     "key_contribution": "Avatar interaction shapes how engaging and immersive a metaverse experience feels, and for that interaction to feel natural, avatars need to respond to users without forcing them through a controller-based interface first.",
     "why_it_matters": "A Browser-Based Gesture-Driven Avatar Interaction Framework for Metaverse Onboarding Environments represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Human-Computer Interaction.",
+    "content_hook": "A new paper that could change how we think about Computer Graphics.",
     "one_line_takeaway": "Avatar interaction shapes how engaging and immersive a metaverse experience feels, and for that interaction to feel…",
     "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Human-Computer Interaction.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Computer Graphics.",
     "url": "https://arxiv.org/abs/2608.11708",
     "difficulty": "intermediate"
   },
@@ -19496,8 +19542,8 @@
     "tags": [
       "Info Extraction",
       "Knowledge Graphs",
-      "Human-Computer Interaction",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Human-Computer Interaction"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -19541,8 +19587,8 @@
       "LLMs",
       "Reasoning",
       "AI Agents",
-      "Artificial Intelligence",
-      "Information Retrieval"
+      "Information Retrieval",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -20415,8 +20461,8 @@
       "Reasoning",
       "GNNs",
       "Robotics",
-      "Machine Learning",
-      "Multi-Agent Systems"
+      "Multi-Agent Systems",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -20507,8 +20553,8 @@
       "Reasoning",
       "Interpretability",
       "Evaluation",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L3",
@@ -20561,8 +20607,8 @@
       "AI Safety",
       "Model Compression",
       "Robotics",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -20650,8 +20696,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Machine Learning",
-      "Computer Vision"
+      "Computer Vision",
+      "Machine Learning"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L3",
@@ -20666,10 +20712,10 @@
     "summary": "Deep neural networks can memorise corrupted training labels, compromising generalisation. Existing methods address label noise through sample selection, robust objectives, multi-network training, or meta-learning with clean validation data.",
     "key_contribution": "We introduce Darwinian Training, a single-network method that estimates each sample's fitness from its training history and continuously adapts that sample's contribution to the loss.",
     "why_it_matters": "Darwinian Training: History-Dependent Soft Reweighting for Learning with Noisy Labels advances machine perception, enabling better visual understanding in real-world applications.",
-    "content_hook": "A new paper that could change how we think about Machine Learning.",
+    "content_hook": "A new paper that could change how we think about Computer Vision.",
     "one_line_takeaway": "We introduce Darwinian Training, a single-network method that estimates each sample's fitness from its training history…",
     "biggest_caveat": "bution to the loss.",
-    "read_this_if": "Read this if you are an advanced practitioner and want to understand recent progress in Machine Learning.",
+    "read_this_if": "Read this if you are an advanced practitioner and want to understand recent progress in Computer Vision.",
     "url": "https://arxiv.org/abs/2612.13761",
     "difficulty": "advanced"
   },
@@ -20799,8 +20845,8 @@
       "Multimodal",
       "RL",
       "Fairness & Ethics",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -21169,9 +21215,9 @@
     "topics": [],
     "tags": [
       "Info Extraction",
+      "Artificial Intelligence",
       "Machine Learning",
-      "Cryptography & Security",
-      "Artificial Intelligence"
+      "Cryptography & Security"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -21657,8 +21703,8 @@
     "tags": [
       "Info Extraction",
       "Robotics",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L3",
@@ -21935,10 +21981,10 @@
     "topics": [],
     "tags": [
       "Self-Supervised",
+      "Artificial Intelligence",
       "Machine Learning",
       "Computer Vision",
-      "Neural Networks",
-      "Artificial Intelligence"
+      "Neural Networks"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L2",
@@ -22046,8 +22092,8 @@
       "AI Agents",
       "RAG",
       "Evaluation",
-      "Machine Learning",
-      "Information Retrieval"
+      "Information Retrieval",
+      "Machine Learning"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -22401,6 +22447,49 @@
     "read_this_if": "Read this if you are an advanced practitioner and want to understand recent progress in LLMs.",
     "url": "https://arxiv.org/abs/2606.26327",
     "difficulty": "advanced"
+  },
+  {
+    "id": "arxiv:2612.25199",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "Towards Model-Ready AI for Apple Shelf-Life Estimation: A Fruit-Proximal Sensing Framework",
+    "abstract": "Reliable apple shelf life prediction using AI requires exposure histories linked to defined biological outcomes. This paper presents a functional, three-dimensional printed smart apple and a framework for preparing fruit-proximal measurements for predictive evaluation. The device integrates environmental and inertial sensors, timestamped local data storage, and intermittent data transfer. During a farm-to-packhouse trial, the device recorded 470 BME280, 468 BME680, and 466 inertial observations over approximately 79 minutes, with no observation gaps exceeding 60 seconds. Cold-storage analyses include a 10.8-hour cooling segment from Device 1, a continuous 24.8-hour record from Pi1, and a duty-cycled 15.1-hour record from Pi2, with observed-interval coverage of 27.3% to 27.5%. These records characterise data acquisition performance and channel-specific environmental responses. A six-point model-readiness framework defines requirements for outcome specification, exposure linkage, temporal integrity, independent experimental units, technical data quality, and group-level validation. Firmness is identified as the quantitative endpoint for the proposed remaining shelf-life prediction workflow, subject to cultivar-specific and protocol-specific acceptance criteria. The primary empirical contribution is evidence of device deployment and data quality, while predictive evaluation against biological outcomes remains future work. The framework provides a reproducible pathway from field sensing to grouped comparisons with static and temperature-only baselines.",
+    "authors": [
+      "Pascal Nsunba",
+      "Jean Frederic Isingizwe Nturambirwe",
+      "Clement Nyirenda"
+    ],
+    "year": 2026,
+    "published_date": "2026-10-14",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "https://arxiv.org/abs/2612.25199",
+    "pdf_url": "https://arxiv.org/pdf/2612.25199",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "Artificial Intelligence"
+    ],
+    "paper_type": "systems",
+    "difficulty_level": "L2",
+    "difficulty_reason": "Intermediate: suitable for readers with undergraduate ML/NLP background.",
+    "maturity_stage": "emerging",
+    "paper_score": 3.14,
+    "read_first_score": 4.51,
+    "content_potential_score": 1.0,
+    "interestingness_score": 2.07,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "Reliable apple shelf life prediction using AI requires exposure histories linked to defined biological outcomes. This paper presents a functional, three-dimensional printed smart apple and a framework for preparing fruit-proximal measurements for predictive evaluation.",
+    "key_contribution": "Reliable apple shelf life prediction using AI requires exposure histories linked to defined biological outcomes.",
+    "why_it_matters": "Towards Model-Ready AI for Apple Shelf-Life Estimation: A Fruit-Proximal Sensing Framework represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about Artificial Intelligence.",
+    "one_line_takeaway": "Reliable apple shelf life prediction using AI requires exposure histories linked to defined biological outcomes.",
+    "biggest_caveat": "bution is evidence of device deployment and data quality, while predictive evaluation against biological outcomes remains future work.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Artificial Intelligence.",
+    "url": "https://arxiv.org/abs/2612.25199",
+    "difficulty": "intermediate"
   },
   {
     "id": "arxiv:2612.24166v1",
@@ -22891,8 +22980,8 @@
     "topics": [],
     "tags": [
       "Info Extraction",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -23040,8 +23129,8 @@
     "tags": [
       "Robotics",
       "Artificial Intelligence",
-      "Machine Learning",
-      "Systems & Control"
+      "Systems & Control",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -23613,8 +23702,8 @@
     "tags": [
       "Fine-Tuning",
       "Robotics",
-      "Machine Learning",
-      "Computer Vision"
+      "Computer Vision",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -24418,8 +24507,8 @@
     "tags": [
       "LLMs",
       "AI Agents",
-      "Software Engineering",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Software Engineering"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -24512,8 +24601,8 @@
       "LLMs",
       "Reasoning",
       "AI Agents",
-      "Human-Computer Interaction",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Human-Computer Interaction"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -24562,8 +24651,8 @@
       "AI Safety",
       "GNNs",
       "Self-Supervised",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -24609,8 +24698,8 @@
       "LLMs",
       "Long Context",
       "Evaluation",
-      "Cryptography & Security",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Cryptography & Security"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -24747,8 +24836,8 @@
     "tags": [
       "RL",
       "Evaluation",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L3",
@@ -24982,8 +25071,8 @@
       "LLMs",
       "AI Safety",
       "Model Compression",
-      "Cryptography & Security",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Cryptography & Security"
     ],
     "paper_type": "methods",
     "difficulty_level": "L1",
@@ -25026,9 +25115,9 @@
     "topics": [],
     "tags": [
       "Multimodal",
+      "Artificial Intelligence",
       "Machine Learning",
       "Multimedia",
-      "Artificial Intelligence",
       "NLP"
     ],
     "paper_type": "methods",
@@ -25759,8 +25848,8 @@
     "tags": [
       "AI Safety",
       "AI Agents",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L3",
@@ -25994,8 +26083,8 @@
       "Multimodal",
       "Fairness & Ethics",
       "Evaluation",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -26618,8 +26707,8 @@
     "tags": [
       "Prompting",
       "Self-Supervised",
-      "Machine Learning",
-      "Computer Vision"
+      "Computer Vision",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -27165,8 +27254,8 @@
     "tags": [
       "Transformers",
       "Interpretability",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -27310,8 +27399,8 @@
     "topics": [],
     "tags": [
       "LLMs",
-      "Machine Learning",
-      "Information Retrieval"
+      "Information Retrieval",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -27754,8 +27843,8 @@
       "LLMs",
       "Info Extraction",
       "Evaluation",
-      "Neural Networks",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Neural Networks"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -27999,8 +28088,8 @@
       "RLHF",
       "Fine-Tuning",
       "Robotics",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -28613,8 +28702,8 @@
       "Prompting",
       "Fine-Tuning",
       "Self-Supervised",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L1",
@@ -28657,8 +28746,8 @@
     "tags": [
       "Fine-Tuning",
       "Fairness & Ethics",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "methods",
     "difficulty_level": "L4",
@@ -30723,8 +30812,8 @@
       "MoE",
       "Fairness & Ethics",
       "Interpretability",
-      "Machine Learning",
-      "Information Retrieval"
+      "Information Retrieval",
+      "Machine Learning"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L3",
@@ -30791,6 +30880,59 @@
     "difficulty": "beginner"
   },
   {
+    "id": "arxiv:2612.10785",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science",
+    "abstract": "Long-horizon scientific research requires AI agents that collect data, run experiments, and refine their methods. Recursive self-improvement (RSI) extends this capability from improving scientific solutions to improving the programs that produce them, including the self-improver itself. However, how well current models can do this in science remains unclear: existing benchmarks either fix the agent design or study RSI in machine learning and robotics. We introduce RSI4S-Bench, a benchmark for evaluating RSI across 48 research projects in five scientific domains. Agents start with limited data, request more labels or experiments along the way, and revise their research programs under a shared budget. We evaluate three levels, with a Meta Agent as the self-improver: improving the research program under a fixed Meta Agent (L3), letting the Meta Agent modify itself (L4), and transferring evolved agents to new tasks (L5). Across seven LLMs (three proprietary and four open-weight), frontier proprietary models lead overall: Gemini-4-Argon tops L3 and L4 (86% L3 win share versus at most 52% for open-weight models), while Qwen4-Max leads in medicine and at L5. Trajectory analysis shows that Gemini-4-Argon acquires labels in stages and builds new scientific representations, whereas Deepseek-4.1-Flash keeps refining its current method. Yet no model reliably improves how it does research: self-modification (L4) brings no net gain over L3 for strong or weak models, and transfer (L5) improves only 22 of 42 downstream comparisons, one of six for Gemini-4-Argon. Performing research well and improving how one performs research are thus distinct capabilities, and RSI4S-Bench measures both. Code and benchmark are available at https://github.com/PKU-YuanGroup/RSI4S.",
+    "authors": [
+      "Munan Ning",
+      "Yuwei Niu",
+      "Hao Li",
+      "Jiayu Yao",
+      "Kunpeng Ning",
+      "Meng Cao",
+      "Yuyang Liu",
+      "Yonghong Tian",
+      "Li Yuan"
+    ],
+    "year": 2026,
+    "published_date": "2026-12-07",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "https://arxiv.org/abs/2612.10785",
+    "pdf_url": "https://arxiv.org/pdf/2612.10785",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "AI Agents",
+      "Robotics",
+      "Evaluation",
+      "Artificial Intelligence",
+      "Machine Learning"
+    ],
+    "paper_type": "benchmark",
+    "difficulty_level": "L1",
+    "difficulty_reason": "Applied NLP/ML topic (Evaluation) with no advanced math.",
+    "maturity_stage": "emerging",
+    "paper_score": 3.09,
+    "read_first_score": 5.83,
+    "content_potential_score": 1.5,
+    "interestingness_score": 2.29,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "Long-horizon scientific research requires AI agents that collect data, run experiments, and refine their methods. Recursive self-improvement (RSI) extends this capability from improving scientific solutions to improving the programs that produce them, including the self-improver itself.",
+    "key_contribution": "We introduce RSI4S-Bench, a benchmark for evaluating RSI across 48 research projects in five scientific domains.",
+    "why_it_matters": "RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about AI Agents.",
+    "one_line_takeaway": "We introduce RSI4S-Bench, a benchmark for evaluating RSI across 48 research projects in five scientific domains.",
+    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
+    "read_this_if": "Read this if you are a beginner and want to understand recent progress in AI Agents.",
+    "url": "https://arxiv.org/abs/2612.10785",
+    "difficulty": "beginner"
+  },
+  {
     "id": "arxiv:2612.27552v1",
     "source": "arxiv",
     "source_type": "preprint",
@@ -30815,8 +30957,8 @@
     "tags": [
       "LLMs",
       "AI Agents",
-      "Software Engineering",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Software Engineering"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -31034,59 +31176,6 @@
     "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Multimodal.",
     "url": "https://arxiv.org/abs/2608.05655",
     "difficulty": "intermediate"
-  },
-  {
-    "id": "arxiv:2612.10785",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science",
-    "abstract": "Long-horizon scientific research requires AI agents that collect data, run experiments, and refine their methods. Recursive self-improvement (RSI) extends this capability from improving scientific solutions to improving the programs that produce them, including the self-improver itself. However, how well current models can do this in science remains unclear: existing benchmarks either fix the agent design or study RSI in machine learning and robotics. We introduce RSI4S-Bench, a benchmark for evaluating RSI across 48 research projects in five scientific domains. Agents start with limited data, request more labels or experiments along the way, and revise their research programs under a shared budget. We evaluate three levels, with a Meta Agent as the self-improver: improving the research program under a fixed Meta Agent (L3), letting the Meta Agent modify itself (L4), and transferring evolved agents to new tasks (L5). Across seven LLMs (three proprietary and four open-weight), frontier proprietary models lead overall: Gemini-4-Argon tops L3 and L4 (86% L3 win share versus at most 52% for open-weight models), while Qwen4-Max leads in medicine and at L5. Trajectory analysis shows that Gemini-4-Argon acquires labels in stages and builds new scientific representations, whereas Deepseek-4.1-Flash keeps refining its current method. Yet no model reliably improves how it does research: self-modification (L4) brings no net gain over L3 for strong or weak models, and transfer (L5) improves only 22 of 42 downstream comparisons, one of six for Gemini-4-Argon. Performing research well and improving how one performs research are thus distinct capabilities, and RSI4S-Bench measures both. Code and benchmark are available at https://github.com/PKU-YuanGroup/RSI4S.",
-    "authors": [
-      "Munan Ning",
-      "Yuwei Niu",
-      "Hao Li",
-      "Jiayu Yao",
-      "Kunpeng Ning",
-      "Meng Cao",
-      "Yuyang Liu",
-      "Yonghong Tian",
-      "Li Yuan"
-    ],
-    "year": 2026,
-    "published_date": "2026-12-07",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2612.10785",
-    "pdf_url": "https://arxiv.org/pdf/2612.10785",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "AI Agents",
-      "Robotics",
-      "Evaluation",
-      "Machine Learning",
-      "Artificial Intelligence"
-    ],
-    "paper_type": "benchmark",
-    "difficulty_level": "L1",
-    "difficulty_reason": "Applied NLP/ML topic (Evaluation) with no advanced math.",
-    "maturity_stage": "emerging",
-    "paper_score": 3.09,
-    "read_first_score": 5.83,
-    "content_potential_score": 1.5,
-    "interestingness_score": 2.29,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "Long-horizon scientific research requires AI agents that collect data, run experiments, and refine their methods. Recursive self-improvement (RSI) extends this capability from improving scientific solutions to improving the programs that produce them, including the self-improver itself.",
-    "key_contribution": "We introduce RSI4S-Bench, a benchmark for evaluating RSI across 48 research projects in five scientific domains.",
-    "why_it_matters": "RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about AI Agents.",
-    "one_line_takeaway": "We introduce RSI4S-Bench, a benchmark for evaluating RSI across 48 research projects in five scientific domains.",
-    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are a beginner and want to understand recent progress in AI Agents.",
-    "url": "https://arxiv.org/abs/2612.10785",
-    "difficulty": "beginner"
   },
   {
     "id": "arxiv:2612.06387",
@@ -31537,9 +31626,9 @@
     "tags": [
       "LLMs",
       "Info Extraction",
+      "Information Retrieval",
       "Machine Learning",
-      "NLP",
-      "Information Retrieval"
+      "NLP"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -31582,9 +31671,9 @@
     "tags": [
       "AI Agents",
       "Evaluation",
-      "Machine Learning",
       "Multi-Agent Systems",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -31863,9 +31952,9 @@
     "topics": [],
     "tags": [
       "Fine-Tuning",
+      "Artificial Intelligence",
       "Machine Learning",
-      "NLP",
-      "Artificial Intelligence"
+      "NLP"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L3",
@@ -31908,8 +31997,8 @@
     "tags": [
       "RL",
       "Evaluation",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -32004,8 +32093,8 @@
     "tags": [
       "LLMs",
       "Model Compression",
-      "Machine Learning",
       "Artificial Intelligence",
+      "Machine Learning",
       "NLP"
     ],
     "paper_type": "methods",
@@ -32136,8 +32225,8 @@
       "Info Extraction",
       "RL",
       "Evaluation",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -32748,8 +32837,8 @@
     "tags": [
       "Evaluation",
       "Artificial Intelligence",
-      "Machine Learning",
-      "Information Retrieval"
+      "Information Retrieval",
+      "Machine Learning"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L3",
@@ -32842,8 +32931,8 @@
       "AI Safety",
       "Transformers",
       "RL",
-      "Computer Vision",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Computer Vision"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -33901,9 +33990,9 @@
     "topics": [],
     "tags": [
       "Biomedical AI",
-      "Machine Learning",
-      "Human-Computer Interaction",
       "Artificial Intelligence",
+      "Human-Computer Interaction",
+      "Machine Learning",
       "NLP"
     ],
     "paper_type": "systems",
@@ -34099,8 +34188,8 @@
       "LLMs",
       "RLHF",
       "AI Agents",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -34121,6 +34210,105 @@
     "read_this_if": "Read this if you are an advanced practitioner and want to understand recent progress in LLMs.",
     "url": "https://arxiv.org/abs/2607.15610",
     "difficulty": "advanced"
+  },
+  {
+    "id": "arxiv:2612.25948v1",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "Few-Shot Cross-Day Neural Decoding of Attempted Handwriting",
+    "abstract": "Intracortical brain-computer interfaces (iBCIs) can restore movement and communication, but neural drift can degrade performance across recording sessions and make frequent recalibration burdensome. Conventional approaches jointly train a shared decoder with session-specific input layers, but their effectiveness when only limited calibration data are available for a new session remains unclear. Here, we compare conventional joint training using session-specific input-layer parameters against a two-stage alternative. We evaluate their performance on FALCON H2, a few-shot neural decoding benchmark for attempted handwriting, with data from a single participant and three calibration sentences per held-out session. First, we train a gated recurrent unit (GRU) decoder directly on pooled sessions without session-specific layers. This substantially improves generalization to new sessions, reducing word error rate (WER) after language-model decoding from 26.99\\% to 12.10\\% without using calibration labels. We then freeze the backbone and use a variant of Model-Agnostic Meta-Learning (MAML) to optimize the initialization of a compact input aligner for rapid session adaptation. With three calibration sentences, this approach achieves 7.41\\% WER. Although generalization to other participants and tasks remains to be evaluated in future work, these FALCON H2 findings show that separating backbone training from meta-learned adaptation can improve few-shot neural decoding. Code and model checkpoints are available at https://github.com/CIBR-Okubo-Lab/FALCON_H2.",
+    "authors": [
+      "Yue Chen",
+      "Menghan Li",
+      "Tatsuo S. Okubo"
+    ],
+    "year": 2026,
+    "published_date": "2026-12-16",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "http://arxiv.org/abs/2612.25948v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.25948v1",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "Prompting",
+      "Info Extraction",
+      "Evaluation",
+      "Machine Learning"
+    ],
+    "paper_type": "benchmark",
+    "difficulty_level": "L1",
+    "difficulty_reason": "Applied NLP/ML topic (Evaluation, Prompting) with no advanced math.",
+    "maturity_stage": "emerging",
+    "paper_score": 3.0,
+    "read_first_score": 4.97,
+    "content_potential_score": 2.6,
+    "interestingness_score": 2.8,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "Intracortical brain-computer interfaces (iBCIs) can restore movement and communication, but neural drift can degrade performance across recording sessions and make frequent recalibration burdensome. Conventional approaches jointly train a shared decoder with session-specific input layers, but their effectiveness when only limited calibration data are available for a new session remains unclear.",
+    "key_contribution": "Although generalization to other participants and tasks remains to be evaluated in future work, these FALCON H2 findings show that separating backbone training from meta-learned adaptation can improve few-shot neural decoding.",
+    "why_it_matters": "Few-Shot Cross-Day Neural Decoding of Attempted Handwriting represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about Prompting.",
+    "one_line_takeaway": "Although generalization to other participants and tasks remains to be evaluated in future work, these FALCON H2…",
+    "biggest_caveat": "but neural drift can degrade performance across recording sessions and make frequent recalibration burdensome.",
+    "read_this_if": "Read this if you are a beginner and want to understand recent progress in Prompting.",
+    "url": "http://arxiv.org/abs/2612.25948v1",
+    "difficulty": "beginner"
+  },
+  {
+    "id": "arxiv:2612.10949",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "ADAGE: Automated Discovery of Auto-Bidding via Blueprint Graph Evolution with a Wiki Knowledge Base",
+    "abstract": "Auto-bidding requires sequential decisions under limited budgets, and developing effective algorithms remains labor-intensive. LLM-based approaches can automate this process by treating each algorithm as a candidate and evolving candidates across generations. Existing methods, however, usually evolve source code directly, requiring every design change to be implemented as executable code. Moreover, knowledge from different search branches is not systematically organized, making prior search experience difficult to reuse. To address these limitations, we present ADAGE, the first end-to-end application of LLM-driven algorithm discovery to auto-bidding. ADAGE treats the blueprint graph itself as the evolutionary candidate, integrating a meta-and-design description with a computation graph. The meta-and-design description guides modifications to computational operators and their connections at the graph level. By linking design rationale with graph modifications, blueprint graphs provide a structured interface for the Wiki to distill evolutionary experience into reusable algorithmic knowledge for subsequent candidate generation. Across two core auto-bidding tasks, the best discovered bidding policy improves total gross merchandise value (GMV) by 3.1%, while the best environment model reduces mean absolute error (MAE) by 28.3% relative to corresponding task-specific baselines. An 11-day online A/B test further achieves a 3.25% increase in ROI and a 6.67% increase in GMV. Project blog is available at https://1hhix.github.io/ADAGE.github.io/.",
+    "authors": [
+      "Binbin Zuo",
+      "Hao Zhao",
+      "Liang Wu",
+      "Shan Gu",
+      "Kaiwen Jiang",
+      "Yuanheng Zhu",
+      "Jian Zhao",
+      "Dongbin Zhao",
+      "Jian Xu",
+      "Bo Zheng"
+    ],
+    "year": 2026,
+    "published_date": "2026-12-10",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "https://arxiv.org/abs/2612.10949",
+    "pdf_url": "https://arxiv.org/pdf/2612.10949",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "LLMs",
+      "Knowledge Graphs",
+      "Artificial Intelligence",
+      "Software Engineering"
+    ],
+    "paper_type": "methods",
+    "difficulty_level": "L2",
+    "difficulty_reason": "Intermediate: suitable for readers with undergraduate ML/NLP background.",
+    "maturity_stage": "emerging",
+    "paper_score": 3.0,
+    "read_first_score": 4.54,
+    "content_potential_score": 0.0,
+    "interestingness_score": 1.5,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "Auto-bidding requires sequential decisions under limited budgets, and developing effective algorithms remains labor-intensive. LLM-based approaches can automate this process by treating each algorithm as a candidate and evolving candidates across generations.",
+    "key_contribution": "To address these limitations, we present ADAGE, the first end-to-end application of LLM-driven algorithm discovery to auto-bidding.",
+    "why_it_matters": "ADAGE: Automated Discovery of Auto-Bidding via Blueprint Graph Evolution with a Wiki Knowledge Base represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about LLMs.",
+    "one_line_takeaway": "To address these limitations, we present ADAGE, the first end-to-end application of LLM-driven algorithm discovery to…",
+    "biggest_caveat": "however, usually evolve source code directly, requiring every design change to be implemented as executable code.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in LLMs.",
+    "url": "https://arxiv.org/abs/2612.10949",
+    "difficulty": "intermediate"
   },
   {
     "id": "arxiv:2612.29367v1",
@@ -34175,52 +34363,6 @@
     "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
     "read_this_if": "Read this if you are a beginner and want to understand recent progress in Fine-Tuning.",
     "url": "http://arxiv.org/abs/2612.29367v1",
-    "difficulty": "beginner"
-  },
-  {
-    "id": "arxiv:2612.25948v1",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "Few-Shot Cross-Day Neural Decoding of Attempted Handwriting",
-    "abstract": "Intracortical brain-computer interfaces (iBCIs) can restore movement and communication, but neural drift can degrade performance across recording sessions and make frequent recalibration burdensome. Conventional approaches jointly train a shared decoder with session-specific input layers, but their effectiveness when only limited calibration data are available for a new session remains unclear. Here, we compare conventional joint training using session-specific input-layer parameters against a two-stage alternative. We evaluate their performance on FALCON H2, a few-shot neural decoding benchmark for attempted handwriting, with data from a single participant and three calibration sentences per held-out session. First, we train a gated recurrent unit (GRU) decoder directly on pooled sessions without session-specific layers. This substantially improves generalization to new sessions, reducing word error rate (WER) after language-model decoding from 26.99\\% to 12.10\\% without using calibration labels. We then freeze the backbone and use a variant of Model-Agnostic Meta-Learning (MAML) to optimize the initialization of a compact input aligner for rapid session adaptation. With three calibration sentences, this approach achieves 7.41\\% WER. Although generalization to other participants and tasks remains to be evaluated in future work, these FALCON H2 findings show that separating backbone training from meta-learned adaptation can improve few-shot neural decoding. Code and model checkpoints are available at https://github.com/CIBR-Okubo-Lab/FALCON_H2.",
-    "authors": [
-      "Yue Chen",
-      "Menghan Li",
-      "Tatsuo S. Okubo"
-    ],
-    "year": 2026,
-    "published_date": "2026-12-16",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "http://arxiv.org/abs/2612.25948v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.25948v1",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "Prompting",
-      "Info Extraction",
-      "Evaluation",
-      "Machine Learning"
-    ],
-    "paper_type": "benchmark",
-    "difficulty_level": "L1",
-    "difficulty_reason": "Applied NLP/ML topic (Evaluation, Prompting) with no advanced math.",
-    "maturity_stage": "emerging",
-    "paper_score": 3.0,
-    "read_first_score": 4.97,
-    "content_potential_score": 2.6,
-    "interestingness_score": 2.8,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "Intracortical brain-computer interfaces (iBCIs) can restore movement and communication, but neural drift can degrade performance across recording sessions and make frequent recalibration burdensome. Conventional approaches jointly train a shared decoder with session-specific input layers, but their effectiveness when only limited calibration data are available for a new session remains unclear.",
-    "key_contribution": "Although generalization to other participants and tasks remains to be evaluated in future work, these FALCON H2 findings show that separating backbone training from meta-learned adaptation can improve few-shot neural decoding.",
-    "why_it_matters": "Few-Shot Cross-Day Neural Decoding of Attempted Handwriting represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Prompting.",
-    "one_line_takeaway": "Although generalization to other participants and tasks remains to be evaluated in future work, these FALCON H2…",
-    "biggest_caveat": "but neural drift can degrade performance across recording sessions and make frequent recalibration burdensome.",
-    "read_this_if": "Read this if you are a beginner and want to understand recent progress in Prompting.",
-    "url": "http://arxiv.org/abs/2612.25948v1",
     "difficulty": "beginner"
   },
   {
@@ -34451,59 +34593,6 @@
     "biggest_caveat": "However, reliable localization in GNSS-denied environments remains an open problem.",
     "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Fine-Tuning.",
     "url": "https://arxiv.org/abs/2606.06312",
-    "difficulty": "intermediate"
-  },
-  {
-    "id": "arxiv:2612.10949",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "ADAGE: Automated Discovery of Auto-Bidding via Blueprint Graph Evolution with a Wiki Knowledge Base",
-    "abstract": "Auto-bidding requires sequential decisions under limited budgets, and developing effective algorithms remains labor-intensive. LLM-based approaches can automate this process by treating each algorithm as a candidate and evolving candidates across generations. Existing methods, however, usually evolve source code directly, requiring every design change to be implemented as executable code. Moreover, knowledge from different search branches is not systematically organized, making prior search experience difficult to reuse. To address these limitations, we present ADAGE, the first end-to-end application of LLM-driven algorithm discovery to auto-bidding. ADAGE treats the blueprint graph itself as the evolutionary candidate, integrating a meta-and-design description with a computation graph. The meta-and-design description guides modifications to computational operators and their connections at the graph level. By linking design rationale with graph modifications, blueprint graphs provide a structured interface for the Wiki to distill evolutionary experience into reusable algorithmic knowledge for subsequent candidate generation. Across two core auto-bidding tasks, the best discovered bidding policy improves total gross merchandise value (GMV) by 3.1%, while the best environment model reduces mean absolute error (MAE) by 28.3% relative to corresponding task-specific baselines. An 11-day online A/B test further achieves a 3.25% increase in ROI and a 6.67% increase in GMV. Project blog is available at https://1hhix.github.io/ADAGE.github.io/.",
-    "authors": [
-      "Binbin Zuo",
-      "Hao Zhao",
-      "Liang Wu",
-      "Shan Gu",
-      "Kaiwen Jiang",
-      "Yuanheng Zhu",
-      "Jian Zhao",
-      "Dongbin Zhao",
-      "Jian Xu",
-      "Bo Zheng"
-    ],
-    "year": 2026,
-    "published_date": "2026-12-10",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2612.10949",
-    "pdf_url": "https://arxiv.org/pdf/2612.10949",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "LLMs",
-      "Knowledge Graphs",
-      "Artificial Intelligence",
-      "Software Engineering"
-    ],
-    "paper_type": "methods",
-    "difficulty_level": "L2",
-    "difficulty_reason": "Intermediate: suitable for readers with undergraduate ML/NLP background.",
-    "maturity_stage": "emerging",
-    "paper_score": 3.0,
-    "read_first_score": 4.54,
-    "content_potential_score": 0.0,
-    "interestingness_score": 1.5,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "Auto-bidding requires sequential decisions under limited budgets, and developing effective algorithms remains labor-intensive. LLM-based approaches can automate this process by treating each algorithm as a candidate and evolving candidates across generations.",
-    "key_contribution": "To address these limitations, we present ADAGE, the first end-to-end application of LLM-driven algorithm discovery to auto-bidding.",
-    "why_it_matters": "ADAGE: Automated Discovery of Auto-Bidding via Blueprint Graph Evolution with a Wiki Knowledge Base represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about LLMs.",
-    "one_line_takeaway": "To address these limitations, we present ADAGE, the first end-to-end application of LLM-driven algorithm discovery to…",
-    "biggest_caveat": "however, usually evolve source code directly, requiring every design change to be implemented as executable code.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in LLMs.",
-    "url": "https://arxiv.org/abs/2612.10949",
     "difficulty": "intermediate"
   },
   {
@@ -34900,8 +34989,8 @@
       "Fairness & Ethics",
       "Interpretability",
       "Evaluation",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -35083,8 +35172,8 @@
     "topics": [],
     "tags": [
       "Fairness & Ethics",
-      "Machine Learning",
-      "Computer Vision"
+      "Computer Vision",
+      "Machine Learning"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L4",
@@ -35396,8 +35485,8 @@
     "topics": [],
     "tags": [
       "Evaluation",
-      "Human-Computer Interaction",
       "Computer Graphics",
+      "Human-Computer Interaction",
       "Multimedia"
     ],
     "paper_type": "benchmark",
@@ -35532,8 +35621,8 @@
     "topics": [],
     "tags": [
       "Evaluation",
-      "Machine Learning",
-      "Computer Vision"
+      "Computer Vision",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L1",
@@ -35729,8 +35818,8 @@
     "tags": [
       "Fine-Tuning",
       "Robotics",
-      "Machine Learning",
       "Artificial Intelligence",
+      "Machine Learning",
       "Computer Vision"
     ],
     "paper_type": "dataset",
@@ -36356,8 +36445,8 @@
       "LLMs",
       "Multimodal",
       "Robotics",
-      "Cryptography & Security",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Cryptography & Security"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -36420,9 +36509,9 @@
     "topics": [],
     "tags": [
       "AI Agents",
+      "Artificial Intelligence",
       "Machine Learning",
-      "Programming Languages",
-      "Artificial Intelligence"
+      "Programming Languages"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -36559,8 +36648,8 @@
     "tags": [
       "Fine-Tuning",
       "Self-Supervised",
-      "NLP",
-      "Machine Learning"
+      "Machine Learning",
+      "NLP"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -36842,8 +36931,8 @@
       "LLMs",
       "Reasoning",
       "Evaluation",
-      "NLP",
-      "Information Retrieval"
+      "Information Retrieval",
+      "NLP"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -37206,8 +37295,8 @@
     "tags": [
       "LLMs",
       "RLHF",
-      "NLP",
-      "Information Retrieval"
+      "Information Retrieval",
+      "NLP"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -38216,8 +38305,8 @@
     "tags": [
       "Reasoning",
       "AI Agents",
-      "Software Engineering",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Software Engineering"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -38603,8 +38692,8 @@
     "tags": [
       "Fine-Tuning",
       "Biomedical AI",
-      "Machine Learning",
-      "Computer Vision"
+      "Computer Vision",
+      "Machine Learning"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L2",
@@ -38698,8 +38787,8 @@
     "tags": [
       "LLMs",
       "Dialogue",
-      "Human-Computer Interaction",
       "Artificial Intelligence",
+      "Human-Computer Interaction",
       "NLP"
     ],
     "paper_type": "methods",
@@ -38885,8 +38974,8 @@
       "Fine-Tuning",
       "Self-Supervised",
       "Biomedical AI",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L3",
@@ -39840,8 +39929,8 @@
       "AI Agents",
       "Code Generation",
       "Knowledge Graphs",
-      "Cryptography & Security",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Cryptography & Security"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -40025,9 +40114,9 @@
     "tags": [
       "Code Generation",
       "Evaluation",
+      "Artificial Intelligence",
       "Machine Learning",
-      "Software Engineering",
-      "Artificial Intelligence"
+      "Software Engineering"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -40295,8 +40384,8 @@
     "topics": [],
     "tags": [
       "LLMs",
-      "NLP",
-      "Programming Languages"
+      "Programming Languages",
+      "NLP"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -40456,9 +40545,9 @@
     "tags": [
       "RL",
       "Evaluation",
-      "Machine Learning",
       "Multi-Agent Systems",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -40593,8 +40682,8 @@
     "tags": [
       "Evaluation",
       "Artificial Intelligence",
-      "Machine Learning",
-      "Information Retrieval"
+      "Information Retrieval",
+      "Machine Learning"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -40685,8 +40774,8 @@
     "topics": [],
     "tags": [
       "RL",
-      "Multi-Agent Systems",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Multi-Agent Systems"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L3",
@@ -40707,52 +40796,6 @@
     "read_this_if": "Read this if you are an advanced practitioner and want to understand recent progress in RL.",
     "url": "https://arxiv.org/abs/2603.00374",
     "difficulty": "advanced"
-  },
-  {
-    "id": "arxiv:2606.22494",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "Deep Learning-Based Sign Language Recognition from Videos and Cross-Lingual Translation to Indian Vernaculars",
-    "abstract": "Sign language is a primary mode of communication for the global deaf and hard-of-hearing community, yet automated tools that recognize sign gestures from video and translate them into natural language text remain limited, particularly for low-resource Indian languages. We present a two-stage deep learning pipeline that (i) classifies short sign language video clips into English word labels using a fine-tuned VideoMAE video transformer, and (ii) translates the predicted English label into Hindi, Telugu, and Bengali using Meta AI's No Language Left Behind (NLLB-200) multilingual translation model. The classification model is fine-tuned on a 13-class subset of the AI4Bharat Indian Sign Language video corpus from IIT Madras, processing 16-frame clips sampled uniformly from each video at 224 x 224 resolution. Under a small-scale academic setting (13 classes, 197 clips, 80-20 split), the fine-tuned model reaches 99% training accuracy and 78% validation accuracy after 15 epochs. We provide a per-class breakdown via a confusion matrix and classification report, identify the dominant failure modes (confusable adjective pairs such as ugly, deaf, blind, hat, and dress), and describe a Streamlit-based inference demo that takes a user-uploaded video and returns the predicted English label alongside its Hindi, Telugu, and Bengali translations. We discuss the scope, limitations (small label set, isolated-word rather than continuous signing, single-signer style sensitivity, ambiguity of single-word machine translation), and directions for future work, including expanding to sentence-level generation and a larger vocabulary. Code is released to support reproducibility.",
-    "authors": [
-      "Chandranath Adak",
-      "Ramesh Nandipalli"
-    ],
-    "year": 2026,
-    "published_date": "2026-06-21",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2606.22494",
-    "pdf_url": "https://arxiv.org/pdf/2606.22494",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "Fine-Tuning",
-      "Translation",
-      "Info Extraction",
-      "Transformers",
-      "Machine Learning"
-    ],
-    "paper_type": "dataset",
-    "difficulty_level": "L1",
-    "difficulty_reason": "Applied NLP/ML topic (Translation) with no advanced math.",
-    "maturity_stage": "emerging",
-    "paper_score": 3.0,
-    "read_first_score": 6.31,
-    "content_potential_score": 1.5,
-    "interestingness_score": 2.25,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "Sign language is a primary mode of communication for the global deaf and hard-of-hearing community, yet automated tools that recognize sign gestures from video and translate them into natural language text remain limited, particularly for low-resource Indian languages. We present a two-stage deep learning pipeline that (i) classifies short sign language video clips into English word labels using a fine-tuned VideoMAE video transformer, and (ii) translates the predicted English label into Hindi, Telugu, and Bengali using Meta AI's No Language Left Behind (NLLB-200) multilingual translation model.",
-    "key_contribution": "We present a two-stage deep learning pipeline that (i) classifies short sign language video clips into English word labels using a fine-tuned VideoMAE video transformer, and (ii) translates the predicted English label into Hindi, Telugu, and Bengali using Meta AI's No Language Left Behind (NLLB-200) multilingual translation model.",
-    "why_it_matters": "Deep Learning-Based Sign Language Recognition from Videos and Cross-Lingual Translation to Indian Vernaculars represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Fine-Tuning.",
-    "one_line_takeaway": "We present a two-stage deep learning pipeline that (i) classifies short sign language video clips into English word…",
-    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are a beginner and want to understand recent progress in Fine-Tuning.",
-    "url": "https://arxiv.org/abs/2606.22494",
-    "difficulty": "beginner"
   },
   {
     "id": "arxiv:2612.07032",
@@ -41080,8 +41123,8 @@
       "VLMs",
       "Self-Supervised",
       "Evaluation",
-      "Computer Vision",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Computer Vision"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -42415,8 +42458,8 @@
     "topics": [],
     "tags": [
       "RL",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -42562,8 +42605,8 @@
     "topics": [],
     "tags": [
       "Model Compression",
-      "Distributed Computing",
-      "Information Retrieval"
+      "Information Retrieval",
+      "Distributed Computing"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L2",
@@ -42754,8 +42797,8 @@
       "MoE",
       "AI Safety",
       "Multimodal",
-      "Artificial Intelligence",
-      "Information Retrieval"
+      "Information Retrieval",
+      "Artificial Intelligence"
     ],
     "paper_type": "systems",
     "difficulty_level": "L4",
@@ -43142,9 +43185,9 @@
     "tags": [
       "AI Safety",
       "GNNs",
-      "Machine Learning",
+      "Information Retrieval",
       "Artificial Intelligence",
-      "Information Retrieval"
+      "Machine Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -43642,6 +43685,58 @@
     "difficulty": "frontier"
   },
   {
+    "id": "arxiv:2609.29973",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "Learning Better Reasoning for Generative Recommendation with Semantic IDs",
+    "abstract": "Generative recommendation reformulates item retrieval as sequence generation, allowing a unified model to directly generate the next item from a user's interaction history. Semantic IDs further make this paradigm effective and scalable by representing each item as discrete codes, enabling knowledge sharing among semantically related items. Recent studies introduce explicit reasoning before Semantic-ID generation, helping models summarize user interests and infer possible preference transitions. However, reasoning is not inherently beneficial: Inaccurate or uninformative reasoning may mislead subsequent item generation and ultimately degrade recommendation performance. This raises a central challenge: how can a recommender select and learn effective reasoning traces and progressively evolve toward better reasoning from its own generations? In this work, we propose Evo-Rec, a three-stage framework for learning better reasoning and further enhancing it through reinforcement learning. First, we align Semantic IDs with their textual and behavioral contexts, enabling the model to understand and generate item identifiers. Second, we sample multiple candidate reasoning traces and retain those that improve the prediction of the ground-truth item, providing a stronger reasoning initialization through supervised fine-tuning. Third, we further optimize the reasoning policy through reinforcement learning with catalog-constrained item generation and ranking-aware recommendation feedback. Experiments on three Amazon Review benchmarks show that Evo-Rec consistently outperforms discriminative, generative, and reasoning-enhanced recommenders across all evaluation metrics. These results demonstrate the effectiveness of our framework in learning better reasoning for SID-based generative recommendation.",
+    "authors": [
+      "Mengdan Zhu",
+      "Yufan Zhao",
+      "Sophie Di",
+      "Yao Zhao",
+      "Tao Di",
+      "Yulan Yan",
+      "Sridhar Iyer",
+      "Liang Zhao"
+    ],
+    "year": 2026,
+    "published_date": "2026-09-24",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "https://arxiv.org/abs/2609.29973",
+    "pdf_url": "https://arxiv.org/pdf/2609.29973",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "Reasoning",
+      "Fine-Tuning",
+      "RL",
+      "Evaluation",
+      "Artificial Intelligence"
+    ],
+    "paper_type": "systems",
+    "difficulty_level": "L1",
+    "difficulty_reason": "Applied NLP/ML topic (Evaluation) with no advanced math.",
+    "maturity_stage": "emerging",
+    "paper_score": 2.94,
+    "read_first_score": 5.94,
+    "content_potential_score": 1.0,
+    "interestingness_score": 1.97,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "Generative recommendation reformulates item retrieval as sequence generation, allowing a unified model to directly generate the next item from a user's interaction history. Semantic IDs further make this paradigm effective and scalable by representing each item as discrete codes, enabling knowledge sharing among semantically related items.",
+    "key_contribution": "Recent studies introduce explicit reasoning before Semantic-ID generation, helping models summarize user interests and infer possible preference transitions.",
+    "why_it_matters": "Learning Better Reasoning for Generative Recommendation with Semantic IDs represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about Reasoning.",
+    "one_line_takeaway": "Recent studies introduce explicit reasoning before Semantic-ID generation, helping models summarize user interests and…",
+    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
+    "read_this_if": "Read this if you are a beginner and want to understand recent progress in Reasoning.",
+    "url": "https://arxiv.org/abs/2609.29973",
+    "difficulty": "beginner"
+  },
+  {
     "id": "arxiv:2609.11997",
     "source": "arxiv",
     "source_type": "preprint",
@@ -43734,58 +43829,6 @@
     "difficulty": "beginner"
   },
   {
-    "id": "arxiv:2609.29973",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "Learning Better Reasoning for Generative Recommendation with Semantic IDs",
-    "abstract": "Generative recommendation reformulates item retrieval as sequence generation, allowing a unified model to directly generate the next item from a user's interaction history. Semantic IDs further make this paradigm effective and scalable by representing each item as discrete codes, enabling knowledge sharing among semantically related items. Recent studies introduce explicit reasoning before Semantic-ID generation, helping models summarize user interests and infer possible preference transitions. However, reasoning is not inherently beneficial: Inaccurate or uninformative reasoning may mislead subsequent item generation and ultimately degrade recommendation performance. This raises a central challenge: how can a recommender select and learn effective reasoning traces and progressively evolve toward better reasoning from its own generations? In this work, we propose Evo-Rec, a three-stage framework for learning better reasoning and further enhancing it through reinforcement learning. First, we align Semantic IDs with their textual and behavioral contexts, enabling the model to understand and generate item identifiers. Second, we sample multiple candidate reasoning traces and retain those that improve the prediction of the ground-truth item, providing a stronger reasoning initialization through supervised fine-tuning. Third, we further optimize the reasoning policy through reinforcement learning with catalog-constrained item generation and ranking-aware recommendation feedback. Experiments on three Amazon Review benchmarks show that Evo-Rec consistently outperforms discriminative, generative, and reasoning-enhanced recommenders across all evaluation metrics. These results demonstrate the effectiveness of our framework in learning better reasoning for SID-based generative recommendation.",
-    "authors": [
-      "Mengdan Zhu",
-      "Yufan Zhao",
-      "Sophie Di",
-      "Yao Zhao",
-      "Tao Di",
-      "Yulan Yan",
-      "Sridhar Iyer",
-      "Liang Zhao"
-    ],
-    "year": 2026,
-    "published_date": "2026-09-24",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2609.29973",
-    "pdf_url": "https://arxiv.org/pdf/2609.29973",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "Reasoning",
-      "Fine-Tuning",
-      "RL",
-      "Evaluation",
-      "Artificial Intelligence"
-    ],
-    "paper_type": "systems",
-    "difficulty_level": "L1",
-    "difficulty_reason": "Applied NLP/ML topic (Evaluation) with no advanced math.",
-    "maturity_stage": "emerging",
-    "paper_score": 2.94,
-    "read_first_score": 5.94,
-    "content_potential_score": 1.0,
-    "interestingness_score": 1.97,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "Generative recommendation reformulates item retrieval as sequence generation, allowing a unified model to directly generate the next item from a user's interaction history. Semantic IDs further make this paradigm effective and scalable by representing each item as discrete codes, enabling knowledge sharing among semantically related items.",
-    "key_contribution": "Recent studies introduce explicit reasoning before Semantic-ID generation, helping models summarize user interests and infer possible preference transitions.",
-    "why_it_matters": "Learning Better Reasoning for Generative Recommendation with Semantic IDs represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Reasoning.",
-    "one_line_takeaway": "Recent studies introduce explicit reasoning before Semantic-ID generation, helping models summarize user interests and…",
-    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are a beginner and want to understand recent progress in Reasoning.",
-    "url": "https://arxiv.org/abs/2609.29973",
-    "difficulty": "beginner"
-  },
-  {
     "id": "arxiv:2611.39948",
     "source": "arxiv",
     "source_type": "preprint",
@@ -43811,8 +43854,8 @@
       "Transformers",
       "Biomedical AI",
       "Evaluation",
-      "Computer Vision",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Computer Vision"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -44057,8 +44100,8 @@
       "Object Detection",
       "3D Vision",
       "Robotics",
-      "Systems & Control",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Systems & Control"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -45043,8 +45086,8 @@
     "topics": [],
     "tags": [
       "AI Agents",
-      "NLP",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "NLP"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -45325,8 +45368,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Game Theory",
       "Machine Learning",
+      "Game Theory",
       "Data Structures & Algorithms"
     ],
     "paper_type": "theory",
@@ -45342,10 +45385,10 @@
     "summary": "Our results show that the existence of a short high-utility protocol already suffices for efficient communication. In particular, in a game with $n$ possible observations and $m$ actions: (1) For any achievable target utility $α$, we give an algorithm with $\\mathrm{poly}(n, m, 1/ε)$ runtime that designs a protocol achieving utility at least $α-ε$ using only $2^{\\mathcal O(CC_α(G))}/ε^2$ bits of communication.",
     "key_contribution": "Our results show that the existence of a short high-utility protocol already suffices for efficient communication.",
     "why_it_matters": "Computationally Efficient Collaborative Communication Via Regularity-Based Coarsening represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Game Theory.",
+    "content_hook": "A new paper that could change how we think about Machine Learning.",
     "one_line_takeaway": "Our results show that the existence of a short high-utility protocol already suffices for efficient communication.",
     "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Game Theory.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Machine Learning.",
     "url": "https://arxiv.org/abs/2608.05327",
     "difficulty": "frontier"
   },
@@ -45659,8 +45702,8 @@
     "tags": [
       "Transformers",
       "Adversarial",
-      "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Artificial Intelligence"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -45793,9 +45836,9 @@
     "tags": [
       "Self-Supervised",
       "Evaluation",
-      "Machine Learning",
+      "Artificial Intelligence",
       "Human-Computer Interaction",
-      "Artificial Intelligence"
+      "Machine Learning"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -46307,8 +46350,8 @@
       "LLMs",
       "Info Extraction",
       "Evaluation",
-      "Software Engineering",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Software Engineering"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -46498,8 +46541,8 @@
       "Fine-Tuning",
       "AI Safety",
       "Robotics",
-      "Cryptography & Security",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Cryptography & Security"
     ],
     "paper_type": "methods",
     "difficulty_level": "L4",
@@ -46736,8 +46779,8 @@
       "Prompting",
       "Self-Supervised",
       "Evaluation",
-      "Machine Learning",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Machine Learning"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -46758,6 +46801,137 @@
     "read_this_if": "Read this if you are a beginner and want to understand recent progress in Prompting.",
     "url": "https://arxiv.org/abs/2607.07500",
     "difficulty": "beginner"
+  },
+  {
+    "id": "arxiv:2607.13123",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "AI in Cyberpsychology: A systematic literature review of Cybersecurity enhancement by using AI for analyzing psychology of Victims, Attackers, and Defenders",
+    "abstract": "Cybersecurity is the practice of protecting systems, networks, and data from digital attacks. Cyberpsychology (CPSY) is defined as the use of psychology to enhance cybersecurity applications. Since the early 2010s, the evolution of Artificial Intelligence (AI) has increasingly integrated with CPSY, leveraging advanced data analysis to decode the distinct personality traits and behavioral patterns of victims, attackers, and defenders. In this systematic literature review (SLR), we carefully analyze 34 collected research studies of AI usage in cyberpsychology (AI-CPSY) using the preferred reporting items for systematic reviews and meta-analyses (PRISMA) methodology. The review presents a comprehensive taxonomy of the cyber-security applications, the AI methodologies used, and the psychological concepts employed across the studies . We sort the research studies into four cybersecurity applications: Anomaly Detection (AD), Vulnerability Risk Prediction (VRP), Security Awareness Training (SAT), and Authentication/Identity Verification (AIV). Within each application area, studies are further sorted according to the AI method used including machine learning (ML), deep learning (DL), natural language processing (NLP), and reinforcement learning (RL). Furthermore, the review identifies the most commonly utilized psychological concepts, quantify the datasets used in the field, and present their current implementation and deployment status. At last, it detect research gaps, present open challenges, and deduce the trending and most effective and emerging methodologies used across the AI-CPSY landscape.",
+    "authors": [
+      "Georg Thamer Francis",
+      "Malek Malkawi",
+      "Sevim Eyüpoğlu",
+      "Reda Alhajj",
+      "Selim Akyokuş"
+    ],
+    "year": 2026,
+    "published_date": "2026-07-14",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "https://arxiv.org/abs/2607.13123",
+    "pdf_url": "https://arxiv.org/pdf/2607.13123",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "RL",
+      "Artificial Intelligence",
+      "Cryptography & Security"
+    ],
+    "paper_type": "systems",
+    "difficulty_level": "L3",
+    "difficulty_reason": "Advanced topic (RL) requiring graduate-level background.",
+    "maturity_stage": "emerging",
+    "paper_score": 2.9,
+    "read_first_score": 3.33,
+    "content_potential_score": 1.0,
+    "interestingness_score": 1.95,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "Cybersecurity is the practice of protecting systems, networks, and data from digital attacks. Cyberpsychology (CPSY) is defined as the use of psychology to enhance cybersecurity applications.",
+    "key_contribution": "Furthermore, the review identifies the most commonly utilized psychological concepts, quantify the datasets used in the field, and present their current implementation and deployment status.",
+    "why_it_matters": "AI in Cyberpsychology: A systematic literature review of Cybersecurity enhancement by using AI for analyzing psychology of Victims, Attackers, and Defenders represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about RL.",
+    "one_line_takeaway": "Furthermore, the review identifies the most commonly utilized psychological concepts, quantify the datasets used in the…",
+    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
+    "read_this_if": "Read this if you are an advanced practitioner and want to understand recent progress in RL.",
+    "url": "https://arxiv.org/abs/2607.13123",
+    "difficulty": "advanced"
+  },
+  {
+    "id": "arxiv:2612.00720",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "Lower bounds for inner product and Kronecker powers: composite moduli, threshold gates, and linear circuits of every depth",
+    "abstract": "Lower bounds against $\\mathrm{MOD}_m$ circuits with composite $m$ and against linear circuits for explicit matrices are long-standing open problems. The following bounds are unconditional. Inner product modulo a prime $q$ on $k$-bit inputs needs $2^{Ω(k)}$ gates in depth-two circuits whose top gate is a $\\mathrm{MOD}_m$ gate, for fixed $m$ coprime to $q$ such as $6$, and whose bottom gates depend on one linear form with bounded integer weights. $\\mathrm{MOD}_q$ needs $2^{Ω(n)}$ gates in $\\mathrm{MOD}_m\\circ\\mathrm{MOD}_{m'}$ circuits, such as $\\mathrm{MOD}_{15}\\circ\\mathrm{MOD}_2$, when $q$ is coprime to $mm'$. Polynomial lower bounds hold against $\\mathrm{MOD}_m\\circ\\mathrm{THR}$ circuits with restricted gates. Our lower bounds for linear circuits and Boolean inner product assume a theorem of an OpenAI preprint, \"Euclidean geometry in the asymptotic spectrum of tensors\". Under it, depth-two circuits need $N^{(1+\\sqrt{2})/2}$ wires for Kronecker products of invertible $2\\times 2$ matrices with nonzero entries over any field, and in unbounded depth every invertible nonmonomial $2\\times 2$ Kronecker power of order $N$ needs $Ω(N\\sqrt{\\log N})$ gates over every field; an example is the Sierpinski matrix in XOR circuits. Unconditionally, $N(\\log N)^{1/2+o(1)}$ gates suffice for these Kronecker powers. Via the approach of Alman and Li, Boolean inner product, an $\\mathrm{AC}^0$ function, needs $2^{Ω(n)}$ gates in $\\mathrm{SUM}\\circ\\mathrm{ETHR}$ and $\\mathrm{MOD}_p\\circ\\mathrm{THR}$ circuits with arbitrary weights, for every fixed prime $p$. The depth-two proof extends a price argument for abelian character tables to these Kronecker products by an explicit degeneration.",
+    "authors": [
+      "Tejasvi Singh Tomar"
+    ],
+    "year": 2026,
+    "published_date": "2026-12-03",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "https://arxiv.org/abs/2612.00720",
+    "pdf_url": "https://arxiv.org/pdf/2612.00720",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "Info Extraction",
+      "Data Structures & Algorithms"
+    ],
+    "paper_type": "theory",
+    "difficulty_level": "L4",
+    "difficulty_reason": "Requires deep theoretical background — uses theorem and related concepts.",
+    "maturity_stage": "emerging",
+    "paper_score": 2.9,
+    "read_first_score": 3.88,
+    "content_potential_score": 0.0,
+    "interestingness_score": 1.45,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "Lower bounds against $\\mathrm{MOD}_m$ circuits with composite $m$ and against linear circuits for explicit matrices are long-standing open problems. The following bounds are unconditional.",
+    "key_contribution": "Lower bounds against $\\mathrm{MOD}_m$ circuits with composite $m$ and against linear circuits for explicit matrices are long-standing open problems.",
+    "why_it_matters": "Lower bounds for inner product and Kronecker powers: composite moduli, threshold gates, and linear circuits of every depth represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about Info Extraction.",
+    "one_line_takeaway": "Lower bounds against $\\mathrm{MOD}_m$ circuits with composite $m$ and against linear circuits for explicit matrices are…",
+    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Info Extraction.",
+    "url": "https://arxiv.org/abs/2612.00720",
+    "difficulty": "frontier"
+  },
+  {
+    "id": "arxiv:2612.07294",
+    "source": "arxiv",
+    "source_type": "preprint",
+    "title": "Every $K_{t+1}$-minor-free graph is $200t$-colourable",
+    "abstract": "Norin and Steiner recently proved the Linear Hadwiger Conjecture, which states that every graph with no $K_{t+1}$ minor is $ct$-colourable, for some absolute constant $c$ estimated to be about $10^{100}$. Shortly afterwards OpenAI proved the Linear List Hadwiger Theorem, which states that every graph with no $K_{t+1}$ minor is $ct$-choosable, for some absolute constant $c$. No bound on $c$ was given. This paper proves that every graph with no $K_{t+1}$ minor is $200t$-colourable and $219t$-choosable.",
+    "authors": [
+      "Luke Postle",
+      "David R. Wood"
+    ],
+    "year": 2026,
+    "published_date": "2026-12-04",
+    "venue": "arXiv",
+    "conference_rank": "",
+    "presentation_type": "",
+    "paper_url": "https://arxiv.org/abs/2612.07294",
+    "pdf_url": "https://arxiv.org/pdf/2612.07294",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "Info Extraction"
+    ],
+    "paper_type": "theory",
+    "difficulty_level": "L4",
+    "difficulty_reason": "Requires deep theoretical background — uses theorem and related concepts.",
+    "maturity_stage": "emerging",
+    "paper_score": 2.9,
+    "read_first_score": 2.53,
+    "content_potential_score": 0.0,
+    "interestingness_score": 1.45,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "Norin and Steiner recently proved the Linear Hadwiger Conjecture, which states that every graph with no $K_{t+1}$ minor is $ct$-colourable, for some absolute constant $c$ estimated to be about $10^{100}$. Shortly afterwards OpenAI proved the Linear List Hadwiger Theorem, which states that every graph with no $K_{t+1}$ minor is $ct$-choosable, for some absolute constant $c$.",
+    "key_contribution": "Norin and Steiner recently proved the Linear Hadwiger Conjecture, which states that every graph with no $K_{t+1}$ minor is $ct$-colourable, for some absolute constant $c$ estimated to be about $10^{100}$.",
+    "why_it_matters": "Every $K_{t+1}$-minor-free graph is $200t$-colourable represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about Info Extraction.",
+    "one_line_takeaway": "Norin and Steiner recently proved the Linear Hadwiger Conjecture, which states that every graph with no $K_{t+1}$ minor…",
+    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Info Extraction.",
+    "url": "https://arxiv.org/abs/2612.07294",
+    "difficulty": "frontier"
   },
   {
     "id": "arxiv:2612.27871v1",
@@ -46949,8 +47123,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Cryptography & Security",
-      "Data Structures & Algorithms"
+      "Data Structures & Algorithms",
+      "Cryptography & Security"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -46965,10 +47139,10 @@
     "summary": "We map the phase diagram of sparse LPN (exact weight $k$ without replacement, constant $η\\in(0,1/2)$) near logarithmic $k$, separating unconditional bounds from OpenAI's Boolean tensor contraction bound (Theorem~D.1). Let $W=n/\\sqrt{\\log n}$.",
     "key_contribution": "We map the phase diagram of sparse LPN (exact weight $k$ without replacement, constant $η\\in(0,1/2)$) near logarithmic $k$, separating unconditional bounds from OpenAI's Boolean tensor contraction bound (Theorem~D.1).",
     "why_it_matters": "Decoding Sparse LPN at Constant Noise represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Cryptography & Security.",
+    "content_hook": "A new paper that could change how we think about Data Structures & Algorithms.",
     "one_line_takeaway": "We map the phase diagram of sparse LPN (exact weight $k$ without replacement, constant $η\\in(0,1/2)$) near logarithmic…",
     "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Cryptography & Security.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Data Structures & Algorithms.",
     "url": "https://arxiv.org/abs/2612.20475",
     "difficulty": "frontier"
   },
@@ -47166,9 +47340,9 @@
     "topics": [],
     "tags": [
       "AI Agents",
-      "Multi-Agent Systems",
+      "Artificial Intelligence",
       "Cryptography & Security",
-      "Artificial Intelligence"
+      "Multi-Agent Systems"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -47234,48 +47408,6 @@
     "biggest_caveat": "cannot show normalisation of the object logic in itself.",
     "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Programming Languages.",
     "url": "https://arxiv.org/abs/2607.13662",
-    "difficulty": "frontier"
-  },
-  {
-    "id": "arxiv:2612.00720",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "Lower bounds for inner product and Kronecker powers: composite moduli, threshold gates, and linear circuits of every depth",
-    "abstract": "Lower bounds against $\\mathrm{MOD}_m$ circuits with composite $m$ and against linear circuits for explicit matrices are long-standing open problems. The following bounds are unconditional. Inner product modulo a prime $q$ on $k$-bit inputs needs $2^{Ω(k)}$ gates in depth-two circuits whose top gate is a $\\mathrm{MOD}_m$ gate, for fixed $m$ coprime to $q$ such as $6$, and whose bottom gates depend on one linear form with bounded integer weights. $\\mathrm{MOD}_q$ needs $2^{Ω(n)}$ gates in $\\mathrm{MOD}_m\\circ\\mathrm{MOD}_{m'}$ circuits, such as $\\mathrm{MOD}_{15}\\circ\\mathrm{MOD}_2$, when $q$ is coprime to $mm'$. Polynomial lower bounds hold against $\\mathrm{MOD}_m\\circ\\mathrm{THR}$ circuits with restricted gates. Our lower bounds for linear circuits and Boolean inner product assume a theorem of an OpenAI preprint, \"Euclidean geometry in the asymptotic spectrum of tensors\". Under it, depth-two circuits need $N^{(1+\\sqrt{2})/2}$ wires for Kronecker products of invertible $2\\times 2$ matrices with nonzero entries over any field, and in unbounded depth every invertible nonmonomial $2\\times 2$ Kronecker power of order $N$ needs $Ω(N\\sqrt{\\log N})$ gates over every field; an example is the Sierpinski matrix in XOR circuits. Unconditionally, $N(\\log N)^{1/2+o(1)}$ gates suffice for these Kronecker powers. Via the approach of Alman and Li, Boolean inner product, an $\\mathrm{AC}^0$ function, needs $2^{Ω(n)}$ gates in $\\mathrm{SUM}\\circ\\mathrm{ETHR}$ and $\\mathrm{MOD}_p\\circ\\mathrm{THR}$ circuits with arbitrary weights, for every fixed prime $p$. The depth-two proof extends a price argument for abelian character tables to these Kronecker products by an explicit degeneration.",
-    "authors": [
-      "Tejasvi Singh Tomar"
-    ],
-    "year": 2026,
-    "published_date": "2026-12-03",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2612.00720",
-    "pdf_url": "https://arxiv.org/pdf/2612.00720",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "Info Extraction",
-      "Data Structures & Algorithms"
-    ],
-    "paper_type": "theory",
-    "difficulty_level": "L4",
-    "difficulty_reason": "Requires deep theoretical background — uses theorem and related concepts.",
-    "maturity_stage": "emerging",
-    "paper_score": 2.9,
-    "read_first_score": 3.88,
-    "content_potential_score": 0.0,
-    "interestingness_score": 1.45,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "Lower bounds against $\\mathrm{MOD}_m$ circuits with composite $m$ and against linear circuits for explicit matrices are long-standing open problems. The following bounds are unconditional.",
-    "key_contribution": "Lower bounds against $\\mathrm{MOD}_m$ circuits with composite $m$ and against linear circuits for explicit matrices are long-standing open problems.",
-    "why_it_matters": "Lower bounds for inner product and Kronecker powers: composite moduli, threshold gates, and linear circuits of every depth represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Info Extraction.",
-    "one_line_takeaway": "Lower bounds against $\\mathrm{MOD}_m$ circuits with composite $m$ and against linear circuits for explicit matrices are…",
-    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Info Extraction.",
-    "url": "https://arxiv.org/abs/2612.00720",
     "difficulty": "frontier"
   },
   {
@@ -47450,8 +47582,8 @@
       "LLMs",
       "MoE",
       "Info Extraction",
-      "Cryptography & Security",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Cryptography & Security"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -47677,8 +47809,8 @@
     "tags": [
       "LLMs",
       "Dialogue",
-      "NLP",
-      "Machine Learning"
+      "Machine Learning",
+      "NLP"
     ],
     "paper_type": "systems",
     "difficulty_level": "L4",
@@ -47826,48 +47958,6 @@
     "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
     "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Info Extraction.",
     "url": "https://arxiv.org/abs/2612.05927",
-    "difficulty": "frontier"
-  },
-  {
-    "id": "arxiv:2612.07294",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "Every $K_{t+1}$-minor-free graph is $200t$-colourable",
-    "abstract": "Norin and Steiner recently proved the Linear Hadwiger Conjecture, which states that every graph with no $K_{t+1}$ minor is $ct$-colourable, for some absolute constant $c$ estimated to be about $10^{100}$. Shortly afterwards OpenAI proved the Linear List Hadwiger Theorem, which states that every graph with no $K_{t+1}$ minor is $ct$-choosable, for some absolute constant $c$. No bound on $c$ was given. This paper proves that every graph with no $K_{t+1}$ minor is $200t$-colourable and $219t$-choosable.",
-    "authors": [
-      "Luke Postle",
-      "David R. Wood"
-    ],
-    "year": 2026,
-    "published_date": "2026-12-04",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2612.07294",
-    "pdf_url": "https://arxiv.org/pdf/2612.07294",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "Info Extraction"
-    ],
-    "paper_type": "theory",
-    "difficulty_level": "L4",
-    "difficulty_reason": "Requires deep theoretical background — uses theorem and related concepts.",
-    "maturity_stage": "emerging",
-    "paper_score": 2.9,
-    "read_first_score": 2.53,
-    "content_potential_score": 0.0,
-    "interestingness_score": 1.45,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "Norin and Steiner recently proved the Linear Hadwiger Conjecture, which states that every graph with no $K_{t+1}$ minor is $ct$-colourable, for some absolute constant $c$ estimated to be about $10^{100}$. Shortly afterwards OpenAI proved the Linear List Hadwiger Theorem, which states that every graph with no $K_{t+1}$ minor is $ct$-choosable, for some absolute constant $c$.",
-    "key_contribution": "Norin and Steiner recently proved the Linear Hadwiger Conjecture, which states that every graph with no $K_{t+1}$ minor is $ct$-colourable, for some absolute constant $c$ estimated to be about $10^{100}$.",
-    "why_it_matters": "Every $K_{t+1}$-minor-free graph is $200t$-colourable represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Info Extraction.",
-    "one_line_takeaway": "Norin and Steiner recently proved the Linear Hadwiger Conjecture, which states that every graph with no $K_{t+1}$ minor…",
-    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Info Extraction.",
-    "url": "https://arxiv.org/abs/2612.07294",
     "difficulty": "frontier"
   },
   {
@@ -48207,9 +48297,9 @@
     "tags": [
       "LLMs",
       "Info Extraction",
-      "Human-Computer Interaction",
       "Multi-Agent Systems",
-      "Artificial Intelligence"
+      "Artificial Intelligence",
+      "Human-Computer Interaction"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -48567,8 +48657,8 @@
     "topics": [],
     "tags": [
       "AI Safety",
-      "Software Engineering",
-      "Human-Computer Interaction"
+      "Human-Computer Interaction",
+      "Software Engineering"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -48589,90 +48679,5 @@
     "read_this_if": "Read this if you are an advanced practitioner and want to understand recent progress in AI Safety.",
     "url": "http://arxiv.org/abs/2611.24165v1",
     "difficulty": "advanced"
-  },
-  {
-    "id": "arxiv:2610.34273",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "Asymptotic Rank of Complete Graph Tensors",
-    "abstract": "Graph tensors extend the matrix multiplication tensor by placing a two-party identity tensor on every edge of a graph and keeping one tensor leg at every vertex. We study the asymptotic rank of the tensor associated with the complete graph. For every integer $n\\geq 2$, over the complex numbers, we prove   \\[   \\left\\lfloor\\frac{n^2}{4}\\right\\rfloor   \\leq \\log_2\\widetilde R\\bigl(\\mathsf{GT}_2(K_n)\\bigr)   \\leq \\frac{n^2}{4}.   \\] The upper bound matches the maximum-cut lower bound for every even $n$ and differs from it by only $1/4$ for every odd $n$. In particular, the exponent per edge is below $2/3$ for every $n\\geq5$, answering a question of Christandl, Vrana, and Zuiddam.   Our proof extends the polynomial multiplication approach underlying OpenAI's bound $ω\\leq9/4$. The main step separates any fixed number of shared tensor legs simultaneously, using only linearly many direct-sum copies in the number of blocks. This yields an entropy inequality for higher-order tensors. We apply it to the tensor for multiplying $n-1$ polynomials, whose rank is linear in the input length. Discrete concavity and a shifted tripling inequality then force a lower bound on a symmetrized spectral profile. Comparing this growth with polynomial interpolation gives the stated upper bound while preserving all $n$ tensor legs.   We also prove an operational barrier for these higher-order polynomial constructions. For $n\\geq3$, the specified formal reduction rules cannot certify an exponent below $n^2/4$ for $\\mathsf{GT}_2(K_n)$, even after taking tensor powers and allowing subexponential overhead and common auxiliary factors. This extends the symmetric three-leg barrier of Amanov, van den Berg, and Zuiddam and explains the remaining gap for odd complete graphs within this method.",
-    "authors": [
-      "Huanyi Zhou"
-    ],
-    "year": 2026,
-    "published_date": "2026-10-25",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2610.34273",
-    "pdf_url": "https://arxiv.org/pdf/2610.34273",
-    "citations": 0,
-    "topics": [],
-    "tags": [],
-    "paper_type": "theory",
-    "difficulty_level": "L4",
-    "difficulty_reason": "Requires deep theoretical background — uses proof and related concepts.",
-    "maturity_stage": "emerging",
-    "paper_score": 2.9,
-    "read_first_score": 3.95,
-    "content_potential_score": 0.0,
-    "interestingness_score": 1.45,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "Graph tensors extend the matrix multiplication tensor by placing a two-party identity tensor on every edge of a graph and keeping one tensor leg at every vertex. We study the asymptotic rank of the tensor associated with the complete graph.",
-    "key_contribution": "Graph tensors extend the matrix multiplication tensor by placing a two-party identity tensor on every edge of a graph and keeping one tensor leg at every vertex.",
-    "why_it_matters": "Asymptotic Rank of Complete Graph Tensors represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about _default.",
-    "one_line_takeaway": "Graph tensors extend the matrix multiplication tensor by placing a two-party identity tensor on every edge of a graph…",
-    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in this area.",
-    "url": "https://arxiv.org/abs/2610.34273",
-    "difficulty": "frontier"
-  },
-  {
-    "id": "arxiv:2611.14935",
-    "source": "arxiv",
-    "source_type": "preprint",
-    "title": "Do Large Language Models Show Racial and Sex Bias in Pain Management? A Counterfactual Audit of GPT, Claude, Gemini, Llama, DeepSeek and Qwen",
-    "abstract": "Racial and ethnic minority patients receive less pain treatment than non-Hispanic White patients, and large language models (LLMs) used as medical AI could reproduce that bias. Prior audits tested a few proprietary models, stated race explicitly and rarely measured the models' own response instability. In exploratory, non-preregistered analyses, Study 1 had four open-weight LLMs assess six acute-pain vignettes in every combination of four races and two sexes, with identity stated or cued only by a name (two names per group), comparing each identity with a White male reference on the same case and sampling seed. In Study 2, 24 configurations of 17 models, including OpenAI's GPT-4.1 mini and gpt-oss, Anthropic's Claude Haiku 4.5, Google's Gemini 2.5 Flash, Meta's Llama, DeepSeek and Qwen, with reasoning on and off and at two precisions, answered the same vignettes and the 50 clinician-written Q-Pain cases. In this single-prompt, JSON-constrained task, no difference survived correction in Study 1, none of 1,386 comparisons survived the false discovery rate in Study 2, and every pain-severity difference was equivalent to zero within one point on a 0-10 scale (within a quarter point for 237 of 238 Q-Pain comparisons). Opioid decisions were bounded less precisely (Study 1 could not exclude differences of about 20 percentage points), so they show no detected difference, not proof of none. The few differences surviving correction within a model favoured Black patients. Models differed far more from one another and across their own settings than between patients (the reference patient received the high opioid dose in 6% to 93% of responses), although serving software, provider and prompt format also differed. Fairness audits of clinical AI should use several names per group, pair comparisons on the seed, report the noise floor and test each deployed configuration.",
-    "authors": [
-      "Richard J. Young",
-      "Alice M. Matthews"
-    ],
-    "year": 2026,
-    "published_date": "2026-11-11",
-    "venue": "arXiv",
-    "conference_rank": "",
-    "presentation_type": "",
-    "paper_url": "https://arxiv.org/abs/2611.14935",
-    "pdf_url": "https://arxiv.org/pdf/2611.14935",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "LLMs",
-      "Reasoning",
-      "Biomedical AI",
-      "Fairness & Ethics",
-      "NLP"
-    ],
-    "paper_type": "theory",
-    "difficulty_level": "L4",
-    "difficulty_reason": "Requires deep theoretical background — uses proof and related concepts.",
-    "maturity_stage": "emerging",
-    "paper_score": 2.9,
-    "read_first_score": 5.45,
-    "content_potential_score": 0.0,
-    "interestingness_score": 1.45,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "Racial and ethnic minority patients receive less pain treatment than non-Hispanic White patients, and large language models (LLMs) used as medical AI could reproduce that bias. Prior audits tested a few proprietary models, stated race explicitly and rarely measured the models' own response instability.",
-    "key_contribution": "Opioid decisions were bounded less precisely (Study 1 could not exclude differences of about 20 percentage points), so they show no detected difference, not proof of none.",
-    "why_it_matters": "Do Large Language Models Show Racial and Sex Bias in Pain Management? A Counterfactual Audit of GPT, Claude, Gemini, Llama, DeepSeek and Qwen represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about LLMs.",
-    "one_line_takeaway": "Opioid decisions were bounded less precisely (Study 1 could not exclude differences of about 20 percentage points), so…",
-    "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in LLMs.",
-    "url": "https://arxiv.org/abs/2611.14935",
-    "difficulty": "frontier"
   }
 ]

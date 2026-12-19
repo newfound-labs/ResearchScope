@@ -1,31 +1,6 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "top_papers": [
-    {
-      "id": "arxiv:2606.22692",
-      "title": "VISTA Architect: A graph database-oriented health AI system demonstrated in multidisciplinary tumor boards",
-      "authors": [
-        "Tuomo Kiiskinen",
-        "Jason Fries",
-        "Philip Adamson"
-      ],
-      "venue": "arXiv",
-      "year": 2026,
-      "tags": [
-        "LLMs",
-        "Long Context",
-        "AI Agents",
-        "RAG"
-      ],
-      "paper_score": 4.2,
-      "read_first_score": 5.36,
-      "content_potential_score": 1.0,
-      "difficulty_level": "L2",
-      "why_it_matters": "VISTA Architect: A graph database-oriented health AI system demonstrated in multidisciplinary tumor boards represents a meaningful contribution to its field and opens new research directions.",
-      "one_line_takeaway": "We introduce VISTA Architect, a database-oriented AI architecture for integrating large language models (LLMs) with…",
-      "content_hook": "A new paper that could change how we think about LLMs.",
-      "paper_url": "https://arxiv.org/abs/2606.22692"
-    },
     {
       "id": "arxiv:2608.02271",
       "title": "Z-PEFT: Zero-shot Backdoor Detection in Parameter-Efficient Fine-Tuning via Canonical Spectral Signatures",
@@ -86,7 +61,7 @@
         "Reasoning",
         "Fine-Tuning",
         "QA",
-        "Machine Learning"
+        "Artificial Intelligence"
       ],
       "paper_score": 3.94,
       "read_first_score": 5.21,
@@ -121,15 +96,40 @@
       "one_line_takeaway": "We introduce agentic meta-reasoning, an inference-time harness that makes these choices an explicit and structured…",
       "content_hook": "A new paper that could change how we think about Reasoning.",
       "paper_url": "https://arxiv.org/abs/2609.38147"
+    },
+    {
+      "id": "arxiv:2611.22132",
+      "title": "DailyBrick: Language-Guided Synthesis of Brick Assembly Instructions",
+      "authors": [
+        "Hang Zhang",
+        "Qijian Tian",
+        "Yuan Xie"
+      ],
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "LLMs",
+        "Long Context",
+        "AI Agents",
+        "Robotics"
+      ],
+      "paper_score": 3.91,
+      "read_first_score": 4.57,
+      "content_potential_score": 1.0,
+      "difficulty_level": "L2",
+      "why_it_matters": "DailyBrick: Language-Guided Synthesis of Brick Assembly Instructions advances machine perception, enabling better visual understanding in real-world applications.",
+      "one_line_takeaway": "We introduce DailyBrick , a multi-stage agentic system that produces a LEGO model together with a brick-by-brick…",
+      "content_hook": "A new paper that could change how we think about LLMs.",
+      "paper_url": "https://arxiv.org/abs/2611.22132"
     }
   ],
   "underrated_paper": {
-    "id": "arxiv:2606.22692",
-    "title": "VISTA Architect: A graph database-oriented health AI system demonstrated in multidisciplinary tumor boards",
-    "paper_score": 4.2,
+    "id": "arxiv:2608.02271",
+    "title": "Z-PEFT: Zero-shot Backdoor Detection in Parameter-Efficient Fine-Tuning via Canonical Spectral Signatures",
+    "paper_score": 4.09,
     "citations": 0,
     "reason": "Strong paper score with low citation count — possibly underexposed.",
-    "paper_url": "https://arxiv.org/abs/2606.22692"
+    "paper_url": "https://arxiv.org/abs/2608.02271"
   },
   "breakout_author": {
     "author_id": "wenxing_chen",
@@ -137,9 +137,9 @@
     "momentum_score": 7.03,
     "paper_count": 7,
     "topics": [
-      "Adsorption",
+      "Catalysis",
       "Seawater",
-      "Iridium"
+      "Adsorption"
     ],
     "reason": "Rising researcher with momentum score 7.0/10."
   },
@@ -147,26 +147,26 @@
     "lab_id": "meta_ai__fair",
     "name": "Meta AI (FAIR)",
     "momentum_score": 10.0,
-    "paper_count": 3932,
+    "paper_count": 3943,
     "topics": [
-      "Optical fiber",
       "Single-mode optical fiber",
-      "Achromatic lens"
+      "Materials science",
+      "Optical fiber"
     ]
   },
   "emerging_trend": {
     "topic_id": "evaluation",
     "name": "Evaluation",
     "trend_score": 10.0,
-    "paper_count": 8250,
+    "paper_count": 8465,
     "gap_summary": "No explicit gaps extracted yet for Evaluation."
   },
   "research_gap": {
-    "gap_id": "a2d6c694-732e-4c51-b438-cb0b054fcfa1",
+    "gap_id": "7639676e-40d2-495e-b401-1b1c23544830",
     "topic": "LLMs",
     "title": "Limitations in handling extensive item repositories",
     "description": "limitations in handling extensive item repositories and sequential collaborative signals.",
-    "frequency": 1998,
+    "frequency": 2017,
     "starter_idea": "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
     "gap_type": "explicit"
   }
