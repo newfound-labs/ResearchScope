@@ -20,7 +20,6 @@ from collections import defaultdict
 
 from src.normalization.schema import Paper
 
-
 # ── Helpers ───────────────────────────────────────────────────────────────────
 
 def _normalise_title(title: str) -> str:
@@ -156,5 +155,7 @@ class Deduplicator:
                 existing = result[best_match]
                 if _completeness(result[i]) > _completeness(existing):
                     result[best_match] = _merge(result[i], existing)
+                else:
+                    result[best_match] = _merge(existing, result[i])
 
         return [result[i] for i in kept]

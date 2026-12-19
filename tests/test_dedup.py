@@ -1,6 +1,8 @@
 """Tests for Deduplicator."""
 from __future__ import annotations
 
+import pytest
+
 from src.dedup.deduplicator import Deduplicator
 from src.normalization.schema import Paper
 
@@ -37,6 +39,39 @@ class TestDeduplicator:
         result = self.dedup.deduplicate([p1, p2])
         assert len(result) == 1
         assert result[0].id == "p2"
+
+    @pytest.mark.parametrize("conference_first", [True, False])
+    def test_title_match_merges_missing_metadata(self, conference_first: bool) -> None:
+        """Keep the conference record and fill its gaps in either input order."""
+        acl = Paper(id="acl:1", title="Shared Title", venue="ACL")
+        duplicate = Paper(
+            id="s2:2",
+            title="Shared Title",
+            abstract="A full abstract.",
+            pdf_url="https://example.org/paper.pdf",
+            affiliations_raw=["Example University"],
+            citations=12,
+        )
+        papers = [acl, duplicate] if conference_first else [duplicate, acl]
+
+        (kept,) = self.dedup.deduplicate(papers)
+
+        assert kept.id == "acl:1"
+        assert kept.abstract == duplicate.abstract
+        assert kept.pdf_url == duplicate.pdf_url
+        assert kept.affiliations_raw == duplicate.affiliations_raw
+        assert kept.citations == duplicate.citations
+
+    def test_title_match_keeps_first_values_on_tie(self) -> None:
+        """An equally complete duplicate can fill gaps without replacing values."""
+        first = Paper(id="p1", title="Shared Title", abstract="Original", citations=5)
+        second = Paper(id="p2", title="Shared Title", abstract="Other", pdf_url="p.pdf")
+
+        (kept,) = self.dedup.deduplicate([first, second])
+
+        assert kept.id == "p1"
+        assert kept.abstract == "Original"
+        assert kept.pdf_url == "p.pdf"
 
     def test_empty_list(self):
         assert self.dedup.deduplicate([]) == []
