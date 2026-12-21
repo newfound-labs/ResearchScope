@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "top_papers": [
     {
       "id": "arxiv:2608.02271",
@@ -137,7 +137,7 @@
     "momentum_score": 7.03,
     "paper_count": 7,
     "topics": [
-      "Catalysis",
+      "Iridium",
       "Adsorption",
       "Ion"
     ],
@@ -147,26 +147,26 @@
     "lab_id": "meta_ai__fair",
     "name": "Meta AI (FAIR)",
     "momentum_score": 10.0,
-    "paper_count": 3934,
+    "paper_count": 3927,
     "topics": [
+      "Materials science",
       "Optics",
-      "Achromatic lens",
-      "Single-mode optical fiber"
+      "Achromatic lens"
     ]
   },
   "emerging_trend": {
     "topic_id": "evaluation",
     "name": "Evaluation",
     "trend_score": 10.0,
-    "paper_count": 8250,
+    "paper_count": 8266,
     "gap_summary": "No explicit gaps extracted yet for Evaluation."
   },
   "research_gap": {
-    "gap_id": "0221693d-004c-4459-a6c7-e7601968abe0",
+    "gap_id": "2c327452-1c1a-49d9-afd5-fbc9e18f25ff",
     "topic": "LLMs",
     "title": "Limitations in handling extensive item repositories",
     "description": "limitations in handling extensive item repositories and sequential collaborative signals.",
-    "frequency": 1999,
+    "frequency": 2005,
     "starter_idea": "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
     "gap_type": "explicit"
   }
