@@ -1,9 +1,9 @@
 [
   {
-    "gap_id": "7d28c0e3-166c-4f73-8a55-f737b0ceba66",
+    "gap_id": "3257b236-f13c-44e8-87bb-f9505c99ee24",
     "topic": "LLMs",
     "title": "Starter idea: Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
-    "description": "Beginner-friendly research direction in LLMs. Based on 8269 tracked papers in this area. Idea: Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
+    "description": "Beginner-friendly research direction in LLMs. Based on 8196 tracked papers in this area. Idea: Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
     "evidence_paper_ids": [
       "openalex:W4392504747",
       "openreview:UWi94bRsgm",
@@ -14,13 +14,13 @@
     "gap_type": "starter",
     "confidence": 0.7,
     "starter_idea": "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
-    "frequency": 8269,
+    "frequency": 8196,
     "suggested_projects": [
       "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
       "Build a RAG pipeline and compare retrieval strategies on a small test set.",
       "Measure LLM calibration: does the model know what it doesn't know?"
     ],
-    "id": "7d28c0e3-166c-4f73-8a55-f737b0ceba66",
+    "id": "3257b236-f13c-44e8-87bb-f9505c99ee24",
     "source_paper_ids": [
       "openalex:W4392504747",
       "openreview:UWi94bRsgm",
@@ -30,10 +30,10 @@
     ]
   },
   {
-    "gap_id": "5e7d7255-ab7c-4912-9849-27720da707b1",
+    "gap_id": "a24bf070-f38b-41a1-bad6-24b93d0e594c",
     "topic": "LLMs",
     "title": "Starter idea: Build a RAG pipeline and compare retrieval strategies on a small test set.",
-    "description": "Beginner-friendly research direction in LLMs. Based on 8269 tracked papers in this area. Idea: Build a RAG pipeline and compare retrieval strategies on a small test set.",
+    "description": "Beginner-friendly research direction in LLMs. Based on 8196 tracked papers in this area. Idea: Build a RAG pipeline and compare retrieval strategies on a small test set.",
     "evidence_paper_ids": [
       "openalex:W4392504747",
       "openreview:UWi94bRsgm",
@@ -44,13 +44,13 @@
     "gap_type": "starter",
     "confidence": 0.7,
     "starter_idea": "Build a RAG pipeline and compare retrieval strategies on a small test set.",
-    "frequency": 8269,
+    "frequency": 8196,
     "suggested_projects": [
       "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
       "Build a RAG pipeline and compare retrieval strategies on a small test set.",
       "Measure LLM calibration: does the model know what it doesn't know?"
     ],
-    "id": "5e7d7255-ab7c-4912-9849-27720da707b1",
+    "id": "a24bf070-f38b-41a1-bad6-24b93d0e594c",
     "source_paper_ids": [
       "openalex:W4392504747",
       "openreview:UWi94bRsgm",
@@ -60,10 +60,10 @@
     ]
   },
   {
-    "gap_id": "6d046d0e-69b0-44ad-bae4-1376c4e884d2",
-    "topic": "Domain (mathematical analysis)",
+    "gap_id": "820bd188-89f6-406c-b574-58356ae9b00a",
+    "topic": "adversarial training",
     "title": "Weak robustness testing",
-    "description": "Pattern detected across 3625 papers: 'Weak robustness testing' is a recurring challenge in Domain (mathematical analysis) research. Papers frequently mention this as a limitation or unsolved problem.",
+    "description": "Pattern detected across 3620 papers: 'Weak robustness testing' is a recurring challenge in adversarial training research. Papers frequently mention this as a limitation or unsolved problem.",
     "evidence_paper_ids": [
       "openreview:UWi94bRsgm",
       "cvf:Al_Nomaan_Nafi_DASH_A_Meta-Attack_Framework_for_Synthesizing_Effective_and_Stealthy_Adversarial_CVPR_2026_paper.html",
@@ -78,14 +78,14 @@
     ],
     "gap_type": "pattern",
     "confidence": 0.9,
-    "starter_idea": "Train a DQN agent on a simple OpenAI Gym environment.",
-    "frequency": 3625,
+    "starter_idea": "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
+    "frequency": 3620,
     "suggested_projects": [
-      "Train a DQN agent on a simple OpenAI Gym environment.",
-      "Add reward shaping to reduce sample inefficiency on a gridworld task.",
-      "Compare PPO and REINFORCE on a continuous-action environment."
+      "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
+      "Build a RAG pipeline and compare retrieval strategies on a small test set.",
+      "Measure LLM calibration: does the model know what it doesn't know?"
     ],
-    "id": "6d046d0e-69b0-44ad-bae4-1376c4e884d2",
+    "id": "820bd188-89f6-406c-b574-58356ae9b00a",
     "source_paper_ids": [
       "openreview:UWi94bRsgm",
       "cvf:Al_Nomaan_Nafi_DASH_A_Meta-Attack_Framework_for_Synthesizing_Effective_and_Stealthy_Adversarial_CVPR_2026_paper.html",
@@ -100,7 +100,7 @@
     ]
   },
   {
-    "gap_id": "5298a9b6-3507-4e4a-ab32-a7a274550f50",
+    "gap_id": "67ececb9-4c6e-4874-b542-02eea1d1fd00",
     "topic": "Transformers",
     "title": "Starter idea: Implement a Transformer from scratch in PyTorch.",
     "description": "Beginner-friendly research direction in Transformers. Based on 2499 tracked papers in this area. Idea: Implement a Transformer from scratch in PyTorch.",
@@ -120,7 +120,7 @@
       "Visualise attention heads on your own text samples.",
       "Compare different positional encoding schemes on a text classification task."
     ],
-    "id": "5298a9b6-3507-4e4a-ab32-a7a274550f50",
+    "id": "67ececb9-4c6e-4874-b542-02eea1d1fd00",
     "source_paper_ids": [
       "openalex:W4220770035",
       "openalex:W4409150422",
@@ -130,7 +130,7 @@
     ]
   },
   {
-    "gap_id": "c72bfd89-8251-4600-9d03-471f996dfe3c",
+    "gap_id": "8c0454ce-3609-4db7-b9d5-00c89dce4911",
     "topic": "Transformers",
     "title": "Starter idea: Visualise attention heads on your own text samples.",
     "description": "Beginner-friendly research direction in Transformers. Based on 2499 tracked papers in this area. Idea: Visualise attention heads on your own text samples.",
@@ -150,7 +150,7 @@
       "Visualise attention heads on your own text samples.",
       "Compare different positional encoding schemes on a text classification task."
     ],
-    "id": "c72bfd89-8251-4600-9d03-471f996dfe3c",
+    "id": "8c0454ce-3609-4db7-b9d5-00c89dce4911",
     "source_paper_ids": [
       "openalex:W4220770035",
       "openalex:W4409150422",
@@ -160,10 +160,10 @@
     ]
   },
   {
-    "gap_id": "73caf892-4975-44d1-b979-935c8e008803",
+    "gap_id": "3b50b72e-2759-4ee5-8f62-a17558333c30",
     "topic": "RL",
     "title": "Starter idea: Train a DQN agent on a simple OpenAI Gym environment.",
-    "description": "Beginner-friendly research direction in RL. Based on 2402 tracked papers in this area. Idea: Train a DQN agent on a simple OpenAI Gym environment.",
+    "description": "Beginner-friendly research direction in RL. Based on 2399 tracked papers in this area. Idea: Train a DQN agent on a simple OpenAI Gym environment.",
     "evidence_paper_ids": [
       "openalex:W4327571609",
       "openalex:W4401547731",
@@ -174,13 +174,13 @@
     "gap_type": "starter",
     "confidence": 0.7,
     "starter_idea": "Train a DQN agent on a simple OpenAI Gym environment.",
-    "frequency": 2402,
+    "frequency": 2399,
     "suggested_projects": [
       "Train a DQN agent on a simple OpenAI Gym environment.",
       "Add reward shaping to reduce sample inefficiency on a gridworld task.",
       "Compare PPO and REINFORCE on a continuous-action environment."
     ],
-    "id": "73caf892-4975-44d1-b979-935c8e008803",
+    "id": "3b50b72e-2759-4ee5-8f62-a17558333c30",
     "source_paper_ids": [
       "openalex:W4327571609",
       "openalex:W4401547731",
@@ -190,10 +190,10 @@
     ]
   },
   {
-    "gap_id": "b64c4dab-6a99-4460-9859-9bfd75561b34",
+    "gap_id": "a23d5559-aa45-45da-8577-1b7dac9a6bc9",
     "topic": "RL",
     "title": "Starter idea: Add reward shaping to reduce sample inefficiency on a gridworld task.",
-    "description": "Beginner-friendly research direction in RL. Based on 2402 tracked papers in this area. Idea: Add reward shaping to reduce sample inefficiency on a gridworld task.",
+    "description": "Beginner-friendly research direction in RL. Based on 2399 tracked papers in this area. Idea: Add reward shaping to reduce sample inefficiency on a gridworld task.",
     "evidence_paper_ids": [
       "openalex:W4327571609",
       "openalex:W4401547731",
@@ -204,13 +204,13 @@
     "gap_type": "starter",
     "confidence": 0.7,
     "starter_idea": "Add reward shaping to reduce sample inefficiency on a gridworld task.",
-    "frequency": 2402,
+    "frequency": 2399,
     "suggested_projects": [
       "Train a DQN agent on a simple OpenAI Gym environment.",
       "Add reward shaping to reduce sample inefficiency on a gridworld task.",
       "Compare PPO and REINFORCE on a continuous-action environment."
     ],
-    "id": "b64c4dab-6a99-4460-9859-9bfd75561b34",
+    "id": "a23d5559-aa45-45da-8577-1b7dac9a6bc9",
     "source_paper_ids": [
       "openalex:W4327571609",
       "openalex:W4401547731",
@@ -220,10 +220,10 @@
     ]
   },
   {
-    "gap_id": "40b12c99-326c-4c24-9623-abe774d26854",
+    "gap_id": "99cd8bfa-e817-4bdd-9988-41e6400a88ba",
     "topic": "Multimodal",
     "title": "Starter idea: Fine-tune a CLIP model on a domain-specific image-caption dataset.",
-    "description": "Beginner-friendly research direction in Multimodal. Based on 2327 tracked papers in this area. Idea: Fine-tune a CLIP model on a domain-specific image-caption dataset.",
+    "description": "Beginner-friendly research direction in Multimodal. Based on 2323 tracked papers in this area. Idea: Fine-tune a CLIP model on a domain-specific image-caption dataset.",
     "evidence_paper_ids": [
       "openreview:Zp2y9O3wEj",
       "openalex:W4282837277",
@@ -234,12 +234,12 @@
     "gap_type": "starter",
     "confidence": 0.7,
     "starter_idea": "Fine-tune a CLIP model on a domain-specific image-caption dataset.",
-    "frequency": 2327,
+    "frequency": 2323,
     "suggested_projects": [
       "Fine-tune a CLIP model on a domain-specific image-caption dataset.",
       "Evaluate vision-language models on your own image set."
     ],
-    "id": "40b12c99-326c-4c24-9623-abe774d26854",
+    "id": "99cd8bfa-e817-4bdd-9988-41e6400a88ba",
     "source_paper_ids": [
       "openreview:Zp2y9O3wEj",
       "openalex:W4282837277",
@@ -249,10 +249,10 @@
     ]
   },
   {
-    "gap_id": "6615107b-f6ca-4868-9b01-8c15f05e0835",
+    "gap_id": "3d0198f3-ecc5-40cd-b06f-d8f52bc8a85d",
     "topic": "Multimodal",
     "title": "Starter idea: Evaluate vision-language models on your own image set.",
-    "description": "Beginner-friendly research direction in Multimodal. Based on 2327 tracked papers in this area. Idea: Evaluate vision-language models on your own image set.",
+    "description": "Beginner-friendly research direction in Multimodal. Based on 2323 tracked papers in this area. Idea: Evaluate vision-language models on your own image set.",
     "evidence_paper_ids": [
       "openreview:Zp2y9O3wEj",
       "openalex:W4282837277",
@@ -263,12 +263,12 @@
     "gap_type": "starter",
     "confidence": 0.7,
     "starter_idea": "Evaluate vision-language models on your own image set.",
-    "frequency": 2327,
+    "frequency": 2323,
     "suggested_projects": [
       "Fine-tune a CLIP model on a domain-specific image-caption dataset.",
       "Evaluate vision-language models on your own image set."
     ],
-    "id": "6615107b-f6ca-4868-9b01-8c15f05e0835",
+    "id": "3d0198f3-ecc5-40cd-b06f-d8f52bc8a85d",
     "source_paper_ids": [
       "openreview:Zp2y9O3wEj",
       "openalex:W4282837277",
@@ -278,7 +278,7 @@
     ]
   },
   {
-    "gap_id": "c27189e3-921d-4932-be64-389a0b58ada1",
+    "gap_id": "9ccdfe37-13b7-4efc-9c2a-dcbe069a7f8e",
     "topic": "LLMs",
     "title": "Limitations in handling extensive item repositories",
     "description": "limitations in handling extensive item repositories and sequential collaborative signals.",
@@ -1810,8 +1810,8 @@
       "acl:2025.naacl-long.628",
       "s2:288006fa6a4d4e54737111702c57115f2492ac4b",
       "openreview:d4XXFVAlV7",
-      "openreview:iyFH9KRGBo",
       "arxiv:2609.30501",
+      "openreview:iyFH9KRGBo",
       "acl:2025.naacl-long.513",
       "acl:2025.naacl-long.590",
       "acl:2025.naacl-short.52",
@@ -1823,8 +1823,8 @@
       "acl:2025.naacl-industry.78",
       "s2:2a697934ce49e0bf47a8e0f40726d0c27a1bc80e",
       "s2:fba1b73df979beb3595f32db29c5e8b694522ca6",
-      "openreview:PhRYDGqiee",
       "arxiv:2501.13976",
+      "openreview:PhRYDGqiee",
       "acl:2025.naacl-long.307",
       "s2:e8cd781a1d5b928a0ff4d5eb2c3d42fdefdd6239",
       "openreview:SoEmgM1ioC",
@@ -1849,10 +1849,10 @@
       "openreview:6ox8XZGOqP",
       "arxiv:2612.18163",
       "s2:c4b9111c05d6d60d0d331ed5f057edac24ea29b1",
-      "openreview:JDtIrWYB4o",
       "arxiv:2610.18420",
       "arxiv:2610.02396",
       "arxiv:2511.23213",
+      "openreview:JDtIrWYB4o",
       "openreview:CB3CeOWo0J",
       "arxiv:2608.08466",
       "s2:15329c1df6d1a6c604b0766ad48d0837c8a2a5cf",
@@ -1873,7 +1873,6 @@
       "s2:e4879dd4341bd57ae2d437baf76d4b4783323ed6",
       "s2:f47b85ac220c47f003c919c97d24a98e09ff4c46",
       "s2:f7e87e563c5fec0a0f2bb71c7093a5c27df91140",
-      "openreview:kTXChtaaNO",
       "acl:2025.naacl-long.284",
       "acl:2025.naacl-long.329",
       "acl:2025.naacl-long.635",
@@ -1891,12 +1890,8 @@
       "arxiv:2609.03592",
       "arxiv:2608.07593",
       "acl:2025.naacl-long.461",
-      "openreview:28gMnEAgl9",
-      "openreview:zWuHSIALBh",
-      "openreview:11id5ppGZ8",
       "acl:2025.naacl-long.435",
       "acl:2025.naacl-long.410",
-      "openreview:iCYbIaGKSR",
       "arxiv:2609.19002",
       "arxiv:2610.03394",
       "acl:2025.naacl-long.379",
@@ -1948,7 +1943,6 @@
       "acl:2025.naacl-long.576",
       "s2:1103ce959bc84bb93cab25202e1581e1942ff55c",
       "s2:6c4a796a919a66f8aa4294cbf7106d7fe01e00b1",
-      "openreview:cOlHP5E3qF",
       "acl:2025.naacl-long.214",
       "acl:2025.naacl-long.221",
       "acl:2025.naacl-long.243",
@@ -1959,7 +1953,6 @@
       "s2:a54fa51e792aa255c04e1c58e8a4e2dde9768b88",
       "acl:2025.naacl-long.556",
       "s2:710084a254e01b9f49cac8c3d50c2cb1809c2bd5",
-      "openreview:5ZpN6W5uRm",
       "arxiv:2612.10949",
       "arxiv:2505.04531",
       "arxiv:2611.07530v1",
@@ -2052,7 +2045,6 @@
       "arxiv:2607.16010",
       "acl:2025.naacl-long.483",
       "arxiv:2604.16379",
-      "openreview:lSWOMjonL7",
       "arxiv:2612.03255",
       "arxiv:2511.14086",
       "acl:2025.naacl-long.2",
@@ -2317,13 +2309,13 @@
     "gap_type": "explicit",
     "confidence": 0.8,
     "starter_idea": "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
-    "frequency": 2030,
+    "frequency": 2022,
     "suggested_projects": [
       "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
       "Build a RAG pipeline and compare retrieval strategies on a small test set.",
       "Measure LLM calibration: does the model know what it doesn't know?"
     ],
-    "id": "c27189e3-921d-4932-be64-389a0b58ada1",
+    "id": "9ccdfe37-13b7-4efc-9c2a-dcbe069a7f8e",
     "source_paper_ids": [
       "openalex:W4406903437",
       "openreview:SzEc5fSBXv",
@@ -3852,8 +3844,8 @@
       "acl:2025.naacl-long.628",
       "s2:288006fa6a4d4e54737111702c57115f2492ac4b",
       "openreview:d4XXFVAlV7",
-      "openreview:iyFH9KRGBo",
       "arxiv:2609.30501",
+      "openreview:iyFH9KRGBo",
       "acl:2025.naacl-long.513",
       "acl:2025.naacl-long.590",
       "acl:2025.naacl-short.52",
@@ -3865,8 +3857,8 @@
       "acl:2025.naacl-industry.78",
       "s2:2a697934ce49e0bf47a8e0f40726d0c27a1bc80e",
       "s2:fba1b73df979beb3595f32db29c5e8b694522ca6",
-      "openreview:PhRYDGqiee",
       "arxiv:2501.13976",
+      "openreview:PhRYDGqiee",
       "acl:2025.naacl-long.307",
       "s2:e8cd781a1d5b928a0ff4d5eb2c3d42fdefdd6239",
       "openreview:SoEmgM1ioC",
@@ -3891,10 +3883,10 @@
       "openreview:6ox8XZGOqP",
       "arxiv:2612.18163",
       "s2:c4b9111c05d6d60d0d331ed5f057edac24ea29b1",
-      "openreview:JDtIrWYB4o",
       "arxiv:2610.18420",
       "arxiv:2610.02396",
       "arxiv:2511.23213",
+      "openreview:JDtIrWYB4o",
       "openreview:CB3CeOWo0J",
       "arxiv:2608.08466",
       "s2:15329c1df6d1a6c604b0766ad48d0837c8a2a5cf",
@@ -3915,7 +3907,6 @@
       "s2:e4879dd4341bd57ae2d437baf76d4b4783323ed6",
       "s2:f47b85ac220c47f003c919c97d24a98e09ff4c46",
       "s2:f7e87e563c5fec0a0f2bb71c7093a5c27df91140",
-      "openreview:kTXChtaaNO",
       "acl:2025.naacl-long.284",
       "acl:2025.naacl-long.329",
       "acl:2025.naacl-long.635",
@@ -3933,12 +3924,8 @@
       "arxiv:2609.03592",
       "arxiv:2608.07593",
       "acl:2025.naacl-long.461",
-      "openreview:28gMnEAgl9",
-      "openreview:zWuHSIALBh",
-      "openreview:11id5ppGZ8",
       "acl:2025.naacl-long.435",
       "acl:2025.naacl-long.410",
-      "openreview:iCYbIaGKSR",
       "arxiv:2609.19002",
       "arxiv:2610.03394",
       "acl:2025.naacl-long.379",
@@ -3990,7 +3977,6 @@
       "acl:2025.naacl-long.576",
       "s2:1103ce959bc84bb93cab25202e1581e1942ff55c",
       "s2:6c4a796a919a66f8aa4294cbf7106d7fe01e00b1",
-      "openreview:cOlHP5E3qF",
       "acl:2025.naacl-long.214",
       "acl:2025.naacl-long.221",
       "acl:2025.naacl-long.243",
@@ -4001,7 +3987,6 @@
       "s2:a54fa51e792aa255c04e1c58e8a4e2dde9768b88",
       "acl:2025.naacl-long.556",
       "s2:710084a254e01b9f49cac8c3d50c2cb1809c2bd5",
-      "openreview:5ZpN6W5uRm",
       "arxiv:2612.10949",
       "arxiv:2505.04531",
       "arxiv:2611.07530v1",
@@ -4094,7 +4079,6 @@
       "arxiv:2607.16010",
       "acl:2025.naacl-long.483",
       "arxiv:2604.16379",
-      "openreview:lSWOMjonL7",
       "arxiv:2612.03255",
       "arxiv:2511.14086",
       "acl:2025.naacl-long.2",
@@ -4358,67 +4342,7 @@
     ]
   },
   {
-    "gap_id": "5a9ea185-313d-46d5-b111-90ffac9f1d9b",
-    "topic": "Computer Vision",
-    "title": "Starter idea: Train a classifier on a small custom dataset using transfer learning.",
-    "description": "Beginner-friendly research direction in Computer Vision. Based on 1582 tracked papers in this area. Idea: Train a classifier on a small custom dataset using transfer learning.",
-    "evidence_paper_ids": [
-      "arxiv:2611.22132",
-      "arxiv:2612.03558",
-      "arxiv:2602.01115",
-      "arxiv:2607.21416",
-      "arxiv:2601.16834"
-    ],
-    "gap_type": "starter",
-    "confidence": 0.7,
-    "starter_idea": "Train a classifier on a small custom dataset using transfer learning.",
-    "frequency": 1582,
-    "suggested_projects": [
-      "Train a classifier on a small custom dataset using transfer learning.",
-      "Implement data augmentation techniques and measure their impact.",
-      "Reproduce a CIFAR-10 baseline with a modern architecture."
-    ],
-    "id": "5a9ea185-313d-46d5-b111-90ffac9f1d9b",
-    "source_paper_ids": [
-      "arxiv:2611.22132",
-      "arxiv:2612.03558",
-      "arxiv:2602.01115",
-      "arxiv:2607.21416",
-      "arxiv:2601.16834"
-    ]
-  },
-  {
-    "gap_id": "d10a81d2-6544-416a-ae5f-534093ec9774",
-    "topic": "Computer Vision",
-    "title": "Starter idea: Implement data augmentation techniques and measure their impact.",
-    "description": "Beginner-friendly research direction in Computer Vision. Based on 1582 tracked papers in this area. Idea: Implement data augmentation techniques and measure their impact.",
-    "evidence_paper_ids": [
-      "arxiv:2611.22132",
-      "arxiv:2612.03558",
-      "arxiv:2602.01115",
-      "arxiv:2607.21416",
-      "arxiv:2601.16834"
-    ],
-    "gap_type": "starter",
-    "confidence": 0.7,
-    "starter_idea": "Implement data augmentation techniques and measure their impact.",
-    "frequency": 1582,
-    "suggested_projects": [
-      "Train a classifier on a small custom dataset using transfer learning.",
-      "Implement data augmentation techniques and measure their impact.",
-      "Reproduce a CIFAR-10 baseline with a modern architecture."
-    ],
-    "id": "d10a81d2-6544-416a-ae5f-534093ec9774",
-    "source_paper_ids": [
-      "arxiv:2611.22132",
-      "arxiv:2612.03558",
-      "arxiv:2602.01115",
-      "arxiv:2607.21416",
-      "arxiv:2601.16834"
-    ]
-  },
-  {
-    "gap_id": "63b10071-867c-4f72-87a5-7955dcad2ea4",
+    "gap_id": "ba425823-a41f-4509-9e94-4ee950e9b892",
     "topic": "AI Agents",
     "title": "Starter idea: Build a simple tool-using agent and evaluate it on a benchmark task.",
     "description": "Beginner-friendly research direction in AI Agents. Based on 1563 tracked papers in this area. Idea: Build a simple tool-using agent and evaluate it on a benchmark task.",
@@ -4437,7 +4361,7 @@
       "Build a simple tool-using agent and evaluate it on a benchmark task.",
       "Compare ReAct and plan-then-execute prompting strategies."
     ],
-    "id": "63b10071-867c-4f72-87a5-7955dcad2ea4",
+    "id": "ba425823-a41f-4509-9e94-4ee950e9b892",
     "source_paper_ids": [
       "openalex:W4391132312",
       "pmlr:v306:zhang26fa.html",
@@ -4447,7 +4371,7 @@
     ]
   },
   {
-    "gap_id": "06770d88-b75a-4e14-80b8-deed12cc61db",
+    "gap_id": "6889ce89-ed9a-4646-9a33-e87f54ca4369",
     "topic": "AI Agents",
     "title": "Starter idea: Compare ReAct and plan-then-execute prompting strategies.",
     "description": "Beginner-friendly research direction in AI Agents. Based on 1563 tracked papers in this area. Idea: Compare ReAct and plan-then-execute prompting strategies.",
@@ -4466,7 +4390,7 @@
       "Build a simple tool-using agent and evaluate it on a benchmark task.",
       "Compare ReAct and plan-then-execute prompting strategies."
     ],
-    "id": "06770d88-b75a-4e14-80b8-deed12cc61db",
+    "id": "6889ce89-ed9a-4646-9a33-e87f54ca4369",
     "source_paper_ids": [
       "openalex:W4391132312",
       "pmlr:v306:zhang26fa.html",
@@ -4476,10 +4400,70 @@
     ]
   },
   {
-    "gap_id": "1a20d020-fdc6-4695-9c4c-b7ee8171843c",
-    "topic": "Domain (mathematical analysis)",
+    "gap_id": "64c0a3ff-a1a3-48b5-a77c-160feadb2cc8",
+    "topic": "Computer Vision",
+    "title": "Starter idea: Train a classifier on a small custom dataset using transfer learning.",
+    "description": "Beginner-friendly research direction in Computer Vision. Based on 1550 tracked papers in this area. Idea: Train a classifier on a small custom dataset using transfer learning.",
+    "evidence_paper_ids": [
+      "arxiv:2611.22132",
+      "arxiv:2612.03558",
+      "arxiv:2602.01115",
+      "arxiv:2607.21416",
+      "arxiv:2601.16834"
+    ],
+    "gap_type": "starter",
+    "confidence": 0.7,
+    "starter_idea": "Train a classifier on a small custom dataset using transfer learning.",
+    "frequency": 1550,
+    "suggested_projects": [
+      "Train a classifier on a small custom dataset using transfer learning.",
+      "Implement data augmentation techniques and measure their impact.",
+      "Reproduce a CIFAR-10 baseline with a modern architecture."
+    ],
+    "id": "64c0a3ff-a1a3-48b5-a77c-160feadb2cc8",
+    "source_paper_ids": [
+      "arxiv:2611.22132",
+      "arxiv:2612.03558",
+      "arxiv:2602.01115",
+      "arxiv:2607.21416",
+      "arxiv:2601.16834"
+    ]
+  },
+  {
+    "gap_id": "f00a91bf-b6a5-4c1b-91bf-e125da4e429d",
+    "topic": "Computer Vision",
+    "title": "Starter idea: Implement data augmentation techniques and measure their impact.",
+    "description": "Beginner-friendly research direction in Computer Vision. Based on 1550 tracked papers in this area. Idea: Implement data augmentation techniques and measure their impact.",
+    "evidence_paper_ids": [
+      "arxiv:2611.22132",
+      "arxiv:2612.03558",
+      "arxiv:2602.01115",
+      "arxiv:2607.21416",
+      "arxiv:2601.16834"
+    ],
+    "gap_type": "starter",
+    "confidence": 0.7,
+    "starter_idea": "Implement data augmentation techniques and measure their impact.",
+    "frequency": 1550,
+    "suggested_projects": [
+      "Train a classifier on a small custom dataset using transfer learning.",
+      "Implement data augmentation techniques and measure their impact.",
+      "Reproduce a CIFAR-10 baseline with a modern architecture."
+    ],
+    "id": "f00a91bf-b6a5-4c1b-91bf-e125da4e429d",
+    "source_paper_ids": [
+      "arxiv:2611.22132",
+      "arxiv:2612.03558",
+      "arxiv:2602.01115",
+      "arxiv:2607.21416",
+      "arxiv:2601.16834"
+    ]
+  },
+  {
+    "gap_id": "0b237dfe-ea1f-4598-803c-04193d422362",
+    "topic": "Programming Languages",
     "title": "Dataset bias / fairness",
-    "description": "Pattern detected across 1489 papers: 'Dataset bias / fairness' is a recurring challenge in Domain (mathematical analysis) research. Papers frequently mention this as a limitation or unsolved problem.",
+    "description": "Pattern detected across 1486 papers: 'Dataset bias / fairness' is a recurring challenge in Programming Languages research. Papers frequently mention this as a limitation or unsolved problem.",
     "evidence_paper_ids": [
       "openalex:W4365150003",
       "openalex:W4396956648",
@@ -4494,54 +4478,54 @@
     ],
     "gap_type": "pattern",
     "confidence": 0.9,
+    "starter_idea": "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
+    "frequency": 1486,
+    "suggested_projects": [
+      "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
+      "Build a RAG pipeline and compare retrieval strategies on a small test set.",
+      "Measure LLM calibration: does the model know what it doesn't know?"
+    ],
+    "id": "0b237dfe-ea1f-4598-803c-04193d422362",
+    "source_paper_ids": [
+      "openalex:W4365150003",
+      "openalex:W4396956648",
+      "openalex:W4220941910",
+      "openalex:W4399775696",
+      "openalex:W4364321988",
+      "s2:22944b85a91b89c6156641fc00a3e9b3b126a46b",
+      "cvf:Dai_Unbiased_Missing-modality_Multimodal_Learning_ICCV_2025_paper.html",
+      "openalex:W4367016885",
+      "openalex:W4367666062",
+      "openalex:W4406000669"
+    ]
+  },
+  {
+    "gap_id": "bb856130-b42e-492a-b3d5-7c7c7d3e3d31",
+    "topic": "Human-Computer Interaction",
+    "title": "Hallucination / factuality",
+    "description": "Pattern detected across 723 papers: 'Hallucination / factuality' is a recurring challenge in Human-Computer Interaction research. Papers frequently mention this as a limitation or unsolved problem.",
+    "evidence_paper_ids": [
+      "openalex:W4406903437",
+      "pmlr:v267:huang25n.html",
+      "openreview:VtmBAGCN7o",
+      "acl:2026.acl-long.376",
+      "miniconf:neurips2026:a3f61f3a8034cbfb5ecf0d785e750fb3",
+      "miniconf:neurips2026:c4c991c9060046f09535273ef0f126fd",
+      "acl:2026.acl-long.526",
+      "acl:2026.acl-demo.36",
+      "miniconf:neurips2026:404d3f0612eb04b0949751d0102417a9",
+      "miniconf:neurips2026:065540eecacb11f94a1ff487d6b49e18"
+    ],
+    "gap_type": "pattern",
+    "confidence": 0.9,
     "starter_idea": "Train a DQN agent on a simple OpenAI Gym environment.",
-    "frequency": 1489,
+    "frequency": 723,
     "suggested_projects": [
       "Train a DQN agent on a simple OpenAI Gym environment.",
       "Add reward shaping to reduce sample inefficiency on a gridworld task.",
       "Compare PPO and REINFORCE on a continuous-action environment."
     ],
-    "id": "1a20d020-fdc6-4695-9c4c-b7ee8171843c",
-    "source_paper_ids": [
-      "openalex:W4365150003",
-      "openalex:W4396956648",
-      "openalex:W4220941910",
-      "openalex:W4399775696",
-      "openalex:W4364321988",
-      "s2:22944b85a91b89c6156641fc00a3e9b3b126a46b",
-      "cvf:Dai_Unbiased_Missing-modality_Multimodal_Learning_ICCV_2025_paper.html",
-      "openalex:W4367016885",
-      "openalex:W4367666062",
-      "openalex:W4406000669"
-    ]
-  },
-  {
-    "gap_id": "301457e6-b406-4d13-b8b8-27aaff749d05",
-    "topic": "Multimedia",
-    "title": "Hallucination / factuality",
-    "description": "Pattern detected across 729 papers: 'Hallucination / factuality' is a recurring challenge in Multimedia research. Papers frequently mention this as a limitation or unsolved problem.",
-    "evidence_paper_ids": [
-      "openalex:W4406903437",
-      "pmlr:v267:huang25n.html",
-      "openreview:VtmBAGCN7o",
-      "acl:2026.acl-long.376",
-      "miniconf:neurips2026:a3f61f3a8034cbfb5ecf0d785e750fb3",
-      "miniconf:neurips2026:c4c991c9060046f09535273ef0f126fd",
-      "acl:2026.acl-long.526",
-      "acl:2026.acl-demo.36",
-      "miniconf:neurips2026:404d3f0612eb04b0949751d0102417a9",
-      "miniconf:neurips2026:065540eecacb11f94a1ff487d6b49e18"
-    ],
-    "gap_type": "pattern",
-    "confidence": 0.9,
-    "starter_idea": "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
-    "frequency": 729,
-    "suggested_projects": [
-      "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
-      "Build a RAG pipeline and compare retrieval strategies on a small test set.",
-      "Measure LLM calibration: does the model know what it doesn't know?"
-    ],
-    "id": "301457e6-b406-4d13-b8b8-27aaff749d05",
+    "id": "bb856130-b42e-492a-b3d5-7c7c7d3e3d31",
     "source_paper_ids": [
       "openalex:W4406903437",
       "pmlr:v267:huang25n.html",
@@ -4556,10 +4540,10 @@
     ]
   },
   {
-    "gap_id": "b8db0f6d-1cbe-430d-bb53-072b992e58db",
-    "topic": "Domain (mathematical analysis)",
+    "gap_id": "0536a3db-44a0-408f-a77d-b3a7e910b607",
+    "topic": "Active Learning",
     "title": "Lack of interpretability",
-    "description": "Pattern detected across 706 papers: 'Lack of interpretability' is a recurring challenge in Domain (mathematical analysis) research. Papers frequently mention this as a limitation or unsolved problem.",
+    "description": "Pattern detected across 697 papers: 'Lack of interpretability' is a recurring challenge in Active Learning research. Papers frequently mention this as a limitation or unsolved problem.",
     "evidence_paper_ids": [
       "cvf:Al_Nomaan_Nafi_DASH_A_Meta-Attack_Framework_for_Synthesizing_Effective_and_Stealthy_Adversarial_CVPR_2026_paper.html",
       "pmlr:v306:du26r.html",
@@ -4574,14 +4558,14 @@
     ],
     "gap_type": "pattern",
     "confidence": 0.9,
-    "starter_idea": "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
-    "frequency": 706,
+    "starter_idea": "Train a DQN agent on a simple OpenAI Gym environment.",
+    "frequency": 697,
     "suggested_projects": [
-      "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
-      "Build a RAG pipeline and compare retrieval strategies on a small test set.",
-      "Measure LLM calibration: does the model know what it doesn't know?"
+      "Train a DQN agent on a simple OpenAI Gym environment.",
+      "Add reward shaping to reduce sample inefficiency on a gridworld task.",
+      "Compare PPO and REINFORCE on a continuous-action environment."
     ],
-    "id": "b8db0f6d-1cbe-430d-bb53-072b992e58db",
+    "id": "0536a3db-44a0-408f-a77d-b3a7e910b607",
     "source_paper_ids": [
       "cvf:Al_Nomaan_Nafi_DASH_A_Meta-Attack_Framework_for_Synthesizing_Effective_and_Stealthy_Adversarial_CVPR_2026_paper.html",
       "pmlr:v306:du26r.html",
@@ -4596,10 +4580,10 @@
     ]
   },
   {
-    "gap_id": "de6edd58-5105-4a8e-a98f-1888513d0c2c",
+    "gap_id": "73979f8d-0873-4cd9-8d5a-36098b09b48b",
     "topic": "RAG",
     "title": "Starter idea: Build a RAG pipeline and compare different chunking and retrieval strategies.",
-    "description": "Beginner-friendly research direction in RAG. Based on 549 tracked papers in this area. Idea: Build a RAG pipeline and compare different chunking and retrieval strategies.",
+    "description": "Beginner-friendly research direction in RAG. Based on 548 tracked papers in this area. Idea: Build a RAG pipeline and compare different chunking and retrieval strategies.",
     "evidence_paper_ids": [
       "s2:ff5096a95fb282b03405f61275602bffe614bd98",
       "openalex:W7135176806",
@@ -4610,12 +4594,12 @@
     "gap_type": "starter",
     "confidence": 0.7,
     "starter_idea": "Build a RAG pipeline and compare different chunking and retrieval strategies.",
-    "frequency": 549,
+    "frequency": 548,
     "suggested_projects": [
       "Build a RAG pipeline and compare different chunking and retrieval strategies.",
       "Evaluate how knowledge freshness affects LLM answer quality in a RAG setup."
     ],
-    "id": "de6edd58-5105-4a8e-a98f-1888513d0c2c",
+    "id": "73979f8d-0873-4cd9-8d5a-36098b09b48b",
     "source_paper_ids": [
       "s2:ff5096a95fb282b03405f61275602bffe614bd98",
       "openalex:W7135176806",
@@ -4625,10 +4609,10 @@
     ]
   },
   {
-    "gap_id": "62da3dc4-3ba3-40d5-bf1a-1a173dd7e043",
+    "gap_id": "673ca014-958f-406c-95eb-1ad171c981aa",
     "topic": "RAG",
     "title": "Starter idea: Evaluate how knowledge freshness affects LLM answer quality in a RAG setup.",
-    "description": "Beginner-friendly research direction in RAG. Based on 549 tracked papers in this area. Idea: Evaluate how knowledge freshness affects LLM answer quality in a RAG setup.",
+    "description": "Beginner-friendly research direction in RAG. Based on 548 tracked papers in this area. Idea: Evaluate how knowledge freshness affects LLM answer quality in a RAG setup.",
     "evidence_paper_ids": [
       "s2:ff5096a95fb282b03405f61275602bffe614bd98",
       "openalex:W7135176806",
@@ -4639,12 +4623,12 @@
     "gap_type": "starter",
     "confidence": 0.7,
     "starter_idea": "Evaluate how knowledge freshness affects LLM answer quality in a RAG setup.",
-    "frequency": 549,
+    "frequency": 548,
     "suggested_projects": [
       "Build a RAG pipeline and compare different chunking and retrieval strategies.",
       "Evaluate how knowledge freshness affects LLM answer quality in a RAG setup."
     ],
-    "id": "62da3dc4-3ba3-40d5-bf1a-1a173dd7e043",
+    "id": "673ca014-958f-406c-95eb-1ad171c981aa",
     "source_paper_ids": [
       "s2:ff5096a95fb282b03405f61275602bffe614bd98",
       "openalex:W7135176806",
@@ -4654,10 +4638,10 @@
     ]
   },
   {
-    "gap_id": "4cc2496e-9b57-47cd-b265-0b331e92e1fc",
-    "topic": "Domain (mathematical analysis)",
+    "gap_id": "6b0928ae-a093-4813-b6ea-bbe50f795fec",
+    "topic": "Programming Languages",
     "title": "Narrow evaluation domains",
-    "description": "Pattern detected across 539 papers: 'Narrow evaluation domains' is a recurring challenge in Domain (mathematical analysis) research. Papers frequently mention this as a limitation or unsolved problem.",
+    "description": "Pattern detected across 538 papers: 'Narrow evaluation domains' is a recurring challenge in Programming Languages research. Papers frequently mention this as a limitation or unsolved problem.",
     "evidence_paper_ids": [
       "pmlr:v306:wei26m.html",
       "openalex:W4317898419",
@@ -4672,14 +4656,14 @@
     ],
     "gap_type": "pattern",
     "confidence": 0.9,
-    "starter_idea": "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
-    "frequency": 539,
+    "starter_idea": "Train a DQN agent on a simple OpenAI Gym environment.",
+    "frequency": 538,
     "suggested_projects": [
-      "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
-      "Build a RAG pipeline and compare retrieval strategies on a small test set.",
-      "Measure LLM calibration: does the model know what it doesn't know?"
+      "Train a DQN agent on a simple OpenAI Gym environment.",
+      "Add reward shaping to reduce sample inefficiency on a gridworld task.",
+      "Compare PPO and REINFORCE on a continuous-action environment."
     ],
-    "id": "4cc2496e-9b57-47cd-b265-0b331e92e1fc",
+    "id": "6b0928ae-a093-4813-b6ea-bbe50f795fec",
     "source_paper_ids": [
       "pmlr:v306:wei26m.html",
       "openalex:W4317898419",
@@ -4694,7 +4678,7 @@
     ]
   },
   {
-    "gap_id": "ced25faf-513f-4263-aaec-eecf6cb3efb0",
+    "gap_id": "90529a8c-9202-4feb-8b7a-59eec3dadb75",
     "topic": "Reasoning",
     "title": "Fail to provide explainability",
     "description": "fail to provide explainability.",
@@ -5078,7 +5062,6 @@
       "acl:2025.naacl-long.32",
       "s2:273aecb46739664aeacd594bbc4b487ab55b9543",
       "s2:835f305627fbe5beb09186187105bb4e223ab139",
-      "openreview:DRIRD9ELMb",
       "arxiv:2610.37451v1",
       "s2:67c5bf4c2869691f2cb936b72fa433a25b2b6f30",
       "s2:cdcf04b92541bf3fa9460601b86695fa47356967",
@@ -5198,14 +5181,14 @@
     "gap_type": "explicit",
     "confidence": 0.8,
     "starter_idea": "Reproduce the paper's baseline experiment.",
-    "frequency": 495,
+    "frequency": 494,
     "suggested_projects": [
       "Reproduce the paper's baseline experiment.",
       "Apply the method to a new domain dataset.",
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "ced25faf-513f-4263-aaec-eecf6cb3efb0",
+    "id": "90529a8c-9202-4feb-8b7a-59eec3dadb75",
     "source_paper_ids": [
       "openalex:W4220770035",
       "s2:ff5096a95fb282b03405f61275602bffe614bd98",
@@ -5586,7 +5569,6 @@
       "acl:2025.naacl-long.32",
       "s2:273aecb46739664aeacd594bbc4b487ab55b9543",
       "s2:835f305627fbe5beb09186187105bb4e223ab139",
-      "openreview:DRIRD9ELMb",
       "arxiv:2610.37451v1",
       "s2:67c5bf4c2869691f2cb936b72fa433a25b2b6f30",
       "s2:cdcf04b92541bf3fa9460601b86695fa47356967",
@@ -5705,10 +5687,10 @@
     ]
   },
   {
-    "gap_id": "781939c9-ce38-49fd-8ccb-afae1f70e95e",
+    "gap_id": "c5ff83b8-d907-4cd3-b7e9-2b8654001afa",
     "topic": "Code Generation",
     "title": "Starter idea: Evaluate open-source code LLMs on a custom set of algorithmic problems.",
-    "description": "Beginner-friendly research direction in Code Generation. Based on 469 tracked papers in this area. Idea: Evaluate open-source code LLMs on a custom set of algorithmic problems.",
+    "description": "Beginner-friendly research direction in Code Generation. Based on 466 tracked papers in this area. Idea: Evaluate open-source code LLMs on a custom set of algorithmic problems.",
     "evidence_paper_ids": [
       "acl:2026.emnlp-main.112",
       "miniconf:neurips2025:30c8e1ca872524fbf7ea5c519ca397ee",
@@ -5719,12 +5701,12 @@
     "gap_type": "starter",
     "confidence": 0.7,
     "starter_idea": "Evaluate open-source code LLMs on a custom set of algorithmic problems.",
-    "frequency": 469,
+    "frequency": 466,
     "suggested_projects": [
       "Evaluate open-source code LLMs on a custom set of algorithmic problems.",
       "Build a test-case generator to evaluate code correctness automatically."
     ],
-    "id": "781939c9-ce38-49fd-8ccb-afae1f70e95e",
+    "id": "c5ff83b8-d907-4cd3-b7e9-2b8654001afa",
     "source_paper_ids": [
       "acl:2026.emnlp-main.112",
       "miniconf:neurips2025:30c8e1ca872524fbf7ea5c519ca397ee",
@@ -5734,10 +5716,10 @@
     ]
   },
   {
-    "gap_id": "b855f094-9142-4f45-817b-1ae679cba5c2",
+    "gap_id": "267897bc-8992-43d3-9f55-17bac8c44f72",
     "topic": "Code Generation",
     "title": "Starter idea: Build a test-case generator to evaluate code correctness automatically.",
-    "description": "Beginner-friendly research direction in Code Generation. Based on 469 tracked papers in this area. Idea: Build a test-case generator to evaluate code correctness automatically.",
+    "description": "Beginner-friendly research direction in Code Generation. Based on 466 tracked papers in this area. Idea: Build a test-case generator to evaluate code correctness automatically.",
     "evidence_paper_ids": [
       "acl:2026.emnlp-main.112",
       "miniconf:neurips2025:30c8e1ca872524fbf7ea5c519ca397ee",
@@ -5748,12 +5730,12 @@
     "gap_type": "starter",
     "confidence": 0.7,
     "starter_idea": "Build a test-case generator to evaluate code correctness automatically.",
-    "frequency": 469,
+    "frequency": 466,
     "suggested_projects": [
       "Evaluate open-source code LLMs on a custom set of algorithmic problems.",
       "Build a test-case generator to evaluate code correctness automatically."
     ],
-    "id": "b855f094-9142-4f45-817b-1ae679cba5c2",
+    "id": "267897bc-8992-43d3-9f55-17bac8c44f72",
     "source_paper_ids": [
       "acl:2026.emnlp-main.112",
       "miniconf:neurips2025:30c8e1ca872524fbf7ea5c519ca397ee",
@@ -5763,10 +5745,10 @@
     ]
   },
   {
-    "gap_id": "8ffacb02-cb9f-413e-995c-6bec3bb33969",
-    "topic": "Self-Supervised & Contrastive Learning",
+    "gap_id": "6c69cf1b-50b0-45a0-b56f-2221ac3f414a",
+    "topic": "Proteomics",
     "title": "High compute cost",
-    "description": "Pattern detected across 452 papers: 'High compute cost' is a recurring challenge in Self-Supervised & Contrastive Learning research. Papers frequently mention this as a limitation or unsolved problem.",
+    "description": "Pattern detected across 452 papers: 'High compute cost' is a recurring challenge in Proteomics research. Papers frequently mention this as a limitation or unsolved problem.",
     "evidence_paper_ids": [
       "acl:2026.emnlp-main.112",
       "openalex:W4385271281",
@@ -5781,14 +5763,13 @@
     ],
     "gap_type": "pattern",
     "confidence": 0.9,
-    "starter_idea": "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
+    "starter_idea": "Build a RAG pipeline and compare different chunking and retrieval strategies.",
     "frequency": 452,
     "suggested_projects": [
-      "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
-      "Build a RAG pipeline and compare retrieval strategies on a small test set.",
-      "Measure LLM calibration: does the model know what it doesn't know?"
+      "Build a RAG pipeline and compare different chunking and retrieval strategies.",
+      "Evaluate how knowledge freshness affects LLM answer quality in a RAG setup."
     ],
-    "id": "8ffacb02-cb9f-413e-995c-6bec3bb33969",
+    "id": "6c69cf1b-50b0-45a0-b56f-2221ac3f414a",
     "source_paper_ids": [
       "acl:2026.emnlp-main.112",
       "openalex:W4385271281",
@@ -5803,10 +5784,10 @@
     ]
   },
   {
-    "gap_id": "497249c5-39bf-49d1-9cab-8642090aeaa8",
-    "topic": "Domain (mathematical analysis)",
+    "gap_id": "2dedfa37-c70a-4572-bd52-43c79e8adc2e",
+    "topic": "Bias, Fairness & Ethics",
     "title": "Limited multilinguality",
-    "description": "Pattern detected across 435 papers: 'Limited multilinguality' is a recurring challenge in Domain (mathematical analysis) research. Papers frequently mention this as a limitation or unsolved problem.",
+    "description": "Pattern detected across 431 papers: 'Limited multilinguality' is a recurring challenge in Bias, Fairness & Ethics research. Papers frequently mention this as a limitation or unsolved problem.",
     "evidence_paper_ids": [
       "openalex:W4210334699",
       "acl:2026.acl-srw.125",
@@ -5821,14 +5802,13 @@
     ],
     "gap_type": "pattern",
     "confidence": 0.9,
-    "starter_idea": "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
-    "frequency": 435,
+    "starter_idea": "Build a RAG pipeline and compare different chunking and retrieval strategies.",
+    "frequency": 431,
     "suggested_projects": [
-      "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
-      "Build a RAG pipeline and compare retrieval strategies on a small test set.",
-      "Measure LLM calibration: does the model know what it doesn't know?"
+      "Build a RAG pipeline and compare different chunking and retrieval strategies.",
+      "Evaluate how knowledge freshness affects LLM answer quality in a RAG setup."
     ],
-    "id": "497249c5-39bf-49d1-9cab-8642090aeaa8",
+    "id": "2dedfa37-c70a-4572-bd52-43c79e8adc2e",
     "source_paper_ids": [
       "openalex:W4210334699",
       "acl:2026.acl-srw.125",
@@ -5843,7 +5823,7 @@
     ]
   },
   {
-    "gap_id": "fe4c529a-b610-4f03-a3ba-b6d51843c718",
+    "gap_id": "e1638409-7471-4946-b302-012bf8de5b6b",
     "topic": "AI Safety",
     "title": "Limitations exist",
     "description": "limitations exist, such as the need for a classifier-aware discrepancy metric to align the domains and the need to consider target samples' consistency and semantic information while aligning the domains.",
@@ -6223,7 +6203,7 @@
       "Implement data augmentation techniques and measure their impact.",
       "Reproduce a CIFAR-10 baseline with a modern architecture."
     ],
-    "id": "fe4c529a-b610-4f03-a3ba-b6d51843c718",
+    "id": "e1638409-7471-4946-b302-012bf8de5b6b",
     "source_paper_ids": [
       "openalex:W4406921701",
       "openalex:W4411408309",
@@ -6593,7 +6573,7 @@
     ]
   },
   {
-    "gap_id": "4efa9e73-ad9d-4418-a111-90bfd7dc8d24",
+    "gap_id": "dfd00476-22ad-4aac-8ec8-767beb9784f1",
     "topic": "General AI",
     "title": "Limitation",
     "description": "limitation, we propose a meta-learning strategy to learn a generic video decomposition model to speed up the training on new videos.",
@@ -6953,7 +6933,7 @@
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "4efa9e73-ad9d-4418-a111-90bfd7dc8d24",
+    "id": "dfd00476-22ad-4aac-8ec8-767beb9784f1",
     "source_paper_ids": [
       "cvf:Pilligua_HyperNVD_Accelerating_Neural_Video_Decomposition_via_Hypernetworks_CVPR_2025_paper.html",
       "cvf:Chen_Object-Generalized_Re-Identification_A_Step_Towards_Universal_Instance_Perception_CVPR_2026_paper.html",
@@ -7302,10 +7282,10 @@
     ]
   },
   {
-    "gap_id": "8c855bfd-697f-45bb-a2c5-db879ddec050",
-    "topic": "Self-Supervised & Contrastive Learning",
+    "gap_id": "8ae494e2-61f2-4451-9a99-8af9e51f2685",
+    "topic": "Bias, Fairness & Ethics",
     "title": "Missing low-resource coverage",
-    "description": "Pattern detected across 335 papers: 'Missing low-resource coverage' is a recurring challenge in Self-Supervised & Contrastive Learning research. Papers frequently mention this as a limitation or unsolved problem.",
+    "description": "Pattern detected across 335 papers: 'Missing low-resource coverage' is a recurring challenge in Bias, Fairness & Ethics research. Papers frequently mention this as a limitation or unsolved problem.",
     "evidence_paper_ids": [
       "openalex:W4364321988",
       "openalex:W4323338513",
@@ -7320,14 +7300,13 @@
     ],
     "gap_type": "pattern",
     "confidence": 0.9,
-    "starter_idea": "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
+    "starter_idea": "Build a RAG pipeline and compare different chunking and retrieval strategies.",
     "frequency": 335,
     "suggested_projects": [
-      "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
-      "Build a RAG pipeline and compare retrieval strategies on a small test set.",
-      "Measure LLM calibration: does the model know what it doesn't know?"
+      "Build a RAG pipeline and compare different chunking and retrieval strategies.",
+      "Evaluate how knowledge freshness affects LLM answer quality in a RAG setup."
     ],
-    "id": "8c855bfd-697f-45bb-a2c5-db879ddec050",
+    "id": "8ae494e2-61f2-4451-9a99-8af9e51f2685",
     "source_paper_ids": [
       "openalex:W4364321988",
       "openalex:W4323338513",
@@ -7342,7 +7321,7 @@
     ]
   },
   {
-    "gap_id": "1996d952-b658-48cc-b4c7-61df363197e0",
+    "gap_id": "1f2e5e6f-6c51-4ef4-aba5-790b4cacb5b9",
     "topic": "Fine-Tuning",
     "title": "Open challenge in Fine-Tuning",
     "description": "struggle with multi-subject generation as they often blend identity among subjects.",
@@ -7657,7 +7636,7 @@
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "1996d952-b658-48cc-b4c7-61df363197e0",
+    "id": "1f2e5e6f-6c51-4ef4-aba5-790b4cacb5b9",
     "source_paper_ids": [
       "openalex:W4402782221",
       "openalex:W4407169544",
@@ -7961,7 +7940,7 @@
     ]
   },
   {
-    "gap_id": "ddcc2a6b-2ac7-475c-9ba3-ea522ccceb79",
+    "gap_id": "243e92d3-c732-4024-b053-9f307454d05b",
     "topic": "Transformers",
     "title": "Limitation on its extensive application in image restoration tasks",
     "description": "limitation on its extensive application in image restoration tasks, particularly for high-resolution images.",
@@ -8202,7 +8181,7 @@
       "Visualise attention heads on your own text samples.",
       "Compare different positional encoding schemes on a text classification task."
     ],
-    "id": "ddcc2a6b-2ac7-475c-9ba3-ea522ccceb79",
+    "id": "243e92d3-c732-4024-b053-9f307454d05b",
     "source_paper_ids": [
       "openalex:W4409326045",
       "openalex:W3168547639",
@@ -8433,10 +8412,10 @@
     ]
   },
   {
-    "gap_id": "0066f021-15d4-42b6-b8da-6fd25149efab",
-    "topic": "Computer Vision",
+    "gap_id": "fde9e2ca-e28f-4cbe-9642-d0d8a4e30b35",
+    "topic": "Multimodal",
     "title": "Missing long-form evaluation",
-    "description": "Pattern detected across 220 papers: 'Missing long-form evaluation' is a recurring challenge in Computer Vision research. Papers frequently mention this as a limitation or unsolved problem.",
+    "description": "Pattern detected across 220 papers: 'Missing long-form evaluation' is a recurring challenge in Multimodal research. Papers frequently mention this as a limitation or unsolved problem.",
     "evidence_paper_ids": [
       "pmlr:v306:shao26a.html",
       "pmlr:v267:mahjoub25a.html",
@@ -8451,14 +8430,13 @@
     ],
     "gap_type": "pattern",
     "confidence": 0.9,
-    "starter_idea": "Train a classifier on a small custom dataset using transfer learning.",
+    "starter_idea": "Fine-tune a CLIP model on a domain-specific image-caption dataset.",
     "frequency": 220,
     "suggested_projects": [
-      "Train a classifier on a small custom dataset using transfer learning.",
-      "Implement data augmentation techniques and measure their impact.",
-      "Reproduce a CIFAR-10 baseline with a modern architecture."
+      "Fine-tune a CLIP model on a domain-specific image-caption dataset.",
+      "Evaluate vision-language models on your own image set."
     ],
-    "id": "0066f021-15d4-42b6-b8da-6fd25149efab",
+    "id": "fde9e2ca-e28f-4cbe-9642-d0d8a4e30b35",
     "source_paper_ids": [
       "pmlr:v306:shao26a.html",
       "pmlr:v267:mahjoub25a.html",
@@ -8473,7 +8451,7 @@
     ]
   },
   {
-    "gap_id": "78031a17-aa47-43f5-a831-7c554756da72",
+    "gap_id": "705839e7-dbe8-400a-b4a3-582a4315c0ea",
     "topic": "Large Language Models",
     "title": "Starter idea: Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
     "description": "Beginner-friendly research direction in Large Language Models. Based on 207 tracked papers in this area. Idea: Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
@@ -8493,7 +8471,7 @@
       "Build a RAG pipeline and compare retrieval strategies on a small test set.",
       "Measure LLM calibration: does the model know what it doesn't know?"
     ],
-    "id": "78031a17-aa47-43f5-a831-7c554756da72",
+    "id": "705839e7-dbe8-400a-b4a3-582a4315c0ea",
     "source_paper_ids": [
       "acl:2025.naacl-long.545",
       "acl:2025.acl-long.1419",
@@ -8503,7 +8481,7 @@
     ]
   },
   {
-    "gap_id": "7811f1dc-d2bd-4a93-961c-29b54f9462de",
+    "gap_id": "ac4155de-9513-4ac2-b347-62b34fc5780f",
     "topic": "Large Language Models",
     "title": "Starter idea: Build a RAG pipeline and compare retrieval strategies on a small test set.",
     "description": "Beginner-friendly research direction in Large Language Models. Based on 207 tracked papers in this area. Idea: Build a RAG pipeline and compare retrieval strategies on a small test set.",
@@ -8523,7 +8501,7 @@
       "Build a RAG pipeline and compare retrieval strategies on a small test set.",
       "Measure LLM calibration: does the model know what it doesn't know?"
     ],
-    "id": "7811f1dc-d2bd-4a93-961c-29b54f9462de",
+    "id": "ac4155de-9513-4ac2-b347-62b34fc5780f",
     "source_paper_ids": [
       "acl:2025.naacl-long.545",
       "acl:2025.acl-long.1419",
@@ -8533,7 +8511,7 @@
     ]
   },
   {
-    "gap_id": "4661fb74-bf93-4045-8e55-48a2f0c9cdc5",
+    "gap_id": "f25a3837-e608-40d4-9b33-38eae477651d",
     "topic": "Multimodal",
     "title": "Limitation",
     "description": "limitation, we propose a novel diagnostic framework that integrates a clinical knowledge-based topological graph (CKTG) with a gradient diagnostic strategy featuring a data-driven weighting (GD-DDW) system.",
@@ -8752,7 +8730,7 @@
       "Fine-tune a CLIP model on a domain-specific image-caption dataset.",
       "Evaluate vision-language models on your own image set."
     ],
-    "id": "4661fb74-bf93-4045-8e55-48a2f0c9cdc5",
+    "id": "f25a3837-e608-40d4-9b33-38eae477651d",
     "source_paper_ids": [
       "openalex:W4413979894",
       "openalex:W4408100010",
@@ -8962,7 +8940,7 @@
     ]
   },
   {
-    "gap_id": "b1d93144-9328-4610-add0-310d73a179cb",
+    "gap_id": "8d8fa400-86ee-4905-909b-7f5eb1907379",
     "topic": "Evaluation",
     "title": "Limitation",
     "description": "limitation, we propose the first neural-based topic modeling approach purely based on mutual information maximization, called the mutual information topic (MIT) model, in this article.",
@@ -9109,7 +9087,6 @@
       "s2:b63c90d21dfb14d4fae25a87dc117409a55849d5",
       "arxiv:2608.22460",
       "arxiv:2611.24892v1",
-      "openreview:AYqtMLRwzj",
       "acl:2025.naacl-long.530",
       "s2:2b9a1bc4816dd5c261bbf0470a8d6f0b6f383a70",
       "arxiv:2609.15780",
@@ -9166,14 +9143,14 @@
     "gap_type": "explicit",
     "confidence": 0.8,
     "starter_idea": "Reproduce the paper's baseline experiment.",
-    "frequency": 195,
+    "frequency": 194,
     "suggested_projects": [
       "Reproduce the paper's baseline experiment.",
       "Apply the method to a new domain dataset.",
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "b1d93144-9328-4610-add0-310d73a179cb",
+    "id": "8d8fa400-86ee-4905-909b-7f5eb1907379",
     "source_paper_ids": [
       "openalex:W4391620835",
       "acl:2026.emnlp-main.1160",
@@ -9317,7 +9294,6 @@
       "s2:b63c90d21dfb14d4fae25a87dc117409a55849d5",
       "arxiv:2608.22460",
       "arxiv:2611.24892v1",
-      "openreview:AYqtMLRwzj",
       "acl:2025.naacl-long.530",
       "s2:2b9a1bc4816dd5c261bbf0470a8d6f0b6f383a70",
       "arxiv:2609.15780",
@@ -9373,7 +9349,7 @@
     ]
   },
   {
-    "gap_id": "d508230b-2423-4426-9e94-613914793477",
+    "gap_id": "ecd5dbc6-9a86-4b88-8563-8f0f020a2266",
     "topic": "Info Extraction",
     "title": "Open challenge in Info Extraction",
     "description": "difficult to accurately infer the posteriori of each latent HSI.",
@@ -9577,7 +9553,7 @@
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "d508230b-2423-4426-9e94-613914793477",
+    "id": "ecd5dbc6-9a86-4b88-8563-8f0f020a2266",
     "source_paper_ids": [
       "openalex:W4391547653",
       "openalex:W4385626984",
@@ -9770,7 +9746,7 @@
     ]
   },
   {
-    "gap_id": "a666e075-9bc0-4b4d-90bf-7a938ca2ea6f",
+    "gap_id": "2433edb3-4245-4e1c-804e-167ff59e51d2",
     "topic": "RL",
     "title": "Limitations",
     "description": "limitations, which impede their practical use in challenging scenarios where large-scale training is necessary.",
@@ -9953,7 +9929,7 @@
       "Add reward shaping to reduce sample inefficiency on a gridworld task.",
       "Compare PPO and REINFORCE on a continuous-action environment."
     ],
-    "id": "a666e075-9bc0-4b4d-90bf-7a938ca2ea6f",
+    "id": "2433edb3-4245-4e1c-804e-167ff59e51d2",
     "source_paper_ids": [
       "openreview:lajn1iROCu",
       "pmlr:v306:park26i.html",
@@ -10126,7 +10102,7 @@
     ]
   },
   {
-    "gap_id": "e1e18e9c-93b7-4d2e-b1a4-323876960576",
+    "gap_id": "b9b9e7cf-101f-4ac0-8fd1-5b3681c4f67a",
     "topic": "Self-Supervised",
     "title": "Limitation of data sparsity",
     "description": "limitation of data sparsity.",
@@ -10301,7 +10277,7 @@
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "e1e18e9c-93b7-4d2e-b1a4-323876960576",
+    "id": "b9b9e7cf-101f-4ac0-8fd1-5b3681c4f67a",
     "source_paper_ids": [
       "openalex:W4399702413",
       "openalex:W4393372037",
@@ -10465,7 +10441,7 @@
     ]
   },
   {
-    "gap_id": "b61279b2-9917-4c5c-86f5-d94841f5f3d2",
+    "gap_id": "5a58d31b-73b8-4eaa-805a-3677b46c084c",
     "topic": "3D Vision",
     "title": "Open challenges in this field",
     "description": "open challenges in this field and propose directions for future research.",
@@ -10625,7 +10601,7 @@
       "Implement data augmentation techniques and measure their impact.",
       "Reproduce a CIFAR-10 baseline with a modern architecture."
     ],
-    "id": "b61279b2-9917-4c5c-86f5-d94841f5f3d2",
+    "id": "5a58d31b-73b8-4eaa-805a-3677b46c084c",
     "source_paper_ids": [
       "openalex:W4401070841",
       "pmlr:v267:zhang25af.html",
@@ -10775,10 +10751,10 @@
     ]
   },
   {
-    "gap_id": "68e0669f-2e1e-48fa-a9bc-939d6a576dfc",
-    "topic": "Domain (mathematical analysis)",
+    "gap_id": "3faeadad-b31d-476a-8e8c-a27ca335de7b",
+    "topic": "Generalization",
     "title": "Benchmark overfitting",
-    "description": "Pattern detected across 144 papers: 'Benchmark overfitting' is a recurring challenge in Domain (mathematical analysis) research. Papers frequently mention this as a limitation or unsolved problem.",
+    "description": "Pattern detected across 144 papers: 'Benchmark overfitting' is a recurring challenge in Generalization research. Papers frequently mention this as a limitation or unsolved problem.",
     "evidence_paper_ids": [
       "openalex:W4367666062",
       "openalex:W4386116342",
@@ -10793,14 +10769,14 @@
     ],
     "gap_type": "pattern",
     "confidence": 0.9,
-    "starter_idea": "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
+    "starter_idea": "Train a DQN agent on a simple OpenAI Gym environment.",
     "frequency": 144,
     "suggested_projects": [
-      "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
-      "Build a RAG pipeline and compare retrieval strategies on a small test set.",
-      "Measure LLM calibration: does the model know what it doesn't know?"
+      "Train a DQN agent on a simple OpenAI Gym environment.",
+      "Add reward shaping to reduce sample inefficiency on a gridworld task.",
+      "Compare PPO and REINFORCE on a continuous-action environment."
     ],
-    "id": "68e0669f-2e1e-48fa-a9bc-939d6a576dfc",
+    "id": "3faeadad-b31d-476a-8e8c-a27ca335de7b",
     "source_paper_ids": [
       "openalex:W4367666062",
       "openalex:W4386116342",
@@ -10815,7 +10791,7 @@
     ]
   },
   {
-    "gap_id": "b11e874a-a1c6-4962-88af-c1caedd2a2fb",
+    "gap_id": "7363a431-a8bf-4ead-ac99-73b618e3e8f6",
     "topic": "Prompting",
     "title": "Limitations",
     "description": "limitations and introduce a training strategy that is applicable to non-stationary environments, as well as a task representation based on Gaussian mixture models to model clustered task distributions.",
@@ -10970,7 +10946,7 @@
       "Visualise attention heads on your own text samples.",
       "Compare different positional encoding schemes on a text classification task."
     ],
-    "id": "b11e874a-a1c6-4962-88af-c1caedd2a2fb",
+    "id": "7363a431-a8bf-4ead-ac99-73b618e3e8f6",
     "source_paper_ids": [
       "openalex:W4283365039",
       "openalex:W4289535682",
@@ -11115,7 +11091,7 @@
     ]
   },
   {
-    "gap_id": "531efb88-b8da-4515-beef-f014017e9323",
+    "gap_id": "90a0c18f-0a3b-4634-88ae-3a153d92f288",
     "topic": "VLMs",
     "title": "Limitations of standard calibration for misd",
     "description": "limitations of standard calibration for MisD.",
@@ -11265,7 +11241,7 @@
       "Implement data augmentation techniques and measure their impact.",
       "Reproduce a CIFAR-10 baseline with a modern architecture."
     ],
-    "id": "531efb88-b8da-4515-beef-f014017e9323",
+    "id": "90a0c18f-0a3b-4634-88ae-3a153d92f288",
     "source_paper_ids": [
       "openreview:d8WMoi571f",
       "openreview:q5sOv4xQe4",
@@ -11405,7 +11381,7 @@
     ]
   },
   {
-    "gap_id": "fff882a7-2056-416a-a5e7-8680298814cb",
+    "gap_id": "6520c1ee-0722-4c28-a1ce-7d2ee502f7c8",
     "topic": "Diffusion",
     "title": "Challenging to achieve diverse",
     "description": "challenging to achieve diverse and fine-grained motion generation with various text inputs.",
@@ -11550,7 +11526,7 @@
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "fff882a7-2056-416a-a5e7-8680298814cb",
+    "id": "6520c1ee-0722-4c28-a1ce-7d2ee502f7c8",
     "source_paper_ids": [
       "openalex:W4391305822",
       "openalex:W4394718179",
@@ -11684,7 +11660,7 @@
     ]
   },
   {
-    "gap_id": "04a046b6-2a8f-455b-ad2d-cc9e9d9861e9",
+    "gap_id": "214a20cb-08ba-4bf9-8d43-2982248aab2e",
     "topic": "Reinforcement Learning",
     "title": "Starter idea: Train a DQN agent on a simple OpenAI Gym environment.",
     "description": "Beginner-friendly research direction in Reinforcement Learning. Based on 117 tracked papers in this area. Idea: Train a DQN agent on a simple OpenAI Gym environment.",
@@ -11704,7 +11680,7 @@
       "Add reward shaping to reduce sample inefficiency on a gridworld task.",
       "Compare PPO and REINFORCE on a continuous-action environment."
     ],
-    "id": "04a046b6-2a8f-455b-ad2d-cc9e9d9861e9",
+    "id": "214a20cb-08ba-4bf9-8d43-2982248aab2e",
     "source_paper_ids": [
       "openreview:20qZK2T7fa",
       "openreview:tijmpS9Vy2",
@@ -11714,7 +11690,7 @@
     ]
   },
   {
-    "gap_id": "c6706fa2-cd84-4098-9d45-100cfd175227",
+    "gap_id": "ef317115-7335-41a8-8386-1234a82212ee",
     "topic": "Reinforcement Learning",
     "title": "Starter idea: Add reward shaping to reduce sample inefficiency on a gridworld task.",
     "description": "Beginner-friendly research direction in Reinforcement Learning. Based on 117 tracked papers in this area. Idea: Add reward shaping to reduce sample inefficiency on a gridworld task.",
@@ -11734,7 +11710,7 @@
       "Add reward shaping to reduce sample inefficiency on a gridworld task.",
       "Compare PPO and REINFORCE on a continuous-action environment."
     ],
-    "id": "c6706fa2-cd84-4098-9d45-100cfd175227",
+    "id": "ef317115-7335-41a8-8386-1234a82212ee",
     "source_paper_ids": [
       "openreview:20qZK2T7fa",
       "openreview:tijmpS9Vy2",
@@ -11744,7 +11720,7 @@
     ]
   },
   {
-    "gap_id": "0330ef20-8fca-4070-a5c3-745697be796d",
+    "gap_id": "e98bb3d6-ae0a-411f-ad27-2cdc19cb572f",
     "topic": "Hallucination",
     "title": "Promising direction for robust, generalizable robot learning",
     "description": "promising direction for robust, generalizable robot learning.",
@@ -11870,7 +11846,7 @@
       "Build a simple tool-using agent and evaluate it on a benchmark task.",
       "Compare ReAct and plan-then-execute prompting strategies."
     ],
-    "id": "0330ef20-8fca-4070-a5c3-745697be796d",
+    "id": "e98bb3d6-ae0a-411f-ad27-2cdc19cb572f",
     "source_paper_ids": [
       "openreview:eKhOrQWAVJ",
       "openalex:W4385270985",
@@ -11987,7 +11963,7 @@
     ]
   },
   {
-    "gap_id": "53ec1f6c-ebd8-4a52-a9f3-b54f95ddd5e8",
+    "gap_id": "c67d5e68-f8f1-4128-8eea-17ef216ca362",
     "topic": "GNNs",
     "title": "Open problems, which severely affect the performance of gcn",
     "description": "open problems, which severely affect the performance of GCN.",
@@ -12114,7 +12090,7 @@
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "53ec1f6c-ebd8-4a52-a9f3-b54f95ddd5e8",
+    "id": "c67d5e68-f8f1-4128-8eea-17ef216ca362",
     "source_paper_ids": [
       "openalex:W4389169911",
       "openalex:W4412493766",
@@ -12230,7 +12206,7 @@
     ]
   },
   {
-    "gap_id": "2f8e104f-9d5a-42a4-b138-36177d764f35",
+    "gap_id": "714a8592-f613-4cb5-aa75-1bef357dc177",
     "topic": "Robotics",
     "title": "Limitations: firstly",
     "description": "limitations: Firstly, they must be retrained from scratch for even minor variations in physical parameters, and secondly they require labor-intensive data collection for each new parameter setting.",
@@ -12356,7 +12332,7 @@
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "2f8e104f-9d5a-42a4-b138-36177d764f35",
+    "id": "714a8592-f613-4cb5-aa75-1bef357dc177",
     "source_paper_ids": [
       "miniconf:neurips2025:a596c69468e85ae53014c825e9079543",
       "openalex:W4412053093",
@@ -12471,7 +12447,7 @@
     ]
   },
   {
-    "gap_id": "cac504b7-22aa-453a-8afa-668fc0d857ee",
+    "gap_id": "b1d7b4a2-7323-47c4-b5e1-4f8267c031d5",
     "topic": "Object Detection",
     "title": "Limitations within the parametric segmentation regime",
     "description": "limitations within the parametric segmentation regime, and accordingly develop a nonparametric alternative based on non-learnable prototypes.",
@@ -12589,7 +12565,7 @@
       "Visualise attention heads on your own text samples.",
       "Compare different positional encoding schemes on a text classification task."
     ],
-    "id": "cac504b7-22aa-453a-8afa-668fc0d857ee",
+    "id": "b1d7b4a2-7323-47c4-b5e1-4f8267c031d5",
     "source_paper_ids": [
       "openalex:W4394677290",
       "openalex:W4405907339",
@@ -12697,7 +12673,7 @@
     ]
   },
   {
-    "gap_id": "22141627-da36-4ae1-9d64-7f7d19b192aa",
+    "gap_id": "f72ca25e-4a45-49ba-b540-f1002b04db47",
     "topic": "Fairness & Ethics",
     "title": "Difficult to predict when and where an incident will occur",
     "description": "difficult to predict when and where an incident will occur, so timely emergency response is critical to saving the lives of those endangered by destructive events.",
@@ -12809,7 +12785,7 @@
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "22141627-da36-4ae1-9d64-7f7d19b192aa",
+    "id": "f72ca25e-4a45-49ba-b540-f1002b04db47",
     "source_paper_ids": [
       "openalex:W4288751433",
       "openalex:W4323923732",
@@ -12910,7 +12886,7 @@
     ]
   },
   {
-    "gap_id": "2fe4b45d-9321-4a6e-83b2-133a8070437f",
+    "gap_id": "3b1630f0-2ab5-46c6-8f70-bbe0e6e8ca35",
     "topic": "Biomedical AI",
     "title": "Challenging to identify due to limited clinical data",
     "description": "challenging to identify due to limited clinical data.",
@@ -13020,7 +12996,7 @@
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "2fe4b45d-9321-4a6e-83b2-133a8070437f",
+    "id": "3b1630f0-2ab5-46c6-8f70-bbe0e6e8ca35",
     "source_paper_ids": [
       "openalex:W4409947437",
       "openalex:W4416794525",
@@ -13119,7 +13095,7 @@
     ]
   },
   {
-    "gap_id": "bca4d81e-2914-456a-8bcb-57529d7b2329",
+    "gap_id": "1f447bf7-a0f5-4915-916d-dcf7c4669f88",
     "topic": "Diffusion Models",
     "title": "Starter idea: Train a small diffusion model on a custom image dataset (e.g. 64x64 icons).",
     "description": "Beginner-friendly research direction in Diffusion Models. Based on 90 tracked papers in this area. Idea: Train a small diffusion model on a custom image dataset (e.g. 64x64 icons).",
@@ -13138,7 +13114,7 @@
       "Train a small diffusion model on a custom image dataset (e.g. 64x64 icons).",
       "Evaluate how conditioning signal quality affects generation diversity."
     ],
-    "id": "bca4d81e-2914-456a-8bcb-57529d7b2329",
+    "id": "1f447bf7-a0f5-4915-916d-dcf7c4669f88",
     "source_paper_ids": [
       "openreview:vWR3KuiQur",
       "openreview:q5sOv4xQe4",
@@ -13148,7 +13124,7 @@
     ]
   },
   {
-    "gap_id": "74133c36-2244-420c-8877-24d54d8816de",
+    "gap_id": "0b8c0459-7aa9-4140-9eed-f796ee568d21",
     "topic": "Diffusion Models",
     "title": "Starter idea: Evaluate how conditioning signal quality affects generation diversity.",
     "description": "Beginner-friendly research direction in Diffusion Models. Based on 90 tracked papers in this area. Idea: Evaluate how conditioning signal quality affects generation diversity.",
@@ -13167,7 +13143,7 @@
       "Train a small diffusion model on a custom image dataset (e.g. 64x64 icons).",
       "Evaluate how conditioning signal quality affects generation diversity."
     ],
-    "id": "74133c36-2244-420c-8877-24d54d8816de",
+    "id": "0b8c0459-7aa9-4140-9eed-f796ee568d21",
     "source_paper_ids": [
       "openreview:vWR3KuiQur",
       "openreview:q5sOv4xQe4",
@@ -13177,7 +13153,7 @@
     ]
   },
   {
-    "gap_id": "69c71c32-f6a4-442f-b9c8-f141382b9fb0",
+    "gap_id": "d14ed7a1-94ba-4db4-8bc2-79b64b5cb3d8",
     "topic": "Transformer Architectures",
     "title": "Starter idea: Implement a Transformer from scratch in PyTorch.",
     "description": "Beginner-friendly research direction in Transformer Architectures. Based on 88 tracked papers in this area. Idea: Implement a Transformer from scratch in PyTorch.",
@@ -13197,7 +13173,7 @@
       "Visualise attention heads on your own text samples.",
       "Compare different positional encoding schemes on a text classification task."
     ],
-    "id": "69c71c32-f6a4-442f-b9c8-f141382b9fb0",
+    "id": "d14ed7a1-94ba-4db4-8bc2-79b64b5cb3d8",
     "source_paper_ids": [
       "s2:b1ca730de7c3282859764d71f96575fc4388aa1c",
       "openreview:RJpAz15D0S",
@@ -13207,7 +13183,7 @@
     ]
   },
   {
-    "gap_id": "467e0a1f-75c1-404d-9654-982e4fcade08",
+    "gap_id": "d33430f4-41ba-4e55-8791-941b6e2eec0b",
     "topic": "Transformer Architectures",
     "title": "Starter idea: Visualise attention heads on your own text samples.",
     "description": "Beginner-friendly research direction in Transformer Architectures. Based on 88 tracked papers in this area. Idea: Visualise attention heads on your own text samples.",
@@ -13227,7 +13203,7 @@
       "Visualise attention heads on your own text samples.",
       "Compare different positional encoding schemes on a text classification task."
     ],
-    "id": "467e0a1f-75c1-404d-9654-982e4fcade08",
+    "id": "d33430f4-41ba-4e55-8791-941b6e2eec0b",
     "source_paper_ids": [
       "s2:b1ca730de7c3282859764d71f96575fc4388aa1c",
       "openreview:RJpAz15D0S",
@@ -13237,7 +13213,7 @@
     ]
   },
   {
-    "gap_id": "3cf72bcc-4731-4a70-9523-c410b1348472",
+    "gap_id": "866d6c7e-dc3a-4a78-8909-a156b306d858",
     "topic": "RLHF",
     "title": "Limitations",
     "description": "limitations, we introduce Generalised Linear Models in Deep Bayesian RL with Learnable Basis Functions (GLiBRL).",
@@ -13331,7 +13307,7 @@
       "Implement data augmentation techniques and measure their impact.",
       "Reproduce a CIFAR-10 baseline with a modern architecture."
     ],
-    "id": "3cf72bcc-4731-4a70-9523-c410b1348472",
+    "id": "866d6c7e-dc3a-4a78-8909-a156b306d858",
     "source_paper_ids": [
       "miniconf:neurips2026:17f5e6db87929fb55cebeb7fd58c1d41",
       "miniconf:neurips2026:3eb71f6293a2a31f3569e10af6552658",
@@ -13415,7 +13391,184 @@
     ]
   },
   {
-    "gap_id": "37c5722f-45f7-45fd-835a-c73d3b7eb059",
+    "gap_id": "5174e2d3-2dd9-4964-a8da-c9e26ca4bfa4",
+    "topic": "Machine Learning",
+    "title": "Limitations",
+    "description": "limitations, surrogate-based approaches, like Bayesian optimization, have emerged as effective tools for managing expensive, black-box simulation tasks.",
+    "evidence_paper_ids": [
+      "arxiv:2609.22130",
+      "arxiv:2607.15440",
+      "arxiv:2611.13524",
+      "arxiv:2610.08475",
+      "arxiv:2209.03282",
+      "arxiv:2610.05441",
+      "arxiv:2612.25223",
+      "arxiv:2612.15332",
+      "arxiv:2608.22681",
+      "arxiv:2608.01545",
+      "arxiv:2609.33510",
+      "arxiv:2602.23006",
+      "arxiv:2603.25954",
+      "arxiv:2609.03972",
+      "arxiv:2512.18928",
+      "arxiv:2610.22035",
+      "arxiv:2610.19925",
+      "arxiv:2505.14240",
+      "arxiv:2608.26549",
+      "arxiv:2504.15779",
+      "arxiv:2607.26562",
+      "arxiv:2610.38173",
+      "arxiv:2610.40490",
+      "arxiv:2608.05112",
+      "arxiv:2610.01739",
+      "arxiv:2610.23812v1",
+      "arxiv:2610.17316v1",
+      "arxiv:2511.17783",
+      "arxiv:2611.15044",
+      "arxiv:2609.34511",
+      "arxiv:2612.23803v1",
+      "arxiv:2502.16617",
+      "arxiv:2610.25199",
+      "arxiv:2602.00717",
+      "arxiv:2508.18037",
+      "arxiv:2608.04471",
+      "arxiv:2612.31415",
+      "arxiv:2610.36935",
+      "arxiv:2610.12247",
+      "arxiv:2609.26581",
+      "arxiv:2609.20592",
+      "arxiv:2609.02746",
+      "arxiv:2509.17304",
+      "arxiv:2609.11295",
+      "arxiv:2602.10696",
+      "arxiv:2608.01357",
+      "arxiv:2612.09470",
+      "arxiv:2608.02083",
+      "arxiv:2612.14176",
+      "arxiv:2610.12970",
+      "arxiv:2610.07796",
+      "arxiv:2610.24787",
+      "arxiv:2610.06259",
+      "arxiv:2608.18374",
+      "arxiv:2611.07867v1",
+      "arxiv:2602.13112",
+      "arxiv:2610.39716",
+      "arxiv:2307.07030",
+      "arxiv:2610.22575",
+      "arxiv:2607.08987",
+      "arxiv:2507.12091",
+      "arxiv:2609.36771",
+      "arxiv:2608.26943",
+      "arxiv:2609.00789",
+      "arxiv:2511.11602",
+      "arxiv:2610.03169",
+      "arxiv:2601.16764",
+      "arxiv:2608.03630",
+      "arxiv:2605.07648",
+      "arxiv:2612.30058",
+      "arxiv:2612.30801",
+      "arxiv:2602.02500",
+      "arxiv:2605.08566",
+      "arxiv:2608.18004",
+      "arxiv:2604.26160",
+      "arxiv:2612.32418",
+      "arxiv:2612.32662",
+      "arxiv:2612.32437"
+    ],
+    "gap_type": "explicit",
+    "confidence": 0.8,
+    "starter_idea": "Reproduce the paper's baseline experiment.",
+    "frequency": 78,
+    "suggested_projects": [
+      "Reproduce the paper's baseline experiment.",
+      "Apply the method to a new domain dataset.",
+      "Write a blog post explaining the gap and possible directions.",
+      "Run an ablation study removing one component of the method."
+    ],
+    "id": "5174e2d3-2dd9-4964-a8da-c9e26ca4bfa4",
+    "source_paper_ids": [
+      "arxiv:2609.22130",
+      "arxiv:2607.15440",
+      "arxiv:2611.13524",
+      "arxiv:2610.08475",
+      "arxiv:2209.03282",
+      "arxiv:2610.05441",
+      "arxiv:2612.25223",
+      "arxiv:2612.15332",
+      "arxiv:2608.22681",
+      "arxiv:2608.01545",
+      "arxiv:2609.33510",
+      "arxiv:2602.23006",
+      "arxiv:2603.25954",
+      "arxiv:2609.03972",
+      "arxiv:2512.18928",
+      "arxiv:2610.22035",
+      "arxiv:2610.19925",
+      "arxiv:2505.14240",
+      "arxiv:2608.26549",
+      "arxiv:2504.15779",
+      "arxiv:2607.26562",
+      "arxiv:2610.38173",
+      "arxiv:2610.40490",
+      "arxiv:2608.05112",
+      "arxiv:2610.01739",
+      "arxiv:2610.23812v1",
+      "arxiv:2610.17316v1",
+      "arxiv:2511.17783",
+      "arxiv:2611.15044",
+      "arxiv:2609.34511",
+      "arxiv:2612.23803v1",
+      "arxiv:2502.16617",
+      "arxiv:2610.25199",
+      "arxiv:2602.00717",
+      "arxiv:2508.18037",
+      "arxiv:2608.04471",
+      "arxiv:2612.31415",
+      "arxiv:2610.36935",
+      "arxiv:2610.12247",
+      "arxiv:2609.26581",
+      "arxiv:2609.20592",
+      "arxiv:2609.02746",
+      "arxiv:2509.17304",
+      "arxiv:2609.11295",
+      "arxiv:2602.10696",
+      "arxiv:2608.01357",
+      "arxiv:2612.09470",
+      "arxiv:2608.02083",
+      "arxiv:2612.14176",
+      "arxiv:2610.12970",
+      "arxiv:2610.07796",
+      "arxiv:2610.24787",
+      "arxiv:2610.06259",
+      "arxiv:2608.18374",
+      "arxiv:2611.07867v1",
+      "arxiv:2602.13112",
+      "arxiv:2610.39716",
+      "arxiv:2307.07030",
+      "arxiv:2610.22575",
+      "arxiv:2607.08987",
+      "arxiv:2507.12091",
+      "arxiv:2609.36771",
+      "arxiv:2608.26943",
+      "arxiv:2609.00789",
+      "arxiv:2511.11602",
+      "arxiv:2610.03169",
+      "arxiv:2601.16764",
+      "arxiv:2608.03630",
+      "arxiv:2605.07648",
+      "arxiv:2612.30058",
+      "arxiv:2612.30801",
+      "arxiv:2602.02500",
+      "arxiv:2605.08566",
+      "arxiv:2608.18004",
+      "arxiv:2604.26160",
+      "arxiv:2612.32418",
+      "arxiv:2612.32662",
+      "arxiv:2612.32437"
+    ]
+  },
+  {
+    "gap_id": "0993d56d-897e-4313-94ba-261109e2bd56",
     "topic": "Text-to-Image",
     "title": "Open challenge in Text-to-Image",
     "description": "fail to preserve the knowledge of semantically related concepts when removing specific target concepts--a challenge known as adjacency.",
@@ -13506,7 +13659,7 @@
       "Implement data augmentation techniques and measure their impact.",
       "Reproduce a CIFAR-10 baseline with a modern architecture."
     ],
-    "id": "37c5722f-45f7-45fd-835a-c73d3b7eb059",
+    "id": "0993d56d-897e-4313-94ba-261109e2bd56",
     "source_paper_ids": [
       "cvf:Thakral_Fine-Grained_Erasure_in_Text-to-Image_Diffusion-based_Foundation_Models_CVPR_2025_paper.html",
       "openalex:W4410339698",
@@ -13587,172 +13740,7 @@
     ]
   },
   {
-    "gap_id": "52efbc73-0d23-48a7-90e4-befa0beb5e91",
-    "topic": "Machine Learning",
-    "title": "Fails to converge",
-    "description": "fails to converge, consistent with a known exponential obstruction for combinatorial Thompson Sampling on multiplicative-reward problems.",
-    "evidence_paper_ids": [
-      "arxiv:2607.15440",
-      "arxiv:2611.13524",
-      "arxiv:2610.08475",
-      "arxiv:2209.03282",
-      "arxiv:2610.05441",
-      "arxiv:2612.15332",
-      "arxiv:2608.22681",
-      "arxiv:2608.01545",
-      "arxiv:2609.33510",
-      "arxiv:2602.23006",
-      "arxiv:2603.25954",
-      "arxiv:2609.03972",
-      "arxiv:2512.18928",
-      "arxiv:2610.22035",
-      "arxiv:2610.19925",
-      "arxiv:2505.14240",
-      "arxiv:2608.26549",
-      "arxiv:2504.15779",
-      "arxiv:2607.26562",
-      "arxiv:2610.38173",
-      "arxiv:2610.40490",
-      "arxiv:2608.05112",
-      "arxiv:2610.01739",
-      "arxiv:2610.23812v1",
-      "arxiv:2610.17316v1",
-      "arxiv:2511.17783",
-      "arxiv:2609.34511",
-      "arxiv:2612.23803v1",
-      "arxiv:2502.16617",
-      "arxiv:2610.25199",
-      "arxiv:2602.00717",
-      "arxiv:2508.18037",
-      "arxiv:2608.04471",
-      "arxiv:2612.31415",
-      "arxiv:2610.36935",
-      "arxiv:2610.12247",
-      "arxiv:2609.26581",
-      "arxiv:2609.20592",
-      "arxiv:2609.02746",
-      "arxiv:2509.17304",
-      "arxiv:2609.11295",
-      "arxiv:2602.10696",
-      "arxiv:2608.01357",
-      "arxiv:2612.09470",
-      "arxiv:2608.02083",
-      "arxiv:2612.14176",
-      "arxiv:2610.12970",
-      "arxiv:2610.07796",
-      "arxiv:2610.24787",
-      "arxiv:2610.06259",
-      "arxiv:2608.18374",
-      "arxiv:2611.07867v1",
-      "arxiv:2602.13112",
-      "arxiv:2610.39716",
-      "arxiv:2307.07030",
-      "arxiv:2610.22575",
-      "arxiv:2607.08987",
-      "arxiv:2507.12091",
-      "arxiv:2609.36771",
-      "arxiv:2608.26943",
-      "arxiv:2609.00789",
-      "arxiv:2610.03169",
-      "arxiv:2601.16764",
-      "arxiv:2608.03630",
-      "arxiv:2605.07648",
-      "arxiv:2612.30058",
-      "arxiv:2602.02500",
-      "arxiv:2608.18004",
-      "arxiv:2604.26160",
-      "arxiv:2612.32418",
-      "arxiv:2612.32662",
-      "arxiv:2612.32437"
-    ],
-    "gap_type": "explicit",
-    "confidence": 0.8,
-    "starter_idea": "Reproduce the paper's baseline experiment.",
-    "frequency": 72,
-    "suggested_projects": [
-      "Reproduce the paper's baseline experiment.",
-      "Apply the method to a new domain dataset.",
-      "Write a blog post explaining the gap and possible directions.",
-      "Run an ablation study removing one component of the method."
-    ],
-    "id": "52efbc73-0d23-48a7-90e4-befa0beb5e91",
-    "source_paper_ids": [
-      "arxiv:2607.15440",
-      "arxiv:2611.13524",
-      "arxiv:2610.08475",
-      "arxiv:2209.03282",
-      "arxiv:2610.05441",
-      "arxiv:2612.15332",
-      "arxiv:2608.22681",
-      "arxiv:2608.01545",
-      "arxiv:2609.33510",
-      "arxiv:2602.23006",
-      "arxiv:2603.25954",
-      "arxiv:2609.03972",
-      "arxiv:2512.18928",
-      "arxiv:2610.22035",
-      "arxiv:2610.19925",
-      "arxiv:2505.14240",
-      "arxiv:2608.26549",
-      "arxiv:2504.15779",
-      "arxiv:2607.26562",
-      "arxiv:2610.38173",
-      "arxiv:2610.40490",
-      "arxiv:2608.05112",
-      "arxiv:2610.01739",
-      "arxiv:2610.23812v1",
-      "arxiv:2610.17316v1",
-      "arxiv:2511.17783",
-      "arxiv:2609.34511",
-      "arxiv:2612.23803v1",
-      "arxiv:2502.16617",
-      "arxiv:2610.25199",
-      "arxiv:2602.00717",
-      "arxiv:2508.18037",
-      "arxiv:2608.04471",
-      "arxiv:2612.31415",
-      "arxiv:2610.36935",
-      "arxiv:2610.12247",
-      "arxiv:2609.26581",
-      "arxiv:2609.20592",
-      "arxiv:2609.02746",
-      "arxiv:2509.17304",
-      "arxiv:2609.11295",
-      "arxiv:2602.10696",
-      "arxiv:2608.01357",
-      "arxiv:2612.09470",
-      "arxiv:2608.02083",
-      "arxiv:2612.14176",
-      "arxiv:2610.12970",
-      "arxiv:2610.07796",
-      "arxiv:2610.24787",
-      "arxiv:2610.06259",
-      "arxiv:2608.18374",
-      "arxiv:2611.07867v1",
-      "arxiv:2602.13112",
-      "arxiv:2610.39716",
-      "arxiv:2307.07030",
-      "arxiv:2610.22575",
-      "arxiv:2607.08987",
-      "arxiv:2507.12091",
-      "arxiv:2609.36771",
-      "arxiv:2608.26943",
-      "arxiv:2609.00789",
-      "arxiv:2610.03169",
-      "arxiv:2601.16764",
-      "arxiv:2608.03630",
-      "arxiv:2605.07648",
-      "arxiv:2612.30058",
-      "arxiv:2602.02500",
-      "arxiv:2608.18004",
-      "arxiv:2604.26160",
-      "arxiv:2612.32418",
-      "arxiv:2612.32662",
-      "arxiv:2612.32437"
-    ]
-  },
-  {
-    "gap_id": "9777652c-8a6e-4773-91c7-0407874b2101",
+    "gap_id": "e66b5fba-dc4d-4d14-a18f-b2d15d469cf5",
     "topic": "AI Agents",
     "title": "Limitation",
     "description": "limitation, we introduce TodoEvolve, a meta-planning paradigm that autonomously synthesizes and dynamically revises task-specific planning architectures.",
@@ -13836,7 +13824,7 @@
       "Build a simple tool-using agent and evaluate it on a benchmark task.",
       "Compare ReAct and plan-then-execute prompting strategies."
     ],
-    "id": "9777652c-8a6e-4773-91c7-0407874b2101",
+    "id": "e66b5fba-dc4d-4d14-a18f-b2d15d469cf5",
     "source_paper_ids": [
       "pmlr:v306:liu26fz.html",
       "pmlr:v306:shao26h.html",
@@ -13911,7 +13899,7 @@
     ]
   },
   {
-    "gap_id": "3e07ad09-eef8-4891-8cd2-31e07b9aa5ef",
+    "gap_id": "1ac95b8a-8a7a-4805-bdba-26ad1b21d08b",
     "topic": "Interpretability",
     "title": "Limitation hinders practical applicability in real-world scenarios",
     "description": "limitation hinders practical applicability in real-world scenarios and downstream vision tasks.",
@@ -13990,7 +13978,7 @@
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "3e07ad09-eef8-4891-8cd2-31e07b9aa5ef",
+    "id": "1ac95b8a-8a7a-4805-bdba-26ad1b21d08b",
     "source_paper_ids": [
       "openalex:W4412081915",
       "openalex:W4372341727",
@@ -14058,7 +14046,7 @@
     ]
   },
   {
-    "gap_id": "646faf07-e899-4565-b51e-9a897ee367db",
+    "gap_id": "d218ca3c-9d11-441a-a677-87dac32d27e5",
     "topic": "Adversarial",
     "title": "Fail to align well with human perception",
     "description": "fail to align well with human perception, and only a few methods specifically explore perceptually aligned adversarial examples.",
@@ -14135,7 +14123,7 @@
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "646faf07-e899-4565-b51e-9a897ee367db",
+    "id": "d218ca3c-9d11-441a-a677-87dac32d27e5",
     "source_paper_ids": [
       "cvf:Al_Nomaan_Nafi_DASH_A_Meta-Attack_Framework_for_Synthesizing_Effective_and_Stealthy_Adversarial_CVPR_2026_paper.html",
       "openalex:W4412707775",
@@ -14201,150 +14189,7 @@
     ]
   },
   {
-    "gap_id": "96e2c1c7-5e98-4a46-8db4-63673b73d7fc",
-    "topic": "Materials science",
-    "title": "Limitation entailed by the sabatier principle",
-    "description": "limitation entailed by the Sabatier principle.",
-    "evidence_paper_ids": [
-      "openalex:W4390670670",
-      "openalex:W4402923399",
-      "openalex:W4409574740",
-      "openalex:W4391915476",
-      "openalex:W4406721618",
-      "openalex:W4406000984",
-      "openalex:W4411879814",
-      "openalex:W4401182364",
-      "openalex:W4404111570",
-      "openalex:W4408292176",
-      "openalex:W4404247794",
-      "openalex:W4415733495",
-      "openalex:W4396869804",
-      "openalex:W4402334813",
-      "openalex:W4380878375",
-      "openalex:W4409836123",
-      "openalex:W4385727101",
-      "openalex:W4404334185",
-      "openalex:W4410015885",
-      "openalex:W4409758714",
-      "openalex:W4408488821",
-      "openalex:W4405986617",
-      "openalex:W4399129616",
-      "openalex:W4408049696",
-      "openalex:W4410862344",
-      "openalex:W4389330830",
-      "openalex:W4319061381",
-      "openalex:W4415241062",
-      "openalex:W4406060737",
-      "openalex:W4411088563",
-      "openalex:W4399322259",
-      "openalex:W4404026060",
-      "openalex:W4319074604",
-      "openalex:W4412075737",
-      "openalex:W4409189336",
-      "openalex:W4392982661",
-      "openalex:W4385515842",
-      "openalex:W4283577669",
-      "openalex:W4285039495",
-      "openalex:W4408595383",
-      "openalex:W4413050639",
-      "openalex:W4392559892",
-      "openalex:W4410129995",
-      "openalex:W4366825856",
-      "openalex:W4388035479",
-      "openalex:W4402923147",
-      "openalex:W4406468961",
-      "openalex:W7140144780",
-      "openalex:W4391311699",
-      "openalex:W4381144433",
-      "openalex:W4395696268",
-      "openalex:W4393038841",
-      "openalex:W4407252993",
-      "openalex:W4319298548",
-      "openalex:W4306784373",
-      "openalex:W4394581669",
-      "openalex:W4396692456",
-      "openalex:W4406714008",
-      "openalex:W4409151316",
-      "openalex:W4206654075",
-      "openalex:W4282937178"
-    ],
-    "gap_type": "explicit",
-    "confidence": 0.8,
-    "starter_idea": "Reproduce the paper's baseline experiment.",
-    "frequency": 61,
-    "suggested_projects": [
-      "Reproduce the paper's baseline experiment.",
-      "Apply the method to a new domain dataset.",
-      "Write a blog post explaining the gap and possible directions.",
-      "Run an ablation study removing one component of the method."
-    ],
-    "id": "96e2c1c7-5e98-4a46-8db4-63673b73d7fc",
-    "source_paper_ids": [
-      "openalex:W4390670670",
-      "openalex:W4402923399",
-      "openalex:W4409574740",
-      "openalex:W4391915476",
-      "openalex:W4406721618",
-      "openalex:W4406000984",
-      "openalex:W4411879814",
-      "openalex:W4401182364",
-      "openalex:W4404111570",
-      "openalex:W4408292176",
-      "openalex:W4404247794",
-      "openalex:W4415733495",
-      "openalex:W4396869804",
-      "openalex:W4402334813",
-      "openalex:W4380878375",
-      "openalex:W4409836123",
-      "openalex:W4385727101",
-      "openalex:W4404334185",
-      "openalex:W4410015885",
-      "openalex:W4409758714",
-      "openalex:W4408488821",
-      "openalex:W4405986617",
-      "openalex:W4399129616",
-      "openalex:W4408049696",
-      "openalex:W4410862344",
-      "openalex:W4389330830",
-      "openalex:W4319061381",
-      "openalex:W4415241062",
-      "openalex:W4406060737",
-      "openalex:W4411088563",
-      "openalex:W4399322259",
-      "openalex:W4404026060",
-      "openalex:W4319074604",
-      "openalex:W4412075737",
-      "openalex:W4409189336",
-      "openalex:W4392982661",
-      "openalex:W4385515842",
-      "openalex:W4283577669",
-      "openalex:W4285039495",
-      "openalex:W4408595383",
-      "openalex:W4413050639",
-      "openalex:W4392559892",
-      "openalex:W4410129995",
-      "openalex:W4366825856",
-      "openalex:W4388035479",
-      "openalex:W4402923147",
-      "openalex:W4406468961",
-      "openalex:W7140144780",
-      "openalex:W4391311699",
-      "openalex:W4381144433",
-      "openalex:W4395696268",
-      "openalex:W4393038841",
-      "openalex:W4407252993",
-      "openalex:W4319298548",
-      "openalex:W4306784373",
-      "openalex:W4394581669",
-      "openalex:W4396692456",
-      "openalex:W4406714008",
-      "openalex:W4409151316",
-      "openalex:W4206654075",
-      "openalex:W4282937178"
-    ]
-  },
-  {
-    "gap_id": "e9bcb678-0337-443b-9aa2-9b7a9d644595",
+    "gap_id": "80d0863e-a6ce-49f9-81c6-bc9b294f90c4",
     "topic": "Video AI",
     "title": "Promising direction but still remains a challenge",
     "description": "promising direction but still remains a challenge.",
@@ -14419,7 +14264,7 @@
       "Visualise attention heads on your own text samples.",
       "Compare different positional encoding schemes on a text classification task."
     ],
-    "id": "e9bcb678-0337-443b-9aa2-9b7a9d644595",
+    "id": "80d0863e-a6ce-49f9-81c6-bc9b294f90c4",
     "source_paper_ids": [
       "pmlr:v235:jang24c.html",
       "cvf:Yan_Open-world_Hand-Object_Interaction_Video_Generation_Based_on_Structure_and_Contact-aware_CVPR_2026_paper.html",
@@ -14484,7 +14329,7 @@
     ]
   },
   {
-    "gap_id": "ea70f1a7-679f-4893-9ea9-ca0ff3517b23",
+    "gap_id": "9fc74c6d-3793-4a0c-88bf-80441018ff1c",
     "topic": "Model Compression",
     "title": "Challenging topic in computer vision",
     "description": "challenging topic in computer vision.",
@@ -14559,7 +14404,7 @@
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "ea70f1a7-679f-4893-9ea9-ca0ff3517b23",
+    "id": "9fc74c6d-3793-4a0c-88bf-80441018ff1c",
     "source_paper_ids": [
       "openalex:W4312799843",
       "cvf:Bulat_Bit-Mixer_Mixed-Precision_Networks_With_Runtime_Bit-Width_Selection_ICCV_2021_paper.html",
@@ -14623,7 +14468,7 @@
     ]
   },
   {
-    "gap_id": "44c3ad76-4af8-416a-a697-1977312c057d",
+    "gap_id": "d983ed39-3efc-4679-a9f9-3d59da55133a",
     "topic": "Federated Learning",
     "title": "Limitations",
     "description": "limitations, which do not support non-IID data and even compromise user privacy.",
@@ -14694,7 +14539,7 @@
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "44c3ad76-4af8-416a-a697-1977312c057d",
+    "id": "d983ed39-3efc-4679-a9f9-3d59da55133a",
     "source_paper_ids": [
       "openalex:W4386264650",
       "openalex:W4377293783",
@@ -14754,7 +14599,7 @@
     ]
   },
   {
-    "gap_id": "1fad8e73-5b95-469d-99bb-739c6f8394d8",
+    "gap_id": "f01e5c8e-cd6c-4c41-8914-05422e4767ed",
     "topic": "SSMs",
     "title": "Limitation",
     "description": "limitation, we propose AlignMamba, an efficient and effective method for multimodal fusion.",
@@ -14820,7 +14665,7 @@
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "1fad8e73-5b95-469d-99bb-739c6f8394d8",
+    "id": "f01e5c8e-cd6c-4c41-8914-05422e4767ed",
     "source_paper_ids": [
       "cvf:Li_AlignMamba_Enhancing_Multimodal_Mamba_with_Local_and_Global_Cross-modal_Alignment_CVPR_2025_paper.html",
       "openalex:W4415178442",
@@ -14875,7 +14720,7 @@
     ]
   },
   {
-    "gap_id": "04284737-b821-4643-b671-7e09b13e64ef",
+    "gap_id": "5929b9ec-93e3-4e83-9c7a-4d84719ba082",
     "topic": "MoE",
     "title": "Struggle with noisy or missing modalities",
     "description": "struggle with noisy or missing modalities and rarely account for the reliability of each modality.",
@@ -14938,7 +14783,7 @@
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "04284737-b821-4643-b671-7e09b13e64ef",
+    "id": "5929b9ec-93e3-4e83-9c7a-4d84719ba082",
     "source_paper_ids": [
       "s2:b1661c42b83328f328e3c73ecdc760771eb45b26",
       "openalex:W7124688918",
@@ -14990,7 +14835,7 @@
     ]
   },
   {
-    "gap_id": "5b24dea9-d93f-4cc2-8e42-d07030e1e2a2",
+    "gap_id": "8fc3ba77-e543-4297-92f4-7c5f34577c2b",
     "topic": "Computer Science",
     "title": "Limitation",
     "description": "limitation, we investigate SOCO with delayed feedback, and develop two online algorithms that can minimize the dynamic regret with switching cost.",
@@ -15027,6 +14872,8 @@
       "s2:9ad9fb476a363265f2fa0121cd74208df4d44ddf",
       "s2:f4f475f3d44d95992311201f43ff1ecc005929ac",
       "s2:a9b1577bc77ce2dc9a211fd6e36ed0048dfea501",
+      "s2:f8c9eb99faa8ba32d1d60f2b4233dc4317e93b38",
+      "s2:b1c0956849f880cf7a745e5fe6e3c425f159a0f5",
       "s2:aed1df511045e50d9420272ee4a106ddede69ae6",
       "s2:16d7511b099972259514f12a3370325fe15bb793",
       "s2:bd6163f7ad9db67372fec5dcf3580ee1547952ad",
@@ -15036,20 +14883,21 @@
       "s2:78ea77bfc15f154ca721d70c74230eb78e085b8d",
       "s2:407f594d4e25433b1eca4760e0dd18a10cd5c83b",
       "s2:5eab6935ff370106ec06a18a89055c22f71e9ba0",
+      "s2:2a79f4344388a91ac6c9b2a629ca746abd3e7c88",
       "s2:5810875b6540deb428bdb91c29270dfb205b3452",
       "s2:d7d6d7953caacc476b87283874335eebda514aa0"
     ],
     "gap_type": "explicit",
     "confidence": 0.8,
     "starter_idea": "Reproduce the paper's baseline experiment.",
-    "frequency": 43,
+    "frequency": 46,
     "suggested_projects": [
       "Reproduce the paper's baseline experiment.",
       "Apply the method to a new domain dataset.",
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "5b24dea9-d93f-4cc2-8e42-d07030e1e2a2",
+    "id": "8fc3ba77-e543-4297-92f4-7c5f34577c2b",
     "source_paper_ids": [
       "s2:557f9f2ad63438342652e1988435f2db3f76ab3c",
       "s2:712922a4cf72de2b71c4e5b65db848888ad65f43",
@@ -15083,6 +14931,8 @@
       "s2:9ad9fb476a363265f2fa0121cd74208df4d44ddf",
       "s2:f4f475f3d44d95992311201f43ff1ecc005929ac",
       "s2:a9b1577bc77ce2dc9a211fd6e36ed0048dfea501",
+      "s2:f8c9eb99faa8ba32d1d60f2b4233dc4317e93b38",
+      "s2:b1c0956849f880cf7a745e5fe6e3c425f159a0f5",
       "s2:aed1df511045e50d9420272ee4a106ddede69ae6",
       "s2:16d7511b099972259514f12a3370325fe15bb793",
       "s2:bd6163f7ad9db67372fec5dcf3580ee1547952ad",
@@ -15092,12 +14942,13 @@
       "s2:78ea77bfc15f154ca721d70c74230eb78e085b8d",
       "s2:407f594d4e25433b1eca4760e0dd18a10cd5c83b",
       "s2:5eab6935ff370106ec06a18a89055c22f71e9ba0",
+      "s2:2a79f4344388a91ac6c9b2a629ca746abd3e7c88",
       "s2:5810875b6540deb428bdb91c29270dfb205b3452",
       "s2:d7d6d7953caacc476b87283874335eebda514aa0"
     ]
   },
   {
-    "gap_id": "dd99aad7-93bf-4948-9c92-8a2b09100716",
+    "gap_id": "a7826b09-7181-4f97-93c9-9b1ad538d234",
     "topic": "AI Safety & Alignment",
     "title": "Starter idea: Red-team a small open-source LLM with structured adversarial prompts.",
     "description": "Beginner-friendly research direction in AI Safety & Alignment. Based on 39 tracked papers in this area. Idea: Red-team a small open-source LLM with structured adversarial prompts.",
@@ -15116,7 +14967,7 @@
       "Red-team a small open-source LLM with structured adversarial prompts.",
       "Measure refusal rates across different safety-sensitive categories."
     ],
-    "id": "dd99aad7-93bf-4948-9c92-8a2b09100716",
+    "id": "a7826b09-7181-4f97-93c9-9b1ad538d234",
     "source_paper_ids": [
       "cvf:Fu_Continuous_Optical_Zooming_A_Benchmark_for_Arbitrary-Scale_Image_Super-Resolution_in_CVPR_2024_paper.html",
       "acl:2025.naacl-long.472",
@@ -15126,7 +14977,7 @@
     ]
   },
   {
-    "gap_id": "cf1a6a8f-76e4-4e19-8e72-e97b38665bde",
+    "gap_id": "289be888-6cb5-49cf-8498-30c39b89b043",
     "topic": "AI Safety & Alignment",
     "title": "Starter idea: Measure refusal rates across different safety-sensitive categories.",
     "description": "Beginner-friendly research direction in AI Safety & Alignment. Based on 39 tracked papers in this area. Idea: Measure refusal rates across different safety-sensitive categories.",
@@ -15145,7 +14996,7 @@
       "Red-team a small open-source LLM with structured adversarial prompts.",
       "Measure refusal rates across different safety-sensitive categories."
     ],
-    "id": "cf1a6a8f-76e4-4e19-8e72-e97b38665bde",
+    "id": "289be888-6cb5-49cf-8498-30c39b89b043",
     "source_paper_ids": [
       "cvf:Fu_Continuous_Optical_Zooming_A_Benchmark_for_Arbitrary-Scale_Image_Super-Resolution_in_CVPR_2024_paper.html",
       "acl:2025.naacl-long.472",
@@ -15155,7 +15006,7 @@
     ]
   },
   {
-    "gap_id": "6abfcd58-0713-4a4c-a896-42fa8d9ded9d",
+    "gap_id": "046c1d6b-4d0c-4bf9-8e1b-30ace85a80cc",
     "topic": "Multimodal Learning",
     "title": "Starter idea: Fine-tune a CLIP model on a domain-specific image-caption dataset.",
     "description": "Beginner-friendly research direction in Multimodal Learning. Based on 37 tracked papers in this area. Idea: Fine-tune a CLIP model on a domain-specific image-caption dataset.",
@@ -15174,7 +15025,7 @@
       "Fine-tune a CLIP model on a domain-specific image-caption dataset.",
       "Evaluate vision-language models on your own image set."
     ],
-    "id": "6abfcd58-0713-4a4c-a896-42fa8d9ded9d",
+    "id": "046c1d6b-4d0c-4bf9-8e1b-30ace85a80cc",
     "source_paper_ids": [
       "openreview:QiJuMJl0QS",
       "acl:2024.acl-long.661",
@@ -15184,7 +15035,7 @@
     ]
   },
   {
-    "gap_id": "08a5fd72-d6c3-47b8-af01-c63aff672345",
+    "gap_id": "ba37dfba-3b98-4899-b9e2-982ab2bc095b",
     "topic": "Multimodal Learning",
     "title": "Starter idea: Evaluate vision-language models on your own image set.",
     "description": "Beginner-friendly research direction in Multimodal Learning. Based on 37 tracked papers in this area. Idea: Evaluate vision-language models on your own image set.",
@@ -15203,7 +15054,7 @@
       "Fine-tune a CLIP model on a domain-specific image-caption dataset.",
       "Evaluate vision-language models on your own image set."
     ],
-    "id": "08a5fd72-d6c3-47b8-af01-c63aff672345",
+    "id": "ba37dfba-3b98-4899-b9e2-982ab2bc095b",
     "source_paper_ids": [
       "openreview:QiJuMJl0QS",
       "acl:2024.acl-long.661",
@@ -15213,7 +15064,7 @@
     ]
   },
   {
-    "gap_id": "15ac7267-bec3-4e8a-ab41-a37a3f5901a9",
+    "gap_id": "26299e6d-157c-4f6e-aaea-bf574606316d",
     "topic": "Long Context",
     "title": "Open challenge in Long Context",
     "description": "limitations through a memory-centric recurrent design that operates at constant per-patch cost under streaming.",
@@ -15261,7 +15112,7 @@
       "Implement data augmentation techniques and measure their impact.",
       "Reproduce a CIFAR-10 baseline with a modern architecture."
     ],
-    "id": "15ac7267-bec3-4e8a-ab41-a37a3f5901a9",
+    "id": "26299e6d-157c-4f6e-aaea-bf574606316d",
     "source_paper_ids": [
       "miniconf:neurips2026:0ef8fec8ddd3c6726e5325b41e61d608",
       "pmlr:v267:xu25ag.html",
@@ -15299,7 +15150,7 @@
     ]
   },
   {
-    "gap_id": "8bfc652c-d3ad-44d1-99fd-8240c517816b",
+    "gap_id": "2c77abd8-db04-4648-8d10-5776dc881343",
     "topic": "Computer Vision",
     "title": "Limitations",
     "description": "limitations, and potential integration of general-purpose computer vision platforms, content moderation services, and specialized CSAM detection tools within existing detection workflows.",
@@ -15314,7 +15165,6 @@
       "arxiv:2601.08127",
       "arxiv:2611.17908",
       "arxiv:2602.11693",
-      "arxiv:2611.15044",
       "arxiv:2611.13649",
       "arxiv:2607.12539",
       "arxiv:2608.30782",
@@ -15322,7 +15172,6 @@
       "arxiv:2611.18679",
       "arxiv:2610.25284",
       "arxiv:2612.21794",
-      "arxiv:2611.20330",
       "arxiv:2611.00181",
       "arxiv:2610.14945",
       "arxiv:2607.02156",
@@ -15334,19 +15183,18 @@
       "arxiv:2612.30249",
       "arxiv:2612.16199",
       "arxiv:2612.32322",
-      "arxiv:2412.14005",
-      "arxiv:2605.08566"
+      "arxiv:2412.14005"
     ],
     "gap_type": "explicit",
     "confidence": 0.8,
     "starter_idea": "Train a classifier on a small custom dataset using transfer learning.",
-    "frequency": 32,
+    "frequency": 29,
     "suggested_projects": [
       "Train a classifier on a small custom dataset using transfer learning.",
       "Implement data augmentation techniques and measure their impact.",
       "Reproduce a CIFAR-10 baseline with a modern architecture."
     ],
-    "id": "8bfc652c-d3ad-44d1-99fd-8240c517816b",
+    "id": "2c77abd8-db04-4648-8d10-5776dc881343",
     "source_paper_ids": [
       "arxiv:2611.10028",
       "arxiv:2607.03062",
@@ -15358,7 +15206,6 @@
       "arxiv:2601.08127",
       "arxiv:2611.17908",
       "arxiv:2602.11693",
-      "arxiv:2611.15044",
       "arxiv:2611.13649",
       "arxiv:2607.12539",
       "arxiv:2608.30782",
@@ -15366,7 +15213,6 @@
       "arxiv:2611.18679",
       "arxiv:2610.25284",
       "arxiv:2612.21794",
-      "arxiv:2611.20330",
       "arxiv:2611.00181",
       "arxiv:2610.14945",
       "arxiv:2607.02156",
@@ -15378,85 +15224,11 @@
       "arxiv:2612.30249",
       "arxiv:2612.16199",
       "arxiv:2612.32322",
-      "arxiv:2412.14005",
-      "arxiv:2605.08566"
+      "arxiv:2412.14005"
     ]
   },
   {
-    "gap_id": "ede54dbf-63c8-490a-82ef-672ea9e6aaef",
-    "topic": "Computer science",
-    "title": "Limitations on diffractive flat optics",
-    "description": "limitations on diffractive flat optics.",
-    "evidence_paper_ids": [
-      "openalex:W4408927456",
-      "openalex:W4407449726",
-      "openalex:W4394951283",
-      "openalex:W4406016844",
-      "openalex:W4405986554",
-      "openalex:W4315926876",
-      "openalex:W4389166577",
-      "openalex:W4394862701",
-      "openalex:W4313494085",
-      "openalex:W4387415233",
-      "openalex:W4401480339",
-      "openalex:W3150048573",
-      "openalex:W4409531571",
-      "openalex:W4406985372",
-      "openalex:W4210355575",
-      "openalex:W4404173140",
-      "openalex:W7135099419",
-      "openalex:W4405894884",
-      "openalex:W4391607908",
-      "openalex:W4409992067",
-      "openalex:W4225696264",
-      "openalex:W4402083402",
-      "openalex:W4213434973",
-      "openalex:W4409057844",
-      "openalex:W4401697243",
-      "openalex:W4406857953"
-    ],
-    "gap_type": "explicit",
-    "confidence": 0.8,
-    "starter_idea": "Reproduce the paper's baseline experiment.",
-    "frequency": 26,
-    "suggested_projects": [
-      "Reproduce the paper's baseline experiment.",
-      "Apply the method to a new domain dataset.",
-      "Write a blog post explaining the gap and possible directions.",
-      "Run an ablation study removing one component of the method."
-    ],
-    "id": "ede54dbf-63c8-490a-82ef-672ea9e6aaef",
-    "source_paper_ids": [
-      "openalex:W4408927456",
-      "openalex:W4407449726",
-      "openalex:W4394951283",
-      "openalex:W4406016844",
-      "openalex:W4405986554",
-      "openalex:W4315926876",
-      "openalex:W4389166577",
-      "openalex:W4394862701",
-      "openalex:W4313494085",
-      "openalex:W4387415233",
-      "openalex:W4401480339",
-      "openalex:W3150048573",
-      "openalex:W4409531571",
-      "openalex:W4406985372",
-      "openalex:W4210355575",
-      "openalex:W4404173140",
-      "openalex:W7135099419",
-      "openalex:W4405894884",
-      "openalex:W4391607908",
-      "openalex:W4409992067",
-      "openalex:W4225696264",
-      "openalex:W4402083402",
-      "openalex:W4213434973",
-      "openalex:W4409057844",
-      "openalex:W4401697243",
-      "openalex:W4406857953"
-    ]
-  },
-  {
-    "gap_id": "559dd5b1-aeba-4b7e-bb17-e6f8d0a11019",
+    "gap_id": "e070a5d8-ab65-4899-82fd-5e4adc925fd0",
     "topic": "Continual Learning",
     "title": "Limitation in applying it to real-world applications",
     "description": "limitation in applying it to real-world applications.",
@@ -15495,7 +15267,7 @@
       "Implement data augmentation techniques and measure their impact.",
       "Reproduce a CIFAR-10 baseline with a modern architecture."
     ],
-    "id": "559dd5b1-aeba-4b7e-bb17-e6f8d0a11019",
+    "id": "e070a5d8-ab65-4899-82fd-5e4adc925fd0",
     "source_paper_ids": [
       "s2:25c9ba0b9052a978de203ff907197959ea89f977",
       "miniconf:neurips2025:bbb8f66a204ee518c9a971fcc7492cef",
@@ -15524,7 +15296,7 @@
     ]
   },
   {
-    "gap_id": "6a7ed7b6-0ef3-4269-b0b6-5400594273d7",
+    "gap_id": "c58a71a5-6101-44e7-84bd-f829cd9772e6",
     "topic": "NLP",
     "title": "Limitations in modeling similarity for long-tail items",
     "description": "limitations in modeling similarity for long-tail items.",
@@ -15563,7 +15335,7 @@
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "6a7ed7b6-0ef3-4269-b0b6-5400594273d7",
+    "id": "c58a71a5-6101-44e7-84bd-f829cd9772e6",
     "source_paper_ids": [
       "acl:2025.acl-industry.65",
       "acl:2026.findings-acl.997",
@@ -15591,7 +15363,68 @@
     ]
   },
   {
-    "gap_id": "4e20e110-6e83-45b0-9908-1a388e06f9c2",
+    "gap_id": "3a7a27c9-dedc-4916-955a-58d8d170a5da",
+    "topic": "Catalysis",
+    "title": "Limitation entailed by the sabatier principle",
+    "description": "limitation entailed by the Sabatier principle.",
+    "evidence_paper_ids": [
+      "openalex:W4390670670",
+      "openalex:W4400981079",
+      "openalex:W4408341570",
+      "openalex:W4409836123",
+      "openalex:W4324141467",
+      "openalex:W4392282976",
+      "openalex:W4407871615",
+      "openalex:W4394812181",
+      "openalex:W4386304401",
+      "openalex:W4285039495",
+      "openalex:W4392559892",
+      "openalex:W4408154124",
+      "openalex:W4408854874",
+      "openalex:W4322494161",
+      "openalex:W4391311699",
+      "openalex:W4407252993",
+      "openalex:W4400672738",
+      "openalex:W4413819938",
+      "openalex:W4409178299",
+      "openalex:W4282937178"
+    ],
+    "gap_type": "explicit",
+    "confidence": 0.8,
+    "starter_idea": "Reproduce the paper's baseline experiment.",
+    "frequency": 20,
+    "suggested_projects": [
+      "Reproduce the paper's baseline experiment.",
+      "Apply the method to a new domain dataset.",
+      "Write a blog post explaining the gap and possible directions.",
+      "Run an ablation study removing one component of the method."
+    ],
+    "id": "3a7a27c9-dedc-4916-955a-58d8d170a5da",
+    "source_paper_ids": [
+      "openalex:W4390670670",
+      "openalex:W4400981079",
+      "openalex:W4408341570",
+      "openalex:W4409836123",
+      "openalex:W4324141467",
+      "openalex:W4392282976",
+      "openalex:W4407871615",
+      "openalex:W4394812181",
+      "openalex:W4386304401",
+      "openalex:W4285039495",
+      "openalex:W4392559892",
+      "openalex:W4408154124",
+      "openalex:W4408854874",
+      "openalex:W4322494161",
+      "openalex:W4391311699",
+      "openalex:W4407252993",
+      "openalex:W4400672738",
+      "openalex:W4413819938",
+      "openalex:W4409178299",
+      "openalex:W4282937178"
+    ]
+  },
+  {
+    "gap_id": "41e9e700-c1f6-4a92-ae31-8461ec40e5fd",
     "topic": "RAG",
     "title": "Open challenge in RAG",
     "description": "limitation was later addressed by a method called DGDS which allows for a distributed setting using random data partitioning.",
@@ -15624,7 +15457,7 @@
       "Build a RAG pipeline and compare different chunking and retrieval strategies.",
       "Evaluate how knowledge freshness affects LLM answer quality in a RAG setup."
     ],
-    "id": "4e20e110-6e83-45b0-9908-1a388e06f9c2",
+    "id": "41e9e700-c1f6-4a92-ae31-8461ec40e5fd",
     "source_paper_ids": [
       "pmlr:v337:nguyen26d.html",
       "acl:2025.findings-emnlp.740",
@@ -15648,7 +15481,64 @@
     ]
   },
   {
-    "gap_id": "29ea826b-2917-4c17-aaa0-caef6da886fe",
+    "gap_id": "79375fe3-8626-4174-a242-6f81830c091e",
+    "topic": "Computer science",
+    "title": "Difficult to realize experimentally",
+    "description": "difficult to realize experimentally.",
+    "evidence_paper_ids": [
+      "openalex:W3152573847",
+      "openalex:W4406354223",
+      "openalex:W4409657357",
+      "openalex:W4391696909",
+      "openalex:W4389135772",
+      "openalex:W4389166577",
+      "openalex:W4385261085",
+      "openalex:W4313494085",
+      "openalex:W4387129535",
+      "openalex:W4409046758",
+      "openalex:W4212906129",
+      "openalex:W4401480339",
+      "openalex:W4367843736",
+      "openalex:W4366742488",
+      "openalex:W4399728165",
+      "openalex:W4382119330",
+      "openalex:W4409129741",
+      "openalex:W4403972313"
+    ],
+    "gap_type": "explicit",
+    "confidence": 0.8,
+    "starter_idea": "Reproduce the paper's baseline experiment.",
+    "frequency": 18,
+    "suggested_projects": [
+      "Reproduce the paper's baseline experiment.",
+      "Apply the method to a new domain dataset.",
+      "Write a blog post explaining the gap and possible directions.",
+      "Run an ablation study removing one component of the method."
+    ],
+    "id": "79375fe3-8626-4174-a242-6f81830c091e",
+    "source_paper_ids": [
+      "openalex:W3152573847",
+      "openalex:W4406354223",
+      "openalex:W4409657357",
+      "openalex:W4391696909",
+      "openalex:W4389135772",
+      "openalex:W4389166577",
+      "openalex:W4385261085",
+      "openalex:W4313494085",
+      "openalex:W4387129535",
+      "openalex:W4409046758",
+      "openalex:W4212906129",
+      "openalex:W4401480339",
+      "openalex:W4367843736",
+      "openalex:W4366742488",
+      "openalex:W4399728165",
+      "openalex:W4382119330",
+      "openalex:W4409129741",
+      "openalex:W4403972313"
+    ]
+  },
+  {
+    "gap_id": "bde02b22-048e-4fb4-a1ea-a448e6a74db8",
     "topic": "Dialogue",
     "title": "Fail to meet these criteria",
     "description": "fail to meet these criteria.",
@@ -15681,7 +15571,7 @@
       "Visualise attention heads on your own text samples.",
       "Compare different positional encoding schemes on a text classification task."
     ],
-    "id": "29ea826b-2917-4c17-aaa0-caef6da886fe",
+    "id": "bde02b22-048e-4fb4-a1ea-a448e6a74db8",
     "source_paper_ids": [
       "acl:2026.acl-long.626",
       "miniconf:neurips2025:228bbc2f87caeb21bb7f6949fddcb91d",
@@ -15704,7 +15594,7 @@
     ]
   },
   {
-    "gap_id": "23c49c76-3183-4178-bee8-0ea1dc2bc750",
+    "gap_id": "a8c3a7b8-21a0-4992-8f8b-cbd4c897c8ed",
     "topic": "Code Generation",
     "title": "Limitation",
     "description": "limitation, we introduce MAS$^2$, a paradigm predicated on the principle of recursive self-generation: a multi-agent system that autonomously architects bespoke multi-agent systems for diverse problems.",
@@ -15735,7 +15625,7 @@
       "Evaluate open-source code LLMs on a custom set of algorithmic problems.",
       "Build a test-case generator to evaluate code correctness automatically."
     ],
-    "id": "23c49c76-3183-4178-bee8-0ea1dc2bc750",
+    "id": "a8c3a7b8-21a0-4992-8f8b-cbd4c897c8ed",
     "source_paper_ids": [
       "openreview:qumy27hMDY",
       "pmlr:v306:chen26da.html",
@@ -15757,62 +15647,7 @@
     ]
   },
   {
-    "gap_id": "10da969f-8b67-46a4-918e-7f5ec5ebfeb0",
-    "topic": "Cryptography & Security",
-    "title": "Limitation",
-    "description": "limitation, we introduce the Physical Time-Lock Puzzle (P-TLP), a new paradigm that anchors solving delay directly to the intrinsic, hardware-bounded evaluation latency of silicon hardware.",
-    "evidence_paper_ids": [
-      "arxiv:2607.17328",
-      "arxiv:2607.07269",
-      "arxiv:2609.15020",
-      "arxiv:2512.20775",
-      "arxiv:2608.05300",
-      "arxiv:2609.21419",
-      "arxiv:2611.09422",
-      "arxiv:2611.29964",
-      "arxiv:2607.23698",
-      "arxiv:2610.00441",
-      "arxiv:2611.32652",
-      "arxiv:2611.27250",
-      "arxiv:2609.38872",
-      "arxiv:2609.07217",
-      "arxiv:2608.13290",
-      "arxiv:2612.29582",
-      "arxiv:2612.32707"
-    ],
-    "gap_type": "explicit",
-    "confidence": 0.8,
-    "starter_idea": "Reproduce the paper's baseline experiment.",
-    "frequency": 17,
-    "suggested_projects": [
-      "Reproduce the paper's baseline experiment.",
-      "Apply the method to a new domain dataset.",
-      "Write a blog post explaining the gap and possible directions.",
-      "Run an ablation study removing one component of the method."
-    ],
-    "id": "10da969f-8b67-46a4-918e-7f5ec5ebfeb0",
-    "source_paper_ids": [
-      "arxiv:2607.17328",
-      "arxiv:2607.07269",
-      "arxiv:2609.15020",
-      "arxiv:2512.20775",
-      "arxiv:2608.05300",
-      "arxiv:2609.21419",
-      "arxiv:2611.09422",
-      "arxiv:2611.29964",
-      "arxiv:2607.23698",
-      "arxiv:2610.00441",
-      "arxiv:2611.32652",
-      "arxiv:2611.27250",
-      "arxiv:2609.38872",
-      "arxiv:2609.07217",
-      "arxiv:2608.13290",
-      "arxiv:2612.29582",
-      "arxiv:2612.32707"
-    ]
-  },
-  {
-    "gap_id": "de471bc2-b37b-4415-8901-7f5c65c16171",
+    "gap_id": "53585a79-4625-4714-9a1d-3444ddc0ad66",
     "topic": "Retrieval-Augmented Generation",
     "title": "Starter idea: Build a RAG pipeline and compare different chunking and retrieval strategies.",
     "description": "Beginner-friendly research direction in Retrieval-Augmented Generation. Based on 17 tracked papers in this area. Idea: Build a RAG pipeline and compare different chunking and retrieval strategies.",
@@ -15831,7 +15666,7 @@
       "Build a RAG pipeline and compare different chunking and retrieval strategies.",
       "Evaluate how knowledge freshness affects LLM answer quality in a RAG setup."
     ],
-    "id": "de471bc2-b37b-4415-8901-7f5c65c16171",
+    "id": "53585a79-4625-4714-9a1d-3444ddc0ad66",
     "source_paper_ids": [
       "openreview:60TXv9Xif5",
       "openreview:bkUvKPKafQ",
@@ -15841,7 +15676,7 @@
     ]
   },
   {
-    "gap_id": "571f009c-19ef-4dad-be98-55d323b047a9",
+    "gap_id": "b185ea9c-ebb0-4e68-80ac-1d7180af5937",
     "topic": "Retrieval-Augmented Generation",
     "title": "Starter idea: Evaluate how knowledge freshness affects LLM answer quality in a RAG setup.",
     "description": "Beginner-friendly research direction in Retrieval-Augmented Generation. Based on 17 tracked papers in this area. Idea: Evaluate how knowledge freshness affects LLM answer quality in a RAG setup.",
@@ -15860,7 +15695,7 @@
       "Build a RAG pipeline and compare different chunking and retrieval strategies.",
       "Evaluate how knowledge freshness affects LLM answer quality in a RAG setup."
     ],
-    "id": "571f009c-19ef-4dad-be98-55d323b047a9",
+    "id": "b185ea9c-ebb0-4e68-80ac-1d7180af5937",
     "source_paper_ids": [
       "openreview:60TXv9Xif5",
       "openreview:bkUvKPKafQ",
@@ -15870,58 +15705,7 @@
     ]
   },
   {
-    "gap_id": "67d58a53-4d3a-49fc-a415-43bcaa335f41",
-    "topic": "Biology",
-    "title": "Challenging to delineate pathology-relevant and cellular localizations",
-    "description": "challenging to delineate pathology-relevant and cellular localizations, and interactions exclusive to a spatial niche (e.",
-    "evidence_paper_ids": [
-      "openalex:W4321376164",
-      "openalex:W4399916358",
-      "openalex:W4406017156",
-      "openalex:W4403664645",
-      "openalex:W4407850217",
-      "openalex:W4220835044",
-      "openalex:W4412539532",
-      "openalex:W4413025412",
-      "openalex:W3205935693",
-      "openalex:W4409666297",
-      "openalex:W4407100980",
-      "openalex:W4401804608",
-      "openalex:W4392897360",
-      "openalex:W4408327615",
-      "s2:f8c9eb99faa8ba32d1d60f2b4233dc4317e93b38"
-    ],
-    "gap_type": "explicit",
-    "confidence": 0.8,
-    "starter_idea": "Reproduce the paper's baseline experiment.",
-    "frequency": 15,
-    "suggested_projects": [
-      "Reproduce the paper's baseline experiment.",
-      "Apply the method to a new domain dataset.",
-      "Write a blog post explaining the gap and possible directions.",
-      "Run an ablation study removing one component of the method."
-    ],
-    "id": "67d58a53-4d3a-49fc-a415-43bcaa335f41",
-    "source_paper_ids": [
-      "openalex:W4321376164",
-      "openalex:W4399916358",
-      "openalex:W4406017156",
-      "openalex:W4403664645",
-      "openalex:W4407850217",
-      "openalex:W4220835044",
-      "openalex:W4412539532",
-      "openalex:W4413025412",
-      "openalex:W3205935693",
-      "openalex:W4409666297",
-      "openalex:W4407100980",
-      "openalex:W4401804608",
-      "openalex:W4392897360",
-      "openalex:W4408327615",
-      "s2:f8c9eb99faa8ba32d1d60f2b4233dc4317e93b38"
-    ]
-  },
-  {
-    "gap_id": "2e94d406-e78e-4fd5-9133-6f0c6cfc53ae",
+    "gap_id": "c7cee406-bee8-4727-a6a3-a2c59f709de3",
     "topic": "Systems & Control",
     "title": "Limitations arise due to doppler effects",
     "description": "limitations arise due to Doppler effects and reduced adaptation speed.",
@@ -15936,6 +15720,7 @@
       "arxiv:2610.08646",
       "arxiv:2611.20252",
       "arxiv:2607.24993",
+      "arxiv:2608.08048",
       "arxiv:2510.10892",
       "arxiv:2610.02623",
       "arxiv:2604.02531",
@@ -15945,14 +15730,14 @@
     "gap_type": "explicit",
     "confidence": 0.8,
     "starter_idea": "Reproduce the paper's baseline experiment.",
-    "frequency": 15,
+    "frequency": 16,
     "suggested_projects": [
       "Reproduce the paper's baseline experiment.",
       "Apply the method to a new domain dataset.",
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "2e94d406-e78e-4fd5-9133-6f0c6cfc53ae",
+    "id": "c7cee406-bee8-4727-a6a3-a2c59f709de3",
     "source_paper_ids": [
       "arxiv:2610.05641",
       "arxiv:2605.26626",
@@ -15964,6 +15749,7 @@
       "arxiv:2610.08646",
       "arxiv:2611.20252",
       "arxiv:2607.24993",
+      "arxiv:2608.08048",
       "arxiv:2510.10892",
       "arxiv:2610.02623",
       "arxiv:2604.02531",
@@ -15972,52 +15758,103 @@
     ]
   },
   {
-    "gap_id": "fc8879e7-a94e-4bd8-b373-d0e943083b35",
-    "topic": "Artificial Intelligence",
-    "title": "Limitation of the preceding representation",
-    "description": "limitation of the preceding representation, by a need for more explicit modelling resources, or by a new application.",
+    "gap_id": "5ff1f667-14e3-46ed-abca-5f06c036866f",
+    "topic": "Cryptography & Security",
+    "title": "Limitation",
+    "description": "limitation, we introduce the Physical Time-Lock Puzzle (P-TLP), a new paradigm that anchors solving delay directly to the intrinsic, hardware-bounded evaluation latency of silicon hardware.",
     "evidence_paper_ids": [
-      "arxiv:2610.08214",
-      "arxiv:2612.25223",
-      "arxiv:2508.20517",
-      "arxiv:2611.05542v1",
-      "arxiv:2606.30602",
-      "arxiv:2609.15624",
-      "arxiv:2610.16730v1",
-      "arxiv:2609.17731",
-      "arxiv:2608.08048",
-      "arxiv:2610.24349",
-      "arxiv:2612.32138",
-      "arxiv:2612.30175"
+      "arxiv:2607.17328",
+      "arxiv:2607.07269",
+      "arxiv:2609.15020",
+      "arxiv:2512.20775",
+      "arxiv:2611.09422",
+      "arxiv:2611.29964",
+      "arxiv:2607.23698",
+      "arxiv:2610.00441",
+      "arxiv:2611.32652",
+      "arxiv:2611.27250",
+      "arxiv:2609.38872",
+      "arxiv:2609.07217",
+      "arxiv:2608.13290",
+      "arxiv:2612.29582"
     ],
     "gap_type": "explicit",
     "confidence": 0.8,
     "starter_idea": "Reproduce the paper's baseline experiment.",
-    "frequency": 12,
+    "frequency": 14,
     "suggested_projects": [
       "Reproduce the paper's baseline experiment.",
       "Apply the method to a new domain dataset.",
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "fc8879e7-a94e-4bd8-b373-d0e943083b35",
+    "id": "5ff1f667-14e3-46ed-abca-5f06c036866f",
     "source_paper_ids": [
-      "arxiv:2610.08214",
-      "arxiv:2612.25223",
-      "arxiv:2508.20517",
-      "arxiv:2611.05542v1",
-      "arxiv:2606.30602",
-      "arxiv:2609.15624",
-      "arxiv:2610.16730v1",
-      "arxiv:2609.17731",
-      "arxiv:2608.08048",
-      "arxiv:2610.24349",
-      "arxiv:2612.32138",
-      "arxiv:2612.30175"
+      "arxiv:2607.17328",
+      "arxiv:2607.07269",
+      "arxiv:2609.15020",
+      "arxiv:2512.20775",
+      "arxiv:2611.09422",
+      "arxiv:2611.29964",
+      "arxiv:2607.23698",
+      "arxiv:2610.00441",
+      "arxiv:2611.32652",
+      "arxiv:2611.27250",
+      "arxiv:2609.38872",
+      "arxiv:2609.07217",
+      "arxiv:2608.13290",
+      "arxiv:2612.29582"
     ]
   },
   {
-    "gap_id": "1d1663e4-5289-4342-b928-1d04240fbbfc",
+    "gap_id": "da6340fa-e2f7-44b1-a366-767b3ffa0f17",
+    "topic": "Software Engineering",
+    "title": "Limitations of the composition framework",
+    "description": "limitations of the composition framework.",
+    "evidence_paper_ids": [
+      "arxiv:2609.25427",
+      "arxiv:2507.22442",
+      "arxiv:2602.12183",
+      "arxiv:2607.03755",
+      "arxiv:2612.31446",
+      "arxiv:2609.05983",
+      "arxiv:2601.08859",
+      "arxiv:2609.28349",
+      "arxiv:2612.29463",
+      "arxiv:2610.35073",
+      "arxiv:2610.18165v1",
+      "arxiv:2612.32531",
+      "arxiv:2612.32253"
+    ],
+    "gap_type": "explicit",
+    "confidence": 0.8,
+    "starter_idea": "Reproduce the paper's baseline experiment.",
+    "frequency": 13,
+    "suggested_projects": [
+      "Reproduce the paper's baseline experiment.",
+      "Apply the method to a new domain dataset.",
+      "Write a blog post explaining the gap and possible directions.",
+      "Run an ablation study removing one component of the method."
+    ],
+    "id": "da6340fa-e2f7-44b1-a366-767b3ffa0f17",
+    "source_paper_ids": [
+      "arxiv:2609.25427",
+      "arxiv:2507.22442",
+      "arxiv:2602.12183",
+      "arxiv:2607.03755",
+      "arxiv:2612.31446",
+      "arxiv:2609.05983",
+      "arxiv:2601.08859",
+      "arxiv:2609.28349",
+      "arxiv:2612.29463",
+      "arxiv:2610.35073",
+      "arxiv:2610.18165v1",
+      "arxiv:2612.32531",
+      "arxiv:2612.32253"
+    ]
+  },
+  {
+    "gap_id": "add0ecc3-5ca8-4428-b7d1-5a4ee1f40734",
     "topic": "Structured Data",
     "title": "Difficult to isolate in high-dimensional/non-linear-separable data space",
     "description": "difficult to isolate in high-dimensional/non-linear-separable data space, and (ii) notorious algorithmic bias that assigns unexpectedly lower anomaly scores to artefact regions.",
@@ -16044,7 +15881,7 @@
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "1d1663e4-5289-4342-b928-1d04240fbbfc",
+    "id": "add0ecc3-5ca8-4428-b7d1-5a4ee1f40734",
     "source_paper_ids": [
       "openalex:W4367016885",
       "pmlr:v202:garg23a.html",
@@ -16060,61 +15897,20 @@
     ]
   },
   {
-    "gap_id": "dfeb37df-22d8-4fdc-8411-809b51be69e0",
-    "topic": "Software Engineering",
-    "title": "Limitations in resource scheduling and performance evaluation",
-    "description": "limitations in resource scheduling and performance evaluation, leading to unnecessary resource waste.",
+    "gap_id": "8827ed46-bfb6-4147-bbf8-c08718f6b946",
+    "topic": "Artificial Intelligence",
+    "title": "Limitation of the preceding representation",
+    "description": "limitation of the preceding representation, by a need for more explicit modelling resources, or by a new application.",
     "evidence_paper_ids": [
-      "arxiv:2507.22442",
-      "arxiv:2602.12183",
-      "arxiv:2607.03755",
-      "arxiv:2609.05983",
-      "arxiv:2601.08859",
-      "arxiv:2609.28349",
-      "arxiv:2612.29463",
-      "arxiv:2610.35073",
-      "arxiv:2612.32531",
-      "arxiv:2612.32253"
-    ],
-    "gap_type": "explicit",
-    "confidence": 0.8,
-    "starter_idea": "Reproduce the paper's baseline experiment.",
-    "frequency": 10,
-    "suggested_projects": [
-      "Reproduce the paper's baseline experiment.",
-      "Apply the method to a new domain dataset.",
-      "Write a blog post explaining the gap and possible directions.",
-      "Run an ablation study removing one component of the method."
-    ],
-    "id": "dfeb37df-22d8-4fdc-8411-809b51be69e0",
-    "source_paper_ids": [
-      "arxiv:2507.22442",
-      "arxiv:2602.12183",
-      "arxiv:2607.03755",
-      "arxiv:2609.05983",
-      "arxiv:2601.08859",
-      "arxiv:2609.28349",
-      "arxiv:2612.29463",
-      "arxiv:2610.35073",
-      "arxiv:2612.32531",
-      "arxiv:2612.32253"
-    ]
-  },
-  {
-    "gap_id": "baaa0c7d-18c1-44ae-b699-fcfabadb3c10",
-    "topic": "Game Theory",
-    "title": "Open problems that require exploring multiple competing conjectures",
-    "description": "open problems that require exploring multiple competing conjectures, overcoming subtle technical obstructions, and retaining intermediate progress over a long horizon.",
-    "evidence_paper_ids": [
-      "arxiv:2609.40324",
-      "arxiv:2607.23120",
-      "arxiv:2411.06788",
-      "arxiv:2502.11449",
-      "arxiv:2611.12611v1",
-      "arxiv:2511.18418",
-      "arxiv:2608.28340",
-      "arxiv:2612.31115",
-      "arxiv:2612.30801"
+      "arxiv:2610.08214",
+      "arxiv:2508.20517",
+      "arxiv:2611.05542v1",
+      "arxiv:2606.30602",
+      "arxiv:2610.16730v1",
+      "arxiv:2609.17731",
+      "arxiv:2610.24349",
+      "arxiv:2612.32138",
+      "arxiv:2612.30175"
     ],
     "gap_type": "explicit",
     "confidence": 0.8,
@@ -16126,21 +15922,60 @@
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "baaa0c7d-18c1-44ae-b699-fcfabadb3c10",
+    "id": "8827ed46-bfb6-4147-bbf8-c08718f6b946",
     "source_paper_ids": [
-      "arxiv:2609.40324",
-      "arxiv:2607.23120",
-      "arxiv:2411.06788",
-      "arxiv:2502.11449",
-      "arxiv:2611.12611v1",
-      "arxiv:2511.18418",
-      "arxiv:2608.28340",
-      "arxiv:2612.31115",
-      "arxiv:2612.30801"
+      "arxiv:2610.08214",
+      "arxiv:2508.20517",
+      "arxiv:2611.05542v1",
+      "arxiv:2606.30602",
+      "arxiv:2610.16730v1",
+      "arxiv:2609.17731",
+      "arxiv:2610.24349",
+      "arxiv:2612.32138",
+      "arxiv:2612.30175"
     ]
   },
   {
-    "gap_id": "fe00c854-bc4e-451a-9965-dc1fd7936cc9",
+    "gap_id": "1f2bc9aa-44b9-4877-b485-65db51c4fbff",
+    "topic": "Human-Computer Interaction",
+    "title": "Future work to be added to the system",
+    "description": "future work to be added to the system.",
+    "evidence_paper_ids": [
+      "arxiv:2611.02447v1",
+      "arxiv:2609.15624",
+      "arxiv:2609.38514",
+      "arxiv:2608.15646",
+      "arxiv:2610.40108",
+      "arxiv:2611.20330",
+      "arxiv:2612.31594",
+      "arxiv:2612.32707",
+      "arxiv:2606.30879"
+    ],
+    "gap_type": "explicit",
+    "confidence": 0.8,
+    "starter_idea": "Reproduce the paper's baseline experiment.",
+    "frequency": 9,
+    "suggested_projects": [
+      "Reproduce the paper's baseline experiment.",
+      "Apply the method to a new domain dataset.",
+      "Write a blog post explaining the gap and possible directions.",
+      "Run an ablation study removing one component of the method."
+    ],
+    "id": "1f2bc9aa-44b9-4877-b485-65db51c4fbff",
+    "source_paper_ids": [
+      "arxiv:2611.02447v1",
+      "arxiv:2609.15624",
+      "arxiv:2609.38514",
+      "arxiv:2608.15646",
+      "arxiv:2610.40108",
+      "arxiv:2611.20330",
+      "arxiv:2612.31594",
+      "arxiv:2612.32707",
+      "arxiv:2606.30879"
+    ]
+  },
+  {
+    "gap_id": "0d2f9a80-f3e5-4bd6-a24f-dfc84a68ffa1",
     "topic": "Data Structures & Algorithms",
     "title": "Limitation of the basic sdp relaxation of this problem",
     "description": "limitation of the basic SDP relaxation of this problem.",
@@ -16165,7 +16000,7 @@
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "fe00c854-bc4e-451a-9965-dc1fd7936cc9",
+    "id": "0d2f9a80-f3e5-4bd6-a24f-dfc84a68ffa1",
     "source_paper_ids": [
       "arxiv:2610.11741",
       "arxiv:2602.14592",
@@ -16179,7 +16014,46 @@
     ]
   },
   {
-    "gap_id": "e397ed77-5f94-46f7-9bed-7c2b4512d82c",
+    "gap_id": "67103bbc-de26-4d36-a375-bcdfab2af070",
+    "topic": "Distributed Computing",
+    "title": "Limitations of static dataflow graph mappings and",
+    "description": "limitations of static dataflow graph mappings and, for the first time, exploits the parallel processing capabilities of the AIE for MCSs.",
+    "evidence_paper_ids": [
+      "arxiv:2604.21124",
+      "arxiv:2605.00830",
+      "arxiv:2608.05300",
+      "arxiv:2609.21419",
+      "arxiv:2606.29129",
+      "arxiv:2611.31556",
+      "arxiv:2611.24398v1",
+      "arxiv:2609.07249",
+      "arxiv:2603.26691"
+    ],
+    "gap_type": "explicit",
+    "confidence": 0.8,
+    "starter_idea": "Reproduce the paper's baseline experiment.",
+    "frequency": 9,
+    "suggested_projects": [
+      "Reproduce the paper's baseline experiment.",
+      "Apply the method to a new domain dataset.",
+      "Write a blog post explaining the gap and possible directions.",
+      "Run an ablation study removing one component of the method."
+    ],
+    "id": "67103bbc-de26-4d36-a375-bcdfab2af070",
+    "source_paper_ids": [
+      "arxiv:2604.21124",
+      "arxiv:2605.00830",
+      "arxiv:2608.05300",
+      "arxiv:2609.21419",
+      "arxiv:2606.29129",
+      "arxiv:2611.31556",
+      "arxiv:2611.24398v1",
+      "arxiv:2609.07249",
+      "arxiv:2603.26691"
+    ]
+  },
+  {
+    "gap_id": "27910715-2d66-4d2c-b716-0a9a7d1a65f1",
     "topic": "Code Generation & Synthesis",
     "title": "Starter idea: Evaluate open-source code LLMs on a custom set of algorithmic problems.",
     "description": "Beginner-friendly research direction in Code Generation & Synthesis. Based on 9 tracked papers in this area. Idea: Evaluate open-source code LLMs on a custom set of algorithmic problems.",
@@ -16198,7 +16072,7 @@
       "Evaluate open-source code LLMs on a custom set of algorithmic problems.",
       "Build a test-case generator to evaluate code correctness automatically."
     ],
-    "id": "e397ed77-5f94-46f7-9bed-7c2b4512d82c",
+    "id": "27910715-2d66-4d2c-b716-0a9a7d1a65f1",
     "source_paper_ids": [
       "acl:2025.naacl-long.633",
       "acl:2025.acl-long.1038",
@@ -16208,7 +16082,7 @@
     ]
   },
   {
-    "gap_id": "47987d34-6e91-4baa-9310-b535a35ccd65",
+    "gap_id": "82ece482-1ec9-4b0b-b1d0-91cd5a3b6caf",
     "topic": "Code Generation & Synthesis",
     "title": "Starter idea: Build a test-case generator to evaluate code correctness automatically.",
     "description": "Beginner-friendly research direction in Code Generation & Synthesis. Based on 9 tracked papers in this area. Idea: Build a test-case generator to evaluate code correctness automatically.",
@@ -16227,7 +16101,7 @@
       "Evaluate open-source code LLMs on a custom set of algorithmic problems.",
       "Build a test-case generator to evaluate code correctness automatically."
     ],
-    "id": "47987d34-6e91-4baa-9310-b535a35ccd65",
+    "id": "82ece482-1ec9-4b0b-b1d0-91cd5a3b6caf",
     "source_paper_ids": [
       "acl:2025.naacl-long.633",
       "acl:2025.acl-long.1038",
@@ -16237,7 +16111,7 @@
     ]
   },
   {
-    "gap_id": "5e6f4738-8c8e-4a76-9ff8-79ae588c5ee6",
+    "gap_id": "3d430177-f940-4270-92de-cc7b7212751d",
     "topic": "Knowledge Graphs",
     "title": "Difficult to use some el methods",
     "description": "difficult to use some EL methods, as they sometimes have issues in reproducibility due to limited maintenance or the lack of official resources.",
@@ -16261,7 +16135,7 @@
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "5e6f4738-8c8e-4a76-9ff8-79ae588c5ee6",
+    "id": "3d430177-f940-4270-92de-cc7b7212751d",
     "source_paper_ids": [
       "acl:2026.eacl-demo.42",
       "acl:2025.naacl-long.108",
@@ -16274,7 +16148,7 @@
     ]
   },
   {
-    "gap_id": "ffa9f71b-372a-4796-bfc9-847eb55bb222",
+    "gap_id": "7a571a89-6d3d-4eee-bb11-c2596e3fc19c",
     "topic": "Summarization",
     "title": "Open challenge in Summarization",
     "description": "difficult to determine which opinions should be prioritized under disagreement.",
@@ -16298,7 +16172,7 @@
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "ffa9f71b-372a-4796-bfc9-847eb55bb222",
+    "id": "7a571a89-6d3d-4eee-bb11-c2596e3fc19c",
     "source_paper_ids": [
       "acl:2026.findings-emnlp.746",
       "s2:be84b27cec12e0bf01af5fade65a3fa1488170e7",
@@ -16311,7 +16185,7 @@
     ]
   },
   {
-    "gap_id": "96fa3b85-47b3-42cf-bb1a-13f46c530dac",
+    "gap_id": "a01238dd-3c99-43be-8149-bd016e8813b8",
     "topic": "Sentiment Analysis",
     "title": "Fail to generalize to some challenging cases where the contexts are variable",
     "description": "fail to generalize to some challenging cases where the contexts are variable, i.",
@@ -16335,7 +16209,7 @@
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "96fa3b85-47b3-42cf-bb1a-13f46c530dac",
+    "id": "a01238dd-3c99-43be-8149-bd016e8813b8",
     "source_paper_ids": [
       "openalex:W4296366985",
       "cvf:Wang_GaussianMatch_Semi-Supervised_Regression_with_Pseudo-Label_Filtering_via_Multi-View_Gaussian_Consistency_CVPR_2026_paper.html",
@@ -16348,7 +16222,44 @@
     ]
   },
   {
-    "gap_id": "1773f4c0-1673-434f-bc15-257db83d83d4",
+    "gap_id": "7f78cd3b-3b2f-44f5-a865-81f5e2e62554",
+    "topic": "Game Theory",
+    "title": "Open problems that require exploring multiple competing conjectures",
+    "description": "open problems that require exploring multiple competing conjectures, overcoming subtle technical obstructions, and retaining intermediate progress over a long horizon.",
+    "evidence_paper_ids": [
+      "arxiv:2609.40324",
+      "arxiv:2607.23120",
+      "arxiv:2411.06788",
+      "arxiv:2502.11449",
+      "arxiv:2611.12611v1",
+      "arxiv:2511.18418",
+      "arxiv:2608.28340",
+      "arxiv:2612.31115"
+    ],
+    "gap_type": "explicit",
+    "confidence": 0.8,
+    "starter_idea": "Reproduce the paper's baseline experiment.",
+    "frequency": 8,
+    "suggested_projects": [
+      "Reproduce the paper's baseline experiment.",
+      "Apply the method to a new domain dataset.",
+      "Write a blog post explaining the gap and possible directions.",
+      "Run an ablation study removing one component of the method."
+    ],
+    "id": "7f78cd3b-3b2f-44f5-a865-81f5e2e62554",
+    "source_paper_ids": [
+      "arxiv:2609.40324",
+      "arxiv:2607.23120",
+      "arxiv:2411.06788",
+      "arxiv:2502.11449",
+      "arxiv:2611.12611v1",
+      "arxiv:2511.18418",
+      "arxiv:2608.28340",
+      "arxiv:2612.31115"
+    ]
+  },
+  {
+    "gap_id": "a1d3d59a-c591-45c5-b837-4e03358d6ea7",
     "topic": "AI Agents & Tool Use",
     "title": "Starter idea: Build a simple tool-using agent and evaluate it on a benchmark task.",
     "description": "Beginner-friendly research direction in AI Agents & Tool Use. Based on 8 tracked papers in this area. Idea: Build a simple tool-using agent and evaluate it on a benchmark task.",
@@ -16367,7 +16278,7 @@
       "Build a simple tool-using agent and evaluate it on a benchmark task.",
       "Compare ReAct and plan-then-execute prompting strategies."
     ],
-    "id": "1773f4c0-1673-434f-bc15-257db83d83d4",
+    "id": "a1d3d59a-c591-45c5-b837-4e03358d6ea7",
     "source_paper_ids": [
       "acl:2025.acl-long.1354",
       "acl:2025.findings-acl.962",
@@ -16377,7 +16288,7 @@
     ]
   },
   {
-    "gap_id": "55bad152-4c61-46d0-85f9-678961529df7",
+    "gap_id": "547a209b-ef07-462a-baf2-b09cf8e1691c",
     "topic": "AI Agents & Tool Use",
     "title": "Starter idea: Compare ReAct and plan-then-execute prompting strategies.",
     "description": "Beginner-friendly research direction in AI Agents & Tool Use. Based on 8 tracked papers in this area. Idea: Compare ReAct and plan-then-execute prompting strategies.",
@@ -16396,7 +16307,7 @@
       "Build a simple tool-using agent and evaluate it on a benchmark task.",
       "Compare ReAct and plan-then-execute prompting strategies."
     ],
-    "id": "55bad152-4c61-46d0-85f9-678961529df7",
+    "id": "547a209b-ef07-462a-baf2-b09cf8e1691c",
     "source_paper_ids": [
       "acl:2025.acl-long.1354",
       "acl:2025.findings-acl.962",
@@ -16406,42 +16317,7 @@
     ]
   },
   {
-    "gap_id": "3db5b52e-67b0-4e56-821a-d89d8f69c099",
-    "topic": "Chemical engineering",
-    "title": "Challenging to remove per-",
-    "description": "challenging to remove Per- and polyfluoroalkyl substances (PFAS) from water.",
-    "evidence_paper_ids": [
-      "openalex:W4402924309",
-      "openalex:W4283216286",
-      "openalex:W4385951255",
-      "openalex:W4379768949",
-      "openalex:W7124265759",
-      "openalex:W4413772119",
-      "openalex:W4311738269"
-    ],
-    "gap_type": "explicit",
-    "confidence": 0.8,
-    "starter_idea": "Reproduce the paper's baseline experiment.",
-    "frequency": 7,
-    "suggested_projects": [
-      "Reproduce the paper's baseline experiment.",
-      "Apply the method to a new domain dataset.",
-      "Write a blog post explaining the gap and possible directions.",
-      "Run an ablation study removing one component of the method."
-    ],
-    "id": "3db5b52e-67b0-4e56-821a-d89d8f69c099",
-    "source_paper_ids": [
-      "openalex:W4402924309",
-      "openalex:W4283216286",
-      "openalex:W4385951255",
-      "openalex:W4379768949",
-      "openalex:W7124265759",
-      "openalex:W4413772119",
-      "openalex:W4311738269"
-    ]
-  },
-  {
-    "gap_id": "2e106812-cb41-46e9-9cb4-dd8e1c442dc4",
+    "gap_id": "7af08d42-831e-4ff4-a3f7-3538cc3fb926",
     "topic": "Translation",
     "title": "Limitations",
     "description": "limitations, particularly in task diversity, test coverage, and linguistic scope.",
@@ -16464,7 +16340,7 @@
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "2e106812-cb41-46e9-9cb4-dd8e1c442dc4",
+    "id": "7af08d42-831e-4ff4-a3f7-3538cc3fb926",
     "source_paper_ids": [
       "acl:2025.naacl-long.570",
       "openalex:W4387609332",
@@ -16476,38 +16352,36 @@
     ]
   },
   {
-    "gap_id": "4fd23c6d-1213-4ec2-abe0-5fe642024520",
-    "topic": "Programming Languages",
-    "title": "Limitations of the composition framework",
-    "description": "limitations of the composition framework.",
+    "gap_id": "0150518d-d9ce-4e58-bb4f-66c8ea0b6f26",
+    "topic": "TTS",
+    "title": "Fail to capture how well models handle nuanced",
+    "description": "fail to capture how well models handle nuanced and semantically complex text.",
     "evidence_paper_ids": [
-      "arxiv:2609.25427",
-      "arxiv:2607.13662",
-      "arxiv:2611.31858",
-      "arxiv:2612.31446",
-      "arxiv:2611.15167",
-      "arxiv:2610.18165v1",
-      "arxiv:2502.10811"
+      "miniconf:neurips2025:ad71c82b22f4f65b9398f76d8be4c615",
+      "acl:2026.emnlp-main.737",
+      "acl:2026.emnlp-main.1584",
+      "acl:2026.acl-long.998",
+      "acl:2026.emnlp-main.1308",
+      "arxiv:2608.26566"
     ],
     "gap_type": "explicit",
     "confidence": 0.8,
     "starter_idea": "Reproduce the paper's baseline experiment.",
-    "frequency": 7,
+    "frequency": 6,
     "suggested_projects": [
       "Reproduce the paper's baseline experiment.",
       "Apply the method to a new domain dataset.",
       "Write a blog post explaining the gap and possible directions.",
       "Run an ablation study removing one component of the method."
     ],
-    "id": "4fd23c6d-1213-4ec2-abe0-5fe642024520",
+    "id": "0150518d-d9ce-4e58-bb4f-66c8ea0b6f26",
     "source_paper_ids": [
-      "arxiv:2609.25427",
-      "arxiv:2607.13662",
-      "arxiv:2611.31858",
-      "arxiv:2612.31446",
-      "arxiv:2611.15167",
-      "arxiv:2610.18165v1",
-      "arxiv:2502.10811"
+      "miniconf:neurips2025:ad71c82b22f4f65b9398f76d8be4c615",
+      "acl:2026.emnlp-main.737",
+      "acl:2026.emnlp-main.1584",
+      "acl:2026.acl-long.998",
+      "acl:2026.emnlp-main.1308",
+      "arxiv:2608.26566"
     ]
   }
 ]
