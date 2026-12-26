@@ -48,10 +48,12 @@ class Reference:
     def fit(cls, venue: str, section: str,
             vectors: list[dict[str, float]],
             pooled_from: list[str] | None = None) -> "Reference":
-        quantiles: dict[str, list[float]] = {}
-        for name in FEATURE_NAMES:
-            values = np.array([v.get(name, 0.0) for v in vectors], dtype=float)
-            quantiles[name] = np.percentile(values, _GRID).round(6).tolist()
+        values = np.array(
+            [[v.get(name, 0.0) for v in vectors] for name in FEATURE_NAMES],
+            dtype=float,
+        )
+        grids = np.percentile(values, _GRID, axis=1).T.round(6)
+        quantiles = dict(zip(FEATURE_NAMES, grids.tolist()))
         return cls(venue=venue, section=section, n_papers=len(vectors),
                    quantiles=quantiles, pooled_from=pooled_from or [])
 
