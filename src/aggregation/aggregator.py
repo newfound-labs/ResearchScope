@@ -237,16 +237,16 @@ class Aggregator:
                 if paper.conference_rank in ("A*",):
                     lab.a_star_output += 1
 
+        papers_by_id = {p.id: p for p in papers}
         for lab in lab_map.values():
             lab.topics = lab.topics[:10]
-            lab.momentum_score = self._lab_momentum(lab, papers)
+            lab.momentum_score = self._lab_momentum(lab, papers_by_id)
             lab.summary_profile = self._lab_profile(lab)
 
         return sorted(lab_map.values(), key=lambda l: -len(l.paper_ids))
 
     @staticmethod
-    def _lab_momentum(lab: Lab, papers: list[Paper]) -> float:
-        papers_by_id = {p.id: p for p in papers}
+    def _lab_momentum(lab: Lab, papers_by_id: dict[str, Paper]) -> float:
         lab_papers = [papers_by_id[pid] for pid in lab.paper_ids if pid in papers_by_id]
         if not lab_papers:
             return 0.0
@@ -300,16 +300,16 @@ class Aggregator:
                 if venue:
                     u.conference_output[venue] = u.conference_output.get(venue, 0) + 1
 
+        papers_by_id = {p.id: p for p in papers}
         for u in uni_map.values():
             u.topics = u.topics[:10]
-            u.momentum_score = self._uni_momentum(u, papers)
+            u.momentum_score = self._uni_momentum(u, papers_by_id)
             u.summary_profile = self._uni_profile(u)
 
         return sorted(uni_map.values(), key=lambda u: -len(u.papers))
 
     @staticmethod
-    def _uni_momentum(uni: University, papers: list[Paper]) -> float:
-        papers_by_id = {p.id: p for p in papers}
+    def _uni_momentum(uni: University, papers_by_id: dict[str, Paper]) -> float:
         uni_papers = [papers_by_id[pid] for pid in uni.papers if pid in papers_by_id]
         if not uni_papers:
             return 0.0
