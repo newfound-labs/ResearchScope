@@ -19,6 +19,7 @@ import re
 import time
 import urllib.parse
 import urllib.request
+from collections.abc import Iterator
 from datetime import datetime, timezone
 
 from src.connectors.base import BaseConnector
@@ -112,12 +113,13 @@ class ACLAnthologyConnector(BaseConnector):
         bibtex = gzip.decompress(compressed).decode("utf-8", errors="replace")
 
         records = self._parse_bibtex(bibtex)
-        log.info("[acl] total records in export: %d", len(records))
+        total = 0
 
         papers: list[Paper] = []
         seen:   set[str]   = set()
 
         for record in records:
+            total += 1
             year = self._parse_year(record.get("year", ""))
             if year < min_year:
                 continue
@@ -138,6 +140,7 @@ class ACLAnthologyConnector(BaseConnector):
                 seen.add(p.id)
                 papers.append(p)
 
+        log.info("[acl] total records in export: %d", total)
         log.info(
             "[acl] fetch_all done: %d papers (venue filter: %s, min_year: %d)",
             len(papers), self._sync_venues, min_year,
@@ -145,9 +148,8 @@ class ACLAnthologyConnector(BaseConnector):
         return papers
 
     @staticmethod
-    def _parse_bibtex(bibtex: str) -> list[dict]:
-        """Parse BibTeX into a list of field dicts (no external dependencies)."""
-        records = []
+    def _parse_bibtex(bibtex: str) -> Iterator[dict]:
+        """Yield BibTeX field dicts (no external dependencies)."""
         # Split on entry starts: @type{key,
         entry_re = re.compile(r'@\w+\{([^,]+),', re.MULTILINE)
         positions = [(m.start(), m.group(1)) for m in entry_re.finditer(bibtex)]
@@ -166,14 +168,13 @@ class ACLAnthologyConnector(BaseConnector):
             for fm in field_re.finditer(block):
                 fname = fm.group(1).lower()
                 fval  = (fm.group(2) or fm.group(3) or "").strip()
-                # Strip simple LaTeX accents: {\'e} → e, {\"{o}} → o
-                fval = re.sub(r'\{\\[^}]{1,6}\}', lambda m: _latex_char(m.group()), fval)
-                fval = re.sub(r'[{}]', '', fval)
+                if "{" in fval or "}" in fval:
+                    # Strip simple LaTeX accents: {\'e} → e, {\"{o}} → o
+                    fval = re.sub(r'\{\\[^}]{1,6}\}', lambda m: _latex_char(m.group()), fval)
+                    fval = re.sub(r'[{}]', '', fval)
                 record[fname] = fval
 
-            records.append(record)
-
-        return records
+            yield record
 
     # ── Daily pipeline mode: keyword search ───────────────────────────────────
 
