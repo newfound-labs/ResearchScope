@@ -67,12 +67,11 @@ def _completeness(paper: Paper) -> int:
     return score
 
 
-def _similarity(a: str, b: str) -> float:
-    wa = set(a.split())
-    wb = set(b.split())
+def _similarity(wa: set[str], wb: set[str]) -> float:
     if not wa or not wb:
         return 0.0
-    return len(wa & wb) / len(wa | wb)
+    shared = len(wa & wb)
+    return shared / (len(wa) + len(wb) - shared)
 
 
 def _merge(winner: Paper, loser: Paper) -> Paper:
@@ -121,14 +120,15 @@ class Deduplicator:
         # inverted index: title-bigram → [kept paper indices].  For each new
         # paper we only compare against kept papers that share ≥1 bigram with
         # it — typically ≪1% of the corpus, giving near-O(n) performance.
-        normalised = [_normalise_title(p.title) for p in result]
+        terms: list[set[str]] = []
 
         # bigram → list of indices already in `kept`
         bigram_idx: dict[tuple[str, str], list[int]] = defaultdict(list)
         kept: list[int] = []
 
         for i in range(len(result)):
-            words = normalised[i].split()
+            words = _normalise_title(result[i].title).split()
+            terms.append(set(words))
             # Build bigrams; fall back to unigrams for very short titles
             bigrams: list[tuple[str, str]] = (
                 [(words[k], words[k + 1]) for k in range(len(words) - 1)]
@@ -144,7 +144,7 @@ class Deduplicator:
             # Check Jaccard only against candidates
             best_match: int | None = None
             for j in candidates:
-                if _similarity(normalised[i], normalised[j]) >= self.threshold:
+                if _similarity(terms[i], terms[j]) >= self.threshold:
                     best_match = j
                     break
 
