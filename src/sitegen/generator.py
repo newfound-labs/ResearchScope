@@ -117,6 +117,10 @@ class SiteGenerator:
         # Mirror into site/data/ so Pages always has the latest data
         self._mirror_to_site(output_dir)
 
+        if not os.environ.get("RAILWAY_DATABASE_URL", "").strip() and not os.environ.get("HF_TOKEN", "").strip():
+            log.info("No remote storage configured. Skipping Railway and Hugging Face sync.")
+            return
+
         paper_dicts = [p.to_dict() for p in papers]
 
         # Sync to Railway PostgreSQL (used by FastAPI backend)
