@@ -147,6 +147,7 @@ class Aggregator:
         papers_by_id: dict[str, Paper] = {p.id: p for p in papers}
 
         for paper in papers:
+            affiliations = _affiliations_from_paper(paper)
             for name in paper.authors:
                 aid = _author_slug(name)
                 if not aid:
@@ -168,7 +169,7 @@ class Aggregator:
                 if venue:
                     author.conference_counts[venue] = author.conference_counts.get(venue, 0) + 1
 
-                for aff in _affiliations_from_paper(paper):
+                for aff in affiliations:
                     if aff and aff not in author.affiliations:
                         author.affiliations.append(aff)
                     lab = _match_lab(aff)
