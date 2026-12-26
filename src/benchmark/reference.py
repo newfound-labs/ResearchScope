@@ -18,7 +18,9 @@ Those venues fall back to a pooled tier reference; see `fit_corpus`.
 from __future__ import annotations
 
 import json
+from bisect import bisect_left, bisect_right
 from dataclasses import dataclass, field
+from math import isnan
 from pathlib import Path
 
 import numpy as np
@@ -66,9 +68,13 @@ class Reference:
         grid = self.quantiles.get(feature)
         if not grid:
             raise KeyError(f"no reference for feature {feature!r}")
-        arr = np.asarray(grid)
-        lo = float(np.searchsorted(arr, value, side="left"))
-        hi = float(np.searchsorted(arr, value, side="right"))
+        if isnan(value) or isnan(grid[-1]):
+            arr = np.asarray(grid)
+            lo = float(np.searchsorted(arr, value, side="left"))
+            hi = float(np.searchsorted(arr, value, side="right"))
+        else:
+            lo = bisect_left(grid, value)
+            hi = bisect_right(grid, value)
         return max(0.0, min(100.0, (lo + hi) / 2.0))
 
     def is_informative(self, feature: str) -> bool:
