@@ -16,12 +16,13 @@ Run automatically when HF_TOKEN env var is set.
 """
 from __future__ import annotations
 
-import io
 import json
 import logging
 import os
+from contextlib import ExitStack
 from datetime import datetime, timezone
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from typing import Any
 
 log = logging.getLogger(__name__)
@@ -144,11 +145,8 @@ def _load_all_papers() -> list[dict]:
     return list(seen.values())
 
 
-def _jsonl_bytes(rows: list[dict]) -> bytes:
-    buf = io.BytesIO()
-    for row in rows:
-        buf.write((json.dumps(row, ensure_ascii=False) + "\n").encode("utf-8"))
-    return buf.getvalue()
+def _jsonl_line(row: dict) -> bytes:
+    return (json.dumps(row, ensure_ascii=False) + "\n").encode("utf-8")
 
 
 # Waits between retries on 429. hf_hub already backs off for ~2 min internally
@@ -207,46 +205,52 @@ def push(papers: list[dict] | None = None) -> bool:
 
     today = datetime.now(timezone.utc).date()
 
-    # ── Raw split — combined `train` + per-source arxiv/conference/journal ──────
-    raw_rows = [_to_raw(p) for p in papers if p.get("title")]
-    log.info("[hf] pushing %d raw paper records …", len(raw_rows))
-    _upload_with_retry(
-        api,
-        path_or_fileobj=_jsonl_bytes(raw_rows),
-        path_in_repo="data/papers.jsonl",
-        commit_message=f"update papers.jsonl ({len(raw_rows):,} papers) [{today}]",
-    )
+    counts = {"arxiv": 0, "conference": 0, "journal": 0}
+    with TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        # Encode each paper once for both the combined and source splits.
+        with ExitStack() as stack:
+            combined = stack.enter_context((root / "papers.jsonl").open("wb"))
+            splits = {
+                name: stack.enter_context((root / f"papers_{name}.jsonl").open("wb"))
+                for name in counts
+            }
+            for paper in papers:
+                if not paper.get("title"):
+                    continue
+                row = _to_raw(paper)
+                name = _bucket(row)
+                line = _jsonl_line(row)
+                combined.write(line)
+                splits[name].write(line)
+                counts[name] += 1
 
-    # Per-source splits so users can load just arXiv, conference, or journal
-    # papers — `load_dataset(repo, "papers", split="journal")`. The combined
-    # `train` split above stays for backward compatibility.
-    buckets: dict[str, list[dict]] = {"arxiv": [], "conference": [], "journal": []}
-    for row in raw_rows:
-        buckets[_bucket(row)].append(row)
-    for name, rows in buckets.items():
-        log.info("[hf]   %s split → %d papers", name, len(rows))
+        n_raw = sum(counts.values())
+        sizes = {"papers": n_raw, **{f"papers_{k}": v for k, v in counts.items()}}
+        for stem, size in sizes.items():
+            path = root / f"{stem}.jsonl"
+            log.info("[hf] pushing %d papers to %s", size, path.name)
+            _upload_with_retry(
+                api, path_or_fileobj=str(path), path_in_repo=f"data/{path.name}",
+                commit_message=f"update {path.name} ({size:,} papers) [{today}]",
+            )
+            path.unlink()
+
+        path = root / "instruct.jsonl"
+        n_instruct = 0
+        with path.open("wb") as out:
+            for paper in papers:
+                for row in _to_instruct_rows(paper):
+                    out.write(_jsonl_line(row))
+                    n_instruct += 1
+        log.info("[hf] pushing %d instruction rows …", n_instruct)
+        today = datetime.now(timezone.utc).date()
         _upload_with_retry(
-            api,
-            path_or_fileobj=_jsonl_bytes(rows),
-            path_in_repo=f"data/papers_{name}.jsonl",
-            commit_message=f"update papers_{name}.jsonl ({len(rows):,} papers) [{today}]",
+            api, path_or_fileobj=str(path), path_in_repo="data/instruct.jsonl",
+            commit_message=f"update instruct.jsonl ({n_instruct:,} rows) [{today}]",
         )
 
-    # ── Instruction split ─────────────────────────────────────────────────────
-    instruct_rows = []
-    for p in papers:
-        instruct_rows.extend(_to_instruct_rows(p))
-    log.info("[hf] pushing %d instruction rows …", len(instruct_rows))
-    _upload_with_retry(
-        api,
-        path_or_fileobj=_jsonl_bytes(instruct_rows),
-        path_in_repo="data/instruct.jsonl",
-        commit_message=f"update instruct.jsonl ({len(instruct_rows):,} rows) [{datetime.now(timezone.utc).date()}]",
-    )
-
-    # ── Dataset card ──────────────────────────────────────────────────────────
-    _push_card(api, len(raw_rows), len(instruct_rows),
-               {k: len(v) for k, v in buckets.items()})
+    _push_card(api, n_raw, n_instruct, counts)
 
     log.info("[hf] push complete → https://huggingface.co/datasets/%s", _REPO_ID)
     return True
