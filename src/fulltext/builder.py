@@ -16,6 +16,7 @@ here), paper_score and citations.
 """
 from __future__ import annotations
 
+import http.client
 import json
 import logging
 import time
@@ -100,11 +101,14 @@ def _pdf_size(url: str) -> int | None:
         return None
 
 
-def _download_pdf(url: str) -> bytes | None:
+def _download_pdf(url: str, max_bytes: int) -> bytes | None:
     try:
         req = urllib.request.Request(url, headers={"User-Agent": _UA})
         with urllib.request.urlopen(req, timeout=_DOWNLOAD_TIMEOUT) as r:
-            return r.read()
+            data = r.read(max(0, max_bytes) + 1)
+            if len(data) <= max_bytes and getattr(r, "length", None):
+                raise http.client.IncompleteRead(data, r.length)
+            return data
     except Exception as exc:
         log.warning("[fulltext] download failed %s: %s", url, exc)
         return None
@@ -141,11 +145,11 @@ def build_rows(paper: dict, max_pdf_bytes: int = _MAX_PDF_BYTES) -> list[dict]:
         log.info("[fulltext] skip oversized PDF (%d bytes, HEAD): %s",
                  head_size, paper.get("id"))
         return []
-    pdf = _download_pdf(url)
+    pdf = _download_pdf(url, max_pdf_bytes)
     if not pdf:
         return []
     if len(pdf) > max_pdf_bytes:
-        log.info("[fulltext] skip oversized PDF (%d bytes): %s",
+        log.info("[fulltext] skip oversized PDF (at least %d bytes): %s",
                  len(pdf), paper.get("id"))
         return []
     tei = process_fulltext(pdf)
