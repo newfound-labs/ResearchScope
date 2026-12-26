@@ -48,11 +48,11 @@ No PostgreSQL database, API key or `.env` file is needed.
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt -r backend/requirements.txt pytest
-python -m pytest tests/ --ignore=tests/test_storage.py -q
+python -m pytest tests/ -q
 ```
 
-`tests/test_storage.py` covers the CLI prototype and needs `tinydb`. To run it too, install the
-prototype with `pip install -e ".[dev]"`. Note that `pip install -e .` installs only the
+`tests/test_storage.py` covers the CLI prototype and is skipped when `tinydb` is missing. To run
+it too, install the prototype with `pip install -e ".[dev]"`. Note that `pip install -e .` installs only the
 `researchscope/` prototype, not the pipeline's dependencies.
 
 ### 4. Branch
@@ -75,7 +75,7 @@ git checkout -b fix/short-description
 - Run the suite as in [Getting Started](#3-install-and-run-the-tests):
 
   ```bash
-  python -m pytest tests/ --ignore=tests/test_storage.py -q
+  python -m pytest tests/ -q
   ```
 
 - Aim for at least 80 % coverage on new code.
