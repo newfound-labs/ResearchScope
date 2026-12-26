@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import re
 from datetime import datetime, timezone
+from heapq import nlargest
 
 from src.content.llm_cache import LLMFieldCache
 from src.normalization.schema import Author, Lab, Paper, ResearchGap, Topic
@@ -253,12 +254,8 @@ class EditorialQueue:
         arxiv_papers = [p for p in papers if p.venue in self._ARXIV_VENUES]
         pool = arxiv_papers if arxiv_papers else papers  # fallback if empty
 
-        # Sort for selection
-        by_score    = sorted(pool, key=lambda p: -p.paper_score)
-        by_content  = sorted(pool, key=lambda p: -p.content_potential_score)
-        by_surprise = sorted(pool, key=lambda p: -(p.score_breakdown.get("content_potential", {}).get("surprise", 0)))
-
-        top5 = [self._paper_stub(p) for p in by_score[:5]]
+        by_score = nlargest(5, pool, key=lambda p: p.paper_score)
+        top5 = [self._paper_stub(p) for p in by_score]
         underrated = self._pick_underrated(pool)
         breakout_author = self._pick_breakout_author(authors)
         rising_lab = self._pick_rising_lab(labs)
