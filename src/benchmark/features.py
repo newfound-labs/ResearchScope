@@ -16,7 +16,7 @@ hard cases, which the guard list below covers.
 from __future__ import annotations
 
 import re
-from statistics import mean, pstdev
+from statistics import pstdev
 
 # ── Lexicons ────────────────────────────────────────────────────────────────
 
@@ -144,11 +144,11 @@ def extract_features(text: str) -> dict[str, float]:
         return dict.fromkeys(FEATURE_NAMES, 0.0)
 
     sentences = split_sentences(text)
-    words = _WORD.findall(text)
-    lowered = [w.lower() for w in words]
-    n_words = len(words)
-
-    sent_lens = [len(_WORD.findall(s)) for s in sentences] or [0]
+    tokens = [_WORD.findall(s) for s in sentences]
+    sent_lens = [len(row) for row in tokens]
+    lowered = [word.lower() for row in tokens for word in row]
+    n_words = len(lowered)
+    mean_len = n_words / len(sentences) if sentences else 0.0
     paragraphs = [p for p in re.split(r"\n\s*\n", text) if p.strip()]
 
     numeric_sentences = sum(1 for s in sentences if _NUMBER.search(s))
@@ -156,18 +156,16 @@ def extract_features(text: str) -> dict[str, float]:
     return {
         "n_words": float(n_words),
         "n_sentences": float(len(sentences)),
-        "mean_sentence_words": (
-            float(round(mean(sent_lens), 3)) if sent_lens else 0.0
-        ),
+        "mean_sentence_words": round(mean_len, 3),
         # Rhythm: how uniform the sentence lengths are. Near-zero reads as
         # monotonous, very high as uneven pacing.
         "sentence_len_cv": (
-            float(round(pstdev(sent_lens) / mean(sent_lens), 4))
-            if len(sent_lens) > 1 and mean(sent_lens) else 0.0
+            float(round(pstdev(sent_lens) / mean_len, 4))
+            if len(sent_lens) > 1 and mean_len else 0.0
         ),
         "n_paragraphs": float(len(paragraphs)),
         "mean_word_chars": (
-            float(round(mean(len(w) for w in words), 3)) if words else 0.0
+            round(sum(map(len, lowered)) / n_words, 3) if n_words else 0.0
         ),
         "type_token_ratio": (
             float(round(len(set(lowered)) / n_words, 4)) if n_words else 0.0
