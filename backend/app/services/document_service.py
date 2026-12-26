@@ -284,9 +284,8 @@ def count_tokens(text: str) -> int:
     return len(tiktoken.get_encoding("cl100k_base").encode(text))
 
 
-def _split_by_tokens(text: str, target: int, overlap: int) -> list[str]:
+def _split_tokens(tokens: list[int], target: int, overlap: int) -> list[str]:
     encoding = tiktoken.get_encoding("cl100k_base")
-    tokens = encoding.encode(text)
     if not tokens:
         return []
     chunks: list[str] = []
@@ -391,7 +390,12 @@ def chunk_structured_pages(
             child_type = (
                 "table" if has_table else "figure" if has_figure else "paragraph"
             )
-            for parent_text in _split_by_tokens(text, parent_tokens, 0):
+            encoding = tiktoken.get_encoding("cl100k_base")
+            tokens = encoding.encode(text)
+            for parent_text in _split_tokens(tokens, parent_tokens, 0):
+                parent_ids = (
+                    tokens if parent_text == text else encoding.encode(parent_text)
+                )
                 parent_index = index
                 chunks.append(
                     ExtractedChunk(
@@ -401,13 +405,13 @@ def chunk_structured_pages(
                         content=parent_text,
                         section=section,
                         content_type="parent",
-                        token_count=count_tokens(parent_text),
+                        token_count=len(parent_ids),
                         bounding_box=box,
                     )
                 )
                 index += 1
-                for child_text in _split_by_tokens(
-                    parent_text, child_tokens, overlap_tokens
+                for child_text in _split_tokens(
+                    parent_ids, child_tokens, overlap_tokens
                 ):
                     chunks.append(
                         ExtractedChunk(
@@ -418,7 +422,11 @@ def chunk_structured_pages(
                             section=section,
                             parent_chunk_index=parent_index,
                             content_type=child_type,
-                            token_count=count_tokens(child_text),
+                            token_count=(
+                                len(parent_ids)
+                                if child_text == parent_text
+                                else count_tokens(child_text)
+                            ),
                             bounding_box=box,
                         )
                     )
