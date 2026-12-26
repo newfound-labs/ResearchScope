@@ -123,7 +123,7 @@ class Paper:
 
     @classmethod
     def from_dict(cls, data: dict[str, Any]) -> "Paper":
-        known = {f for f in cls.__dataclass_fields__}  # type: ignore[attr-defined]
+        known = cls.__dataclass_fields__  # type: ignore[attr-defined]
         # handle legacy "url" field
         if "url" in data and "paper_url" not in data:
             data = dict(data, paper_url=data["url"])
@@ -174,7 +174,7 @@ class Author:
 
     @classmethod
     def from_dict(cls, data: dict[str, Any]) -> "Author":
-        known = {f for f in cls.__dataclass_fields__}  # type: ignore[attr-defined]
+        known = cls.__dataclass_fields__  # type: ignore[attr-defined]
         if "id" in data and "author_id" not in data:
             data = dict(data, author_id=data["id"])
         if "top_topics" in data and "topics" not in data:
@@ -218,7 +218,7 @@ class Lab:
 
     @classmethod
     def from_dict(cls, data: dict[str, Any]) -> "Lab":
-        known = {f for f in cls.__dataclass_fields__}  # type: ignore[attr-defined]
+        known = cls.__dataclass_fields__  # type: ignore[attr-defined]
         if "id" in data and "lab_id" not in data:
             data = dict(data, lab_id=data["id"])
         filtered = {k: v for k, v in data.items() if k in known}
@@ -246,7 +246,7 @@ class University:
 
     @classmethod
     def from_dict(cls, data: dict[str, Any]) -> "University":
-        known = {f for f in cls.__dataclass_fields__}  # type: ignore[attr-defined]
+        known = cls.__dataclass_fields__  # type: ignore[attr-defined]
         filtered = {k: v for k, v in data.items() if k in known}
         return cls(**filtered)
 
@@ -274,7 +274,7 @@ class Topic:
 
     @classmethod
     def from_dict(cls, data: dict[str, Any]) -> "Topic":
-        known = {f for f in cls.__dataclass_fields__}  # type: ignore[attr-defined]
+        known = cls.__dataclass_fields__  # type: ignore[attr-defined]
         filtered = {k: v for k, v in data.items() if k in known}
         return cls(**filtered)
 
@@ -313,7 +313,7 @@ class ResearchGap:
 
     @classmethod
     def from_dict(cls, data: dict[str, Any]) -> "ResearchGap":
-        known = {f for f in cls.__dataclass_fields__}  # type: ignore[attr-defined]
+        known = cls.__dataclass_fields__  # type: ignore[attr-defined]
         if "id" in data and "gap_id" not in data:
             data = dict(data, gap_id=data["id"])
         if "source_paper_ids" in data and "evidence_paper_ids" not in data:
