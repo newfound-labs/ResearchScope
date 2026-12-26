@@ -4,10 +4,11 @@ import json
 import math
 import os
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, fields
 
 from sqlalchemy import func, select, text
 from sqlalchemy.ext.asyncio import AsyncSession
+from sqlalchemy.orm import load_only
 
 from app.database import PGVECTOR_INDEX_DIMENSIONS
 from app.models import PaperChunk
@@ -71,12 +72,17 @@ def _embedding_parameter(
     return normalized
 
 
+_RESULT_COLUMNS = tuple(getattr(PaperChunk, f.name) for f in fields(RetrievedChunk))
+_CHUNKS = select(PaperChunk).options(load_only(*_RESULT_COLUMNS))
+
+
 def _semantic_search_statement(
     *, dimensions: int, pgvector: bool, filter_model: bool
 ):
     if not 1 <= dimensions <= 3072:
         raise ValueError("embedding dimensions must be between 1 and 3072")
     model_filter = "AND pc.embedding_model = :embedding_model" if filter_model else ""
+    columns = ", ".join(f"pc.{column.name}" for column in _RESULT_COLUMNS)
     if pgvector:
         # Only the index width can use the typed cast; anything else must fall
         # back to an untyped vector, which cannot hit the HNSW index.
@@ -90,7 +96,7 @@ def _semantic_search_statement(
             f"CAST(:query_embedding AS {vector_type})"
         )
         sql = f"""
-            SELECT pc.*
+            SELECT {columns}
             FROM paper_chunks AS pc
             WHERE pc.paper_id = :paper_id
               AND pc.content_type != 'parent'
@@ -102,7 +108,7 @@ def _semantic_search_statement(
         """
     else:
         sql = f"""
-            SELECT pc.*
+            SELECT {columns}
             FROM paper_chunks AS pc
             CROSS JOIN LATERAL (
                 SELECT
@@ -125,7 +131,7 @@ def _semantic_search_statement(
             ORDER BY similarity.score DESC NULLS LAST, pc.id
             LIMIT :semantic_limit
         """
-    return select(PaperChunk).from_statement(text(sql))
+    return _CHUNKS.from_statement(text(sql))
 
 
 async def _pgvector_available(db: AsyncSession) -> bool:
@@ -178,7 +184,7 @@ async def retrieve_full_context(
     rows = list(
         (
             await db.execute(
-                select(PaperChunk)
+                _CHUNKS
                 .where(
                     PaperChunk.paper_id == paper_id,
                     PaperChunk.content_type == "parent",
@@ -193,7 +199,7 @@ async def retrieve_full_context(
         rows = list(
             (
                 await db.execute(
-                    select(PaperChunk)
+                    _CHUNKS
                     .where(PaperChunk.paper_id == paper_id)
                     .order_by(PaperChunk.chunk_index)
                 )
@@ -230,7 +236,7 @@ async def retrieve_chunks(
     lexical = list(
         (
             await db.execute(
-                select(PaperChunk)
+                _CHUNKS
                 .where(
                     PaperChunk.paper_id == paper_id,
                     PaperChunk.content_type != "parent",
@@ -279,7 +285,7 @@ async def retrieve_chunks(
         fallback = list(
             (
                 await db.execute(
-                    select(PaperChunk)
+                    _CHUNKS
                     .where(
                         PaperChunk.paper_id == paper_id,
                         PaperChunk.content_type != "parent",
@@ -308,7 +314,7 @@ async def retrieve_chunks(
         parents = list(
             (
                 await db.execute(
-                    select(PaperChunk)
+                    _CHUNKS
                     .where(
                         PaperChunk.paper_id == paper_id,
                         PaperChunk.chunk_index.in_(parent_indexes),
@@ -336,7 +342,7 @@ async def retrieve_chunks(
         neighbors = list(
             (
                 await db.execute(
-                    select(PaperChunk)
+                    _CHUNKS
                     .where(
                         PaperChunk.paper_id == paper_id,
                         PaperChunk.content_type != "parent",
