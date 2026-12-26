@@ -133,17 +133,14 @@ class TopicClusterer:
                 tag_to_papers.setdefault(tag, []).append(paper)
 
         topics: list[Topic] = []
-        all_tags = list(tag_to_papers.keys())
+        top_tags = sorted(tag_to_papers, key=lambda t: -len(tag_to_papers[t]))[:6]
 
         for tag, tag_papers in tag_to_papers.items():
             level = _TOPIC_DIFFICULTY.get(tag, "L2")
             diff_label = _LEVEL_TO_LABEL.get(level, "intermediate")
 
-            # related topics by paper-count proximity
-            related = sorted(
-                [t for t in all_tags if t != tag],
-                key=lambda t: -len(tag_to_papers[t])
-            )[:5]
+            # Keep one spare in case this topic is itself in the top five.
+            related = [t for t in top_tags if t != tag][:5]
 
             # starter pack: L1/L2 papers sorted by read_first_score
             starter = sorted(
