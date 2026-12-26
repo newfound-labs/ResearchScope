@@ -171,6 +171,11 @@ _SUPERSEDES: dict[str, list[str]] = {
 _COMPILED_TAGS: list[tuple[re.Pattern[str], str]] = [
     (re.compile(p, re.IGNORECASE), tag) for p, tag in _BUILTIN_RULES
 ]
+# Lowercase patterns can search an ASCII string folded once for all rules.
+_ASCII_TAGS = [
+    (re.compile(p.pattern) if p.pattern.islower() else p, tag)
+    for p, tag in _COMPILED_TAGS
+]
 
 
 # ── Paper-type rules ──────────────────────────────────────────────────────────
@@ -204,7 +209,11 @@ class PaperTagger:
         haystack = f"{paper.title} {paper.abstract}"
         existing = set(paper.tags)
 
-        for pattern, tag_name in _COMPILED_TAGS:
+        rules = _COMPILED_TAGS
+        if haystack.isascii():
+            haystack = haystack.lower()
+            rules = _ASCII_TAGS
+        for pattern, tag_name in rules:
             if tag_name not in existing and pattern.search(haystack):
                 existing.add(tag_name)
 
