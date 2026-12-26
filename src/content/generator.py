@@ -148,7 +148,7 @@ class ContentGenerator:
     def _one_liner(self, paper: Paper) -> str:
         if cached := self._cached(paper, "one_line_takeaway"):
             return cached
-        contribution = self._key_contribution(paper)
+        contribution = paper.key_contribution
         if contribution:
             return _truncate(contribution, 120)
         return _truncate(paper.title, 120)
@@ -176,15 +176,15 @@ class ContentGenerator:
     # ── Creator formats ───────────────────────────────────────────────────────
 
     def _tweet_thread(self, paper: Paper) -> str:
-        hook = self._hook(paper)
-        one_liner = self._one_liner(paper)
-        caveat = self._biggest_caveat(paper)
+        hook = paper.content_hook
+        one_liner = paper.one_line_takeaway
+        caveat = paper.biggest_caveat
         authors_str = ", ".join(paper.authors[:3]) + (" et al." if len(paper.authors) > 3 else "")
         url = paper.paper_url or paper.pdf_url or ""
         return (
             f"🧵 1/ {hook}\n\n"
             f"2/ Key finding: {one_liner}\n\n"
-            f"3/ Why it matters: {self._why_it_matters(paper)}\n\n"
+            f"3/ Why it matters: {paper.why_it_matters}\n\n"
             f"4/ Main caveat: {caveat}\n\n"
             f"5/ Paper: {paper.title}\n"
             f"Authors: {authors_str}\n"
@@ -192,14 +192,14 @@ class ContentGenerator:
         )
 
     def _linkedin_post(self, paper: Paper) -> str:
-        hook = self._hook(paper)
-        why = self._why_it_matters(paper)
+        hook = paper.content_hook
+        why = paper.why_it_matters
         url = paper.paper_url or paper.pdf_url or ""
         tags = " ".join(f"#{t.replace(' ', '').replace('/', '')}" for t in paper.tags[:4])
         return (
             f"{hook}\n\n"
             f"{why}\n\n"
-            f"Key contribution: {self._one_liner(paper)}\n\n"
+            f"Key contribution: {paper.one_line_takeaway}\n\n"
             f"Read the paper: {paper.title}\n{url}\n\n"
             f"{tags}"
         )
@@ -211,20 +211,20 @@ class ContentGenerator:
         return (
             f"**{paper.title}** ({venue_year})\n\n"
             f"{summary}\n\n"
-            f"*Why it matters:* {self._why_it_matters(paper)}\n\n"
+            f"*Why it matters:* {paper.why_it_matters}\n\n"
             f"[Read the paper →]({url})"
         )
 
     def _video_script(self, paper: Paper) -> str:
         return (
             f"## Video Script Outline: {paper.title}\n\n"
-            f"**Hook (0–15s):** {self._hook(paper)}\n\n"
+            f"**Hook (0–15s):** {paper.content_hook}\n\n"
             f"**Problem (15–45s):** What gap does this paper address?\n"
-            f"{self._biggest_caveat(paper)}\n\n"
-            f"**Solution (45–90s):** {self._key_contribution(paper)}\n\n"
-            f"**Why it matters (90–120s):** {self._why_it_matters(paper)}\n\n"
-            f"**Key result (120–150s):** {self._one_liner(paper)}\n\n"
-            f"**Caveats (150–180s):** {self._biggest_caveat(paper)}\n\n"
+            f"{paper.biggest_caveat}\n\n"
+            f"**Solution (45–90s):** {paper.key_contribution}\n\n"
+            f"**Why it matters (90–120s):** {paper.why_it_matters}\n\n"
+            f"**Key result (120–150s):** {paper.one_line_takeaway}\n\n"
+            f"**Caveats (150–180s):** {paper.biggest_caveat}\n\n"
             f"**Call to action (180–210s):** Read the full paper and try it yourself.\n"
             f"Link: {paper.paper_url or paper.pdf_url or ''}"
         )
