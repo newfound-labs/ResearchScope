@@ -91,18 +91,22 @@ def snapshot(out_path: Path,
     out_path.parent.mkdir(parents=True, exist_ok=True)
     existing = 0
     if resume and out_path.exists():
-        with out_path.open() as fh:
-            existing = sum(1 for _ in fh)
+        with out_path.open("r+b") as fh:
+            page_end = 0
+            for line in fh:
+                if not line.endswith(b"\n"):
+                    break
+                existing += 1
+                if existing % PAGE_SIZE == 0:
+                    page_end = fh.tell()
+            # A torn last row can otherwise look like the end of a page.
+            if fh.tell() != page_end:
+                fh.truncate(page_end)
     start_page = existing // PAGE_SIZE + 1
     if existing:
         log.info("resuming: %d rows present, restarting at page %d",
                  existing, start_page)
-        # Drop a partial trailing page so pagination stays aligned.
-        keep = (start_page - 1) * PAGE_SIZE
-        if existing != keep:
-            lines = out_path.read_text().splitlines()[:keep]
-            out_path.write_text("\n".join(lines) + ("\n" if lines else ""))
-            existing = keep
+        existing -= existing % PAGE_SIZE
 
     written = existing
     with out_path.open("a") as fh:
