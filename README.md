@@ -138,7 +138,7 @@ Live countdowns to top CS conference deadlines — filter by area, track abstrac
 │  src/pipeline.py — 11 stages                                         │
 │    ├── connectors/   arXiv · OpenAlex · ACL · OpenReview · PMLR     │
 │    │                 CVF · Semantic Scholar                           │
-│    ├── dedup/        Jaccard title-similarity dedup                   │
+│    ├── dedup/        arXiv-ID + title-Jaccard dedup (embeddings opt.)│
 │    ├── tagging/      80+ topic tags + paper_type                     │
 │    ├── difficulty/   L1–L4 reading level                             │
 │    ├── scoring/      4 scores + author momentum                      │
@@ -291,6 +291,7 @@ config/                          # venue, topic and scoring configuration
   venues.yaml                    # conferences and journals registry
   topics.yaml                    # topic taxonomy
   weights.yaml                   # scoring weights
+  dedup.yaml                     # dedup method (jaccard, or optional embeddings)
 data/                            # pipeline output directory and benchmark data
 docs/                            # screenshots and demos
 researchscope/                   # standalone CLI prototype published on PyPI
@@ -398,6 +399,31 @@ Chat semantic ranking runs inside PostgreSQL. Standard Railway PostgreSQL uses
 the compatible `REAL[]` cosine query; a Railway pgvector database automatically
 adds an HNSW index for the default 256-dimension embeddings without rewriting or
 deleting existing embedding data.
+
+### Semantic dedup (optional, off by default)
+
+Stage 2 merges papers that share an arXiv ID, then papers whose normalised titles
+have a word-set Jaccard similarity of at least 0.85. That misses retitled or
+paraphrased versions. An embedding matcher can replace the title check; it is
+switched off by default and nothing changes unless you turn it on:
+
+```bash
+pip install -r requirements-embeddings.txt   # adds sentence-transformers (and torch)
+```
+
+then in `config/dedup.yaml` set `method: embedding`. The other keys there choose the
+model (`model`), the cosine threshold (`threshold`), what is embedded (`text: title`
+or `title+abstract`) and the blocking limits (`year_window`, `max_block`). Each paper
+is compared only with papers that share a title bigram or the same first-author
+surname within `year_window` years (at most `max_block` of them), not with the whole
+corpus. Embeddings are cached in `data/dedup_embeddings.npz` by paper id and a hash
+of the model and text, so unchanged papers are not re-embedded.
+
+If `sentence-transformers` is not installed, the model cannot be loaded, or encoding
+fails, the pipeline logs one warning and uses the Jaccard path. CI does not install
+the extra. The default model and threshold have not yet been measured: the embedding
+path with a real model has not been run, and both values should be tuned on the
+labelled pair set (#69) before the flag is switched on.
 
 ---
 

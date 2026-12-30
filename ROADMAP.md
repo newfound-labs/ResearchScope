@@ -70,7 +70,7 @@ place to start contributing; see [CONTRIBUTING.md](CONTRIBUTING.md) and the
 ## v0.3 — Semantic Intelligence
 
 - [ ] **Sentence-transformer embeddings** for semantic dedup and clustering
-  - Replace Jaccard with cosine similarity
+  - Replace Jaccard with cosine similarity — optional matcher behind `config/dedup.yaml` (`method: embedding`), off by default; evaluation on the #69 pair set still to do
   - Better topic clustering beyond keywords
 - [ ] **Citation network** via Semantic Scholar API
   - Real citation counts
@@ -146,7 +146,7 @@ place to start contributing; see [CONTRIBUTING.md](CONTRIBUTING.md) and the
 ## Known Limitations
 
 - Affiliation extraction is heuristic (keyword matching) — no ground-truth author-institution database
-- Deduplication matches arXiv IDs first, then title Jaccard similarity — may miss paraphrased titles (embeddings planned for v0.3)
+- Deduplication matches arXiv IDs first, then title Jaccard similarity — may miss paraphrased titles. An optional embedding matcher exists (`config/dedup.yaml`, `method: embedding`), but it is off by default and its model and threshold have not been evaluated yet
 - All tagging and difficulty are rule-based — LLM enrichment planned for v0.4
 - ACL search API availability is not guaranteed — falls back gracefully to empty
 - No persistent state between pipeline runs (each run is a full refresh)

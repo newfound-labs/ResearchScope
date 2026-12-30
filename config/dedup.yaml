@@ -1,0 +1,22 @@
+# Deduplication settings (stage 2 of src/pipeline.py). See src/dedup/semantic.py.
+#
+# Pass 1 (shared arXiv ID) always runs first and is not configured here.
+# Pass 2 compares the remaining papers by title:
+#   method: jaccard    word-set Jaccard of normalised titles (default; same as before)
+#   method: embedding  cosine similarity of sentence embeddings. Needs
+#                      `pip install -r requirements-embeddings.txt`; if the library
+#                      or model is missing, the run logs a warning and uses jaccard.
+dedup:
+  method: jaccard
+  jaccard_threshold: 0.85
+
+  # Used only when method: embedding.
+  # The model and threshold are placeholders: neither has been measured yet.
+  # Tune them on the labelled pair set from issue #69 before switching the flag on.
+  model: sentence-transformers/all-MiniLM-L6-v2
+  threshold: 0.90            # cosine similarity at or above this merges
+  text: title+abstract       # title | title+abstract
+  year_window: 1             # author block: compare papers at most this many years apart
+  max_block: 200             # author block: at most this many kept papers per first author
+  batch_size: 64
+  cache_path: data/dedup_embeddings.npz   # "" disables the on-disk cache

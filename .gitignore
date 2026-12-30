@@ -220,3 +220,6 @@ data/sections.jsonl
 data/benchmark/*.jsonl
 data/benchmark/*.npz
 scripts/llm_enrich/kaggle_build/
+
+# Semantic dedup embedding cache (config/dedup.yaml cache_path)
+data/dedup_embeddings.npz

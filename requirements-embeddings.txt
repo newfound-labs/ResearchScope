@@ -1,0 +1,6 @@
+# Optional: semantic dedup (config/dedup.yaml, method: embedding).
+# Not installed by CI or by requirements.txt. Pulls in torch (CPU wheels are
+# about 200 MB; install torch from https://download.pytorch.org/whl/cpu first
+# to avoid the CUDA build).
+-r requirements.txt
+sentence-transformers>=2.7

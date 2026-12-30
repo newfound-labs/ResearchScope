@@ -43,6 +43,7 @@ from src.connectors.pmlr_connector import PMLRConnector
 from src.connectors.semantic_scholar_connector import SemanticScholarConnector
 from src.content.generator import ContentGenerator, EditorialQueue
 from src.dedup.deduplicator import Deduplicator
+from src.dedup.semantic import load_dedup_config
 from src.difficulty.assessor import DifficultyAssessor
 from src.gaps.gap_extractor import GapExtractor
 from src.normalization.schema import Paper
@@ -602,7 +603,7 @@ def run_pipeline(
 
     # ── Stage 2: Dedup ────────────────────────────────────────────────────────
     log.info("Stage 2/11 — Deduplicating …")
-    deduplicator = Deduplicator()
+    deduplicator = Deduplicator.from_config(load_dedup_config())
     papers = deduplicator.deduplicate(all_papers)
     log.info("  %d papers after dedup", len(papers))
 

@@ -2,5 +2,8 @@ arxiv>=2.1.0
 requests>=2.31.0
 pyyaml>=6.0
 scikit-learn>=1.4
+numpy>=1.26
 psycopg2-binary>=2.9
 huggingface_hub>=0.23
+
+# Optional: semantic dedup embeddings -> pip install -r requirements-embeddings.txt

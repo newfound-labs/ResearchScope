@@ -7,6 +7,9 @@ Two-pass strategy:
   2. Title Jaccard similarity — catches remaining near-duplicates where no
      shared arXiv ID exists (e.g. two conference versions, or an ACL paper
      that was never on arXiv).
+     Optionally (``config/dedup.yaml``, ``method: embedding``) the title check
+     is replaced by cosine similarity of sentence embeddings; see
+     ``src/dedup/semantic.py``. Off by default, with Jaccard as the fallback.
 
 When two papers are merged we keep the one with the richer metadata, but
 always prefer a non-arXiv venue/rank when merging an arXiv preprint with
@@ -14,11 +17,20 @@ its accepted conference version.
 """
 from __future__ import annotations
 
+import logging
 import re
 import unicodedata
 from collections import defaultdict
 
+from src.dedup.semantic import (
+    DedupConfig,
+    EmbeddingMatcher,
+    Encoder,
+    load_sentence_transformer,
+)
 from src.normalization.schema import Paper
+
+log = logging.getLogger(__name__)
 
 # ── Helpers ───────────────────────────────────────────────────────────────────
 
@@ -91,8 +103,43 @@ def _merge(winner: Paper, loser: Paper) -> Paper:
 class Deduplicator:
     """Remove duplicate / near-duplicate papers from a list."""
 
-    def __init__(self, threshold: float = 0.85) -> None:
+    def __init__(
+        self, threshold: float = 0.85, matcher: EmbeddingMatcher | None = None
+    ) -> None:
         self.threshold = threshold
+        # None = title Jaccard in pass 2 (default); else cosine via the matcher
+        self.matcher = matcher
+
+    @classmethod
+    def from_config(
+        cls, cfg: DedupConfig | None = None, encoder: Encoder | None = None
+    ) -> Deduplicator:
+        """Build from ``config/dedup.yaml`` settings, falling back to Jaccard.
+
+        With ``method: jaccard`` (the default) this equals ``Deduplicator()``.
+        With ``method: embedding`` the injected ``encoder`` is used, or the
+        configured sentence-transformers model is loaded; if that fails the
+        deduplicator logs once and uses Jaccard.
+        """
+        cfg = cfg or DedupConfig()
+        if cfg.method != "embedding":
+            return cls(cfg.jaccard_threshold)
+        if encoder is None:
+            encoder = load_sentence_transformer(cfg.model, cfg.batch_size)
+        if encoder is None:
+            return cls(cfg.jaccard_threshold)
+        return cls(cfg.jaccard_threshold, EmbeddingMatcher.from_config(cfg, encoder))
+
+    def _prepared_matcher(self, papers: list[Paper]) -> EmbeddingMatcher | None:
+        """Embed ``papers`` for pass 2; on any encoder failure, use Jaccard."""
+        if self.matcher is None:
+            return None
+        try:
+            self.matcher.prepare(papers)
+        except Exception as exc:  # noqa: BLE001 - dedup must not fail the run
+            log.warning("[dedup] embedding failed (%s); using Jaccard", exc)
+            return None
+        return self.matcher
 
     def deduplicate(self, papers: list[Paper]) -> list[Paper]:
         # ── Pass 1: exact arXiv-ID match ──────────────────────────────────────
@@ -120,6 +167,7 @@ class Deduplicator:
         # paper we only compare against kept papers that share ≥1 bigram with
         # it — typically ≪1% of the corpus, giving near-O(n) performance.
         terms: list[set[str]] = []
+        matcher = self._prepared_matcher(result)
 
         # bigram → list of indices already in `kept`
         bigram_idx: dict[tuple[str, str], list[int]] = defaultdict(list)
@@ -142,13 +190,18 @@ class Deduplicator:
 
             # Check Jaccard only against candidates
             best_match: int | None = None
-            for j in candidates:
-                if _similarity(terms[i], terms[j]) >= self.threshold:
-                    best_match = j
-                    break
+            if matcher is not None:
+                best_match = matcher.best_match(i, candidates)
+            else:
+                for j in candidates:
+                    if _similarity(terms[i], terms[j]) >= self.threshold:
+                        best_match = j
+                        break
 
             if best_match is None:
                 kept.append(i)
+                if matcher is not None:
+                    matcher.keep(i)
                 for bg in set(bigrams):
                     bigram_idx[bg].append(i)
             else:
