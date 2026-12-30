@@ -103,6 +103,15 @@ function sourceBadge(paper) {
   return `<span class="badge badge-conf">${escHtml(paper.venue || src)}</span>`;
 }
 
+// ── Version timeline ("arXiv Mar 2025 → CVPR 2025") ────────────────────
+// Shown only for papers whose preprint and published versions were linked.
+function versionTimelineHtml(paper) {
+  const api = typeof window !== 'undefined' ? window.ResearchScopeVersions : null;
+  const text = api ? api.versionTimeline(paper) : '';
+  if (!text) return '';
+  return `<span class="paper-versions text-xs" title="Versions of this paper">${escHtml(text)}</span>`;
+}
+
 // ── Score bar ──────────────────────────────────────────────────────────
 function scoreBar(label, score, max = 10) {
   const pct = Math.round((score || 0) / max * 100);
@@ -153,6 +162,7 @@ function renderPaperCard(paper, opts = {}) {
         <p class="text-xs mt-1" style="color:var(--rs-muted)">
           ${escHtml(authors)}${escHtml(extra)} &middot; ${escHtml(paper.venue || '')} ${paper.year || ''}
         </p>
+        ${versionTimelineHtml(paper) ? `<p class="mt-1" style="color:var(--rs-muted)">${versionTimelineHtml(paper)}</p>` : ''}
       </div>
       <div class="flex gap-1 flex-shrink-0 flex-wrap">
         <span class="badge badge-score">${(+paper.paper_score || 0).toFixed(1)}</span>

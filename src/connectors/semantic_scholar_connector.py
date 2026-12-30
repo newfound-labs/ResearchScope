@@ -19,6 +19,7 @@ from datetime import datetime, timezone
 from typing import Any
 
 from src.connectors.base import BaseConnector
+from src.normalization.arxiv_ids import arxiv_canonical_id, bare_arxiv_id
 from src.normalization.schema import Paper
 
 log = logging.getLogger(__name__)
@@ -351,8 +352,12 @@ class SemanticScholarConnector(BaseConnector):
         fos  = rec.get("fieldsOfStudy") or []
         tags = [f for f in fos if isinstance(f, str)][:4]
 
+        # Keep the arXiv ID so dedup links this record to the arXiv preprint by ID
+        bare_arxiv = bare_arxiv_id(arxiv_id)
+
         return Paper(
             id=f"s2:{s2_id}",
+            canonical_id=arxiv_canonical_id(bare_arxiv) if bare_arxiv else "",
             source=self.source_name,
             source_type=source_type,
             title=title,

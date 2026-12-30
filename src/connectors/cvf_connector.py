@@ -21,6 +21,7 @@ from typing import Any
 from urllib.parse import urljoin, urlsplit
 
 from src.connectors.base import BaseConnector
+from src.normalization.arxiv_ids import arxiv_canonical_id, arxiv_id_from_url
 from src.normalization.schema import Paper
 
 log = logging.getLogger(__name__)
@@ -105,6 +106,8 @@ class _CVFListParser(HTMLParser):
             path = urlsplit(href).path
             if "/papers/" in path and path.lower().endswith(".pdf"):
                 self._pending_links["pdf_url"] = urljoin(f"{_BASE}/", href)
+            elif arxiv_id_from_url(href):
+                self._pending_links["arxiv_url"] = href
 
         elif tag == "input" and self._current is not None:
             name = attr_dict.get("name", "")
@@ -286,8 +289,13 @@ class CVFConnector(BaseConnector):
         slug = paper_url.rstrip("/").split("/")[-1] if paper_url else ""
         paper_id = f"cvf:{slug}" if slug else f"cvf:{re.sub(r'[^a-z0-9]', '', title.lower())[:40]}"
 
+        # The listing links the arXiv version for many papers; keep its ID so
+        # dedup links the two records by ID instead of by title.
+        arxiv_id = arxiv_id_from_url(rec.get("arxiv_url", ""))
+
         return Paper(
             id=paper_id,
+            canonical_id=arxiv_canonical_id(arxiv_id) if arxiv_id else "",
             source="cvf",
             source_type="conference",
             title=title,

@@ -28,6 +28,12 @@ from src.dedup.semantic import (
     Encoder,
     load_sentence_transformer,
 )
+from src.dedup.versions import (
+    canonical_arxiv_id,
+    finalise_versions,
+    link_versions,
+    note_arxiv_id,
+)
 from src.normalization.schema import Paper
 
 log = logging.getLogger(__name__)
@@ -95,6 +101,7 @@ def _merge(winner: Paper, loser: Paper) -> Paper:
         winner.affiliations_raw = loser.affiliations_raw
     if not winner.citations and loser.citations:
         winner.citations = loser.citations
+    link_versions(winner, loser)
     return winner
 
 
@@ -147,7 +154,8 @@ class Deduplicator:
         result: list[Paper] = []
 
         for paper in papers:
-            aid = _arxiv_id(paper)
+            aid = canonical_arxiv_id(paper) or _arxiv_id(paper)
+            note_arxiv_id(paper, aid)
             if aid and aid in arxiv_index:
                 existing = result[arxiv_index[aid]]
                 if _completeness(paper) > _completeness(existing):
@@ -211,4 +219,4 @@ class Deduplicator:
                 else:
                     result[best_match] = _merge(existing, result[i])
 
-        return [result[i] for i in kept]
+        return [finalise_versions(result[i]) for i in kept]

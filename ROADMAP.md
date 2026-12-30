@@ -77,9 +77,9 @@ place to start contributing; see [CONTRIBUTING.md](CONTRIBUTING.md) and the
   - Influential citations
   - Paper ancestry / descendant graphs
 - [ ] **Paper lifecycle tracking**
-  - Link arXiv preprint → accepted conference version
-  - "First seen / accepted at" timeline
-  - Maturity stage auto-classification
+  - [x] Link arXiv preprint → accepted conference version (`versions`, `canonical_id`)
+  - [x] "First seen / accepted at" timeline (`first_seen`, `accepted_at`, shown on paper cards)
+  - [ ] Maturity stage auto-classification
 
 ---
 

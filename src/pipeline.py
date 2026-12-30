@@ -187,6 +187,29 @@ def _load_complete_archive(source_type: str) -> list[Paper] | None:
     return papers
 
 
+_VERSION_FIELDS = ("canonical_id", "versions", "first_seen", "accepted_at")
+
+
+def _carry_version_fields(archive: list[Paper], saved: list[Paper]) -> list[Paper]:
+    """Copy version fields from the committed JSON DB onto Railway archive rows.
+
+    The Railway table has no columns for ``versions`` / ``first_seen`` /
+    ``accepted_at`` / ``canonical_id``, so rows loaded from it come back
+    without them. Without this, a conference-sync run would forget every
+    preprint linked in earlier runs once that preprint left the arXiv window.
+    Only empty fields on the archive row are filled.
+    """
+    by_id = {p.id: p for p in saved if p.id}
+    for paper in archive:
+        old = by_id.get(paper.id)
+        if old is None:
+            continue
+        for name in _VERSION_FIELDS:
+            if not getattr(paper, name) and getattr(old, name):
+                setattr(paper, name, getattr(old, name))
+    return archive
+
+
 # A past block needs at least this many archived papers to count as settled.
 # Any smaller and it was a partial fetch (keyword search, abstract cap, an API
 # outage), and skipping it would freeze the gap forever: NeurIPS 2025 sat at
@@ -577,8 +600,14 @@ def run_pipeline(
             # merge with these; conference/arXiv rows are preserved, not dropped.
             # Prefer the complete Railway archive (so skipped venue/years and the
             # journal long-tail are restored in full); fall back to capped JSON.
-            existing_conf    = conf_archive if conf_archive is not None else _load_conference_papers()
-            existing_journals = journal_archive if journal_archive is not None else _load_journal_papers()
+            existing_conf = (
+                _carry_version_fields(conf_archive, _load_conference_papers())
+                if conf_archive is not None else _load_conference_papers()
+            )
+            existing_journals = (
+                _carry_version_fields(journal_archive, _load_journal_papers())
+                if journal_archive is not None else _load_journal_papers()
+            )
             existing_arxiv   = _load_arxiv_papers(max_age_days=max_age_days)
             all_papers = all_papers + existing_conf + existing_journals + existing_arxiv
         else:

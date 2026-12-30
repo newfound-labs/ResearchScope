@@ -247,6 +247,31 @@ instruct = load_dataset("kishormorol/researchscope-papers",
 
 OpenAlex keyword and concept searches assign a venue rank when the full source name matches a known title or alias, ignoring case. Other venues keep their OpenAlex names and have no rank.
 
+### Paper versions
+
+When dedup merges two records of one paper, such as an arXiv preprint and its CVPR version, it keeps
+both as versions of one paper instead of dropping one. Paper cards then show a timeline such as
+"arXiv Mar 2025 → CVPR 2025". Semantic Scholar (`externalIds.ArXiv`), the CVF listing (its arXiv
+link) and OpenAlex (an arXiv DOI or an `arxiv.org` open-access link) keep the arXiv ID they see, so
+the records are linked by ID rather than by title.
+
+| Field | Type | Default | Meaning |
+|---|---|---|---|
+| `canonical_id` | str | `""` | Same for every version of one work: `arxiv:<id>`, else `doi:<doi>`, else the record `id` |
+| `versions` | list of objects | `[]` | Every linked record, oldest first; empty unless two or more were linked. Keys: `id`, `source`, `source_type`, `venue`, `year`, `date`, `url` |
+| `first_seen` | str | `""` | Earliest date (`YYYY-MM-DD`) a source gave for any version |
+| `accepted_at` | str | `""` | Venue and year of the earliest peer-reviewed version, e.g. `CVPR 2025` |
+
+Dates come only from sources that give one: arXiv (first submission) and OpenReview (publication
+timestamp). The other connectors know only the year, so their versions have an empty `date`.
+`accepted_at` is set only from a record fetched from a conference, journal or workshop listing, and
+is empty otherwise. It is not an acceptance date.
+
+The fields are in `papers_db.json`, `conferences_db.json`, `journals_db.json`, `papers.json`,
+`conferences.json` and `journals.json` (the last five leave out empty `versions`, `first_seen` and
+`accepted_at`). Records written before these fields existed load with the defaults. The Hugging
+Face dataset, the search index and the Railway database do not carry them.
+
 ---
 
 ## Project Layout

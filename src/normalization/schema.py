@@ -24,7 +24,7 @@ def _now_iso() -> str:
 class Paper:
     # ── identity ────────────────────────────────────────────────────────────
     id: str = ""                     # version-specific, e.g. "arxiv:2501.12345v2"
-    canonical_id: str = ""           # dedup-stable ID (same work across sources)
+    canonical_id: str = ""           # dedup-stable ID: "arxiv:<id>" | "doi:<doi>" | id
     source: str = ""                 # "arxiv" | "acl_anthology" | …
     source_type: str = "preprint"    # "preprint" | "conference" | "workshop" | "journal"
 
@@ -44,6 +44,16 @@ class Paper:
     paper_url: str = ""
     pdf_url: str = ""
     citations: int = 0
+
+    # ── versions / lifecycle (filled by dedup: src/dedup/versions.py) ───
+    # Every source record linked into this paper, oldest first; empty unless at
+    # least two records were linked. Each entry has the keys id, source,
+    # source_type, venue, year (int), date ("YYYY-MM-DD" or "") and url.
+    versions: list[dict[str, Any]] = field(default_factory=list)
+    # Earliest date a source gave for any version ("YYYY-MM-DD"), or "".
+    first_seen: str = ""
+    # "<venue> <year>" of the earliest peer-reviewed version, or "".
+    accepted_at: str = ""
 
     # ── topics / tags ────────────────────────────────────────────────────────
     topics: list[str] = field(default_factory=list)   # topic-cluster IDs
@@ -132,6 +142,13 @@ class Paper:
             _map = {"beginner": "L1", "intermediate": "L2", "advanced": "L3", "frontier": "L4"}
             data = dict(data, difficulty_level=_map.get(data.get("difficulty", ""), "L2"))
         filtered = {k: v for k, v in data.items() if k in known}
+        # Version fields are optional: records written before they existed, or
+        # by a store that does not carry them, load with the defaults.
+        if not isinstance(filtered.get("versions", []), list):
+            filtered.pop("versions")
+        for key in ("first_seen", "accepted_at"):
+            if filtered.get(key, "") is None:
+                filtered.pop(key)
         return cls(**filtered)
 
 
