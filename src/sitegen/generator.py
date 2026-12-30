@@ -180,9 +180,12 @@ class SiteGenerator:
         "tweet_thread", "linkedin_post", "newsletter_blurb", "video_script_outline",
         "plain_english_explanation", "technical_summary", "score_breakdown",
         "research_gap_signals", "limitations", "future_work",
-        "canonical_id", "author_ids", "affiliations_raw", "lab_ids", "university_ids",
+        "author_ids", "affiliations_raw", "lab_ids", "university_ids",
         "cluster_id", "prerequisites", "fetched_at",
     }
+    # Version fields (issue #71) are left out of slim records when empty, to
+    # keep the size down; Paper.from_dict fills the defaults back in.
+    _OMIT_IF_EMPTY = ("versions", "first_seen", "accepted_at")
 
     @staticmethod
     def _slim_author(author: Author) -> dict:
@@ -202,6 +205,9 @@ class SiteGenerator:
         d = paper.to_dict()
         for f in cls._STRIP_FIELDS:
             d.pop(f, None)
+        for f in cls._OMIT_IF_EMPTY:
+            if not d.get(f):
+                d.pop(f, None)
         return d
 
     @staticmethod

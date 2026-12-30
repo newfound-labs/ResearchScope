@@ -17,6 +17,7 @@ from datetime import datetime, timezone
 from typing import Any
 
 from src.connectors.base import BaseConnector
+from src.normalization.arxiv_ids import arxiv_canonical_id, arxiv_id_from_url
 from src.normalization.schema import Paper
 
 log = logging.getLogger(__name__)
@@ -206,8 +207,16 @@ def _work_to_paper(work: dict[str, Any]) -> Paper | None:
         "conference" if source.get("type") in {"conference"} else "preprint"
     )
 
+    # An arXiv DOI (10.48550/arXiv.<id>) or an arxiv.org open-access link names
+    # the arXiv version of this work; keep its ID so dedup links them by ID.
+    arxiv_id = (
+        arxiv_id_from_url(f"doi.org/{doi}" if doi else "")
+        or arxiv_id_from_url(pdf_url)
+    )
+
     return Paper(
         id=f"openalex:{oa_id}",
+        canonical_id=arxiv_canonical_id(arxiv_id) if arxiv_id else "",
         source="openalex",
         source_type=source_type,
         title=title,

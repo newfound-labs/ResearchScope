@@ -101,7 +101,8 @@ Each connector is responsible for:
 The `Paper` dataclass in `src/normalization/schema.py` is the single shared data model. Key design decisions:
 
 - All fields have safe defaults (no required fields) so connectors can populate what they know
-- `canonical_id` is separate from `id` — same research work may appear as arXiv preprint and later as conference paper
+- `canonical_id` is separate from `id` — same research work may appear as arXiv preprint and later as conference paper. Dedup sets it to `arxiv:<id>`, else `doi:<doi>`, else `id`
+- `versions`, `first_seen` and `accepted_at` record the linked versions of a paper (`src/dedup/versions.py`); see "Paper versions" in the README for their exact meaning
 - `score_breakdown` is a nested dict storing component-level scores for transparency
 - Backward-compat properties (`url`, `difficulty`) are computed from canonical fields
 

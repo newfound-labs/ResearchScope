@@ -172,6 +172,7 @@
     &middot; MIT License &copy; 2026 Md Kishor Morol
   </p>
 </footer>
+<script src="assets/js/paper-versions.js"></script>
 <script src="assets/js/app.js?v=ui-integrity-18"></script>
 <script src="assets/js/library.js"></script>
 <script src="assets/js/railway-api.js?v=20260718-auth-expiry"></script>
@@ -233,6 +234,7 @@ function renderRows(papers, startIdx=0) {
       <td class="hidden md:table-cell text-xs" style="color:var(--rs-muted)">
         ${escHtml(p.venue||'')} ${p.year||''}
         ${p.conference_rank?`<br>${rankBadge(p.conference_rank)}`:''}
+        ${versionTimelineHtml(p)?`<br>${versionTimelineHtml(p)}`:''}
       </td>
       <td class="hidden sm:table-cell">${tagChips(tags.slice(0,3))}</td>
       <td>${difficultyBadge(p)}</td>

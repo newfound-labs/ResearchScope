@@ -182,6 +182,7 @@
   </p>
 </footer>
 
+<script src="assets/js/paper-versions.js"></script>
 <script src="assets/js/app.js?v=ui-integrity-18"></script>
 <script src="assets/js/library.js"></script>
 <script src="assets/js/chat-arxiv-core.js?v=20260718-paper-chat"></script>
@@ -280,6 +281,7 @@ function renderRows(papers, startIdx = 0) {
       </td>
       <td class="hidden md:table-cell text-xs" style="color:var(--rs-muted)">
         ${escHtml(p.venue||'')} ${p.year||''}
+        ${versionTimelineHtml(p)?`<br>${versionTimelineHtml(p)}`:''}
         ${p.conference_rank ? `<br>${rankBadge(p.conference_rank)}` : ''}
       </td>
       <td class="hidden sm:table-cell">${tagChips(tags.slice(0,3))}</td>
