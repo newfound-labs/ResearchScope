@@ -417,13 +417,14 @@ or `title+abstract`) and the blocking limits (`year_window`, `max_block`). Each 
 is compared only with papers that share a title bigram or the same first-author
 surname within `year_window` years (at most `max_block` of them), not with the whole
 corpus. Embeddings are cached in `data/dedup_embeddings.npz` by paper id and a hash
-of the model and text, so unchanged papers are not re-embedded.
+of the model and text. The cache stores the same float32 vectors used for matching
+so that rounding on disk cannot move a score across the merge threshold. Older
+float16 caches are rebuilt once. Set `cache_path: ""` to disable disk caching.
 
 If `sentence-transformers` is not installed, the model cannot be loaded, or encoding
 fails, the pipeline logs one warning and uses the Jaccard path. CI does not install
-the extra. The default model and threshold have not yet been measured: the embedding
-path with a real model has not been run, and both values should be tuned on the
-labelled pair set (#69) before the flag is switched on.
+the extra. The default model and threshold still need evaluation on the labelled
+pair set (#69) before enabling embeddings by default.
 
 ---
 
