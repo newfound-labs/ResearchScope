@@ -12,6 +12,7 @@ import sys
 import types
 from pathlib import Path
 
+import numpy as np
 import pytest
 
 from src.dedup.deduplicator import Deduplicator
@@ -420,6 +421,36 @@ class TestFallback:
 
 
 class TestCache:
+    def test_reload_keeps_the_uncached_decision(self, tmp_path: Path) -> None:
+        # The second vector's cosine rounds from 0.899996 to 0.900020 in float16.
+        calls: list[int] = []
+
+        def encode(texts: list[str]) -> list[list[float]]:
+            calls.append(len(texts))
+            return [[1.0, 0.0], [0.9, 0.4359]]
+
+        cfg = DedupConfig(
+            method="embedding", threshold=0.90, cache_path=str(tmp_path / "emb.npz")
+        )
+        for _ in range(2):
+            dedup = Deduplicator.from_config(cfg, encoder=encode)
+            papers = _paraphrase_pair()
+            expected = _ids(papers)
+            assert _ids(dedup.deduplicate(papers)) == expected
+        assert calls == [2]
+
+    def test_half_precision_cache_is_refreshed_once(self, tmp_path: Path) -> None:
+        path = tmp_path / "emb.npz"
+        np.savez_compressed(
+            path, ids=["a"], keys=["k"], vecs=np.ones((1, 2), np.float16)
+        )
+        cache = EmbeddingCache.load(path)
+        assert cache.get("a", "k") is None
+        vector = np.array([0.9, 0.4359], dtype=np.float32)
+        cache.put("a", "k", vector)
+        cache.save(path)
+        np.testing.assert_array_equal(EmbeddingCache.load(path).get("a", "k"), vector)
+
     def test_cache_avoids_re_embedding_and_tracks_abstract(self, tmp_path):
         path = tmp_path / "emb.npz"
         enc = FakeEncoder()

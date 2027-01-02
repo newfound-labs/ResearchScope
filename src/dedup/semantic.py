@@ -208,8 +208,13 @@ class EmbeddingCache:
             return cache
         try:
             with np.load(path, allow_pickle=False) as z:
-                for pid, key, vec in zip(z["ids"], z["keys"], z["vecs"]):
-                    cache._entries[str(pid)] = (str(key), vec.astype(np.float32))
+                vecs = z["vecs"]
+                # Upcasting the old float16 cache cannot recover lost precision.
+                if vecs.dtype != np.float32:
+                    log.info("[dedup] rebuilding %s embedding cache", vecs.dtype)
+                    return cache
+                for pid, key, vec in zip(z["ids"], z["keys"], vecs):
+                    cache._entries[str(pid)] = (str(key), vec)
         except Exception as exc:  # noqa: BLE001
             log.warning(
                 "[dedup] ignoring unreadable embedding cache %s (%s)", path, exc
@@ -219,7 +224,7 @@ class EmbeddingCache:
         return cache
 
     def save(self, path: Path | str) -> None:
-        """Write the cache as compressed ``.npz`` (float16 to keep it small)."""
+        """Keep the float32 precision used for cosine comparisons across runs."""
         if not self._entries:
             return
         path = Path(path)
@@ -229,7 +234,7 @@ class EmbeddingCache:
             path,
             ids=np.array(ids),
             keys=np.array([self._entries[i][0] for i in ids]),
-            vecs=np.stack([self._entries[i][1] for i in ids]).astype(np.float16),
+            vecs=np.stack([self._entries[i][1] for i in ids]),
         )
         self.dirty = False
 
