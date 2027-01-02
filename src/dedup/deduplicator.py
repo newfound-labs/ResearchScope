@@ -40,8 +40,14 @@ def _normalise_title(title: str) -> str:
     return re.sub(r"\s+", " ", title).strip()
 
 
-_ARXIV_URL_RE = re.compile(r"arxiv\.org/abs/(\d{4}\.\d{4,5})", re.IGNORECASE)
-_ARXIV_ID_RE  = re.compile(r"^arxiv:(\d{4}\.\d{4,5})", re.IGNORECASE)
+_ARXIV_BARE_ID = r"(?:\d{4}\.\d{4,5}|[a-z-]+(?:\.[a-z-]+)?/\d{7})"
+_ARXIV_URL_RE = re.compile(
+    rf"(?:(?:^|://|\.)arxiv\.org/(?:abs|pdf)/"
+    rf"|(?:^|://|\.)doi\.org/10\.48550/arxiv\.)"
+    rf"({_ARXIV_BARE_ID})(?:v\d+)?(?:\.pdf)?/?(?:[?#].*)?$",
+    re.IGNORECASE,
+)
+_ARXIV_ID_RE = re.compile(rf"^arxiv:({_ARXIV_BARE_ID})(?:v\d+)?$", re.IGNORECASE)
 
 
 def _arxiv_id(paper: Paper) -> str | None:
@@ -49,12 +55,14 @@ def _arxiv_id(paper: Paper) -> str | None:
     # arXiv-sourced papers: id = "arxiv:2501.12345v2"
     m = _ARXIV_ID_RE.match(paper.id)
     if m:
-        return m.group(1)
-    # S2/conference papers whose paper_url points to arXiv
-    if paper.paper_url:
-        m = _ARXIV_URL_RE.search(paper.paper_url)
+        return m.group(1).lower()
+    # S2/OpenAlex/conference papers whose paper_url or pdf_url points to arXiv
+    for url in (paper.paper_url, paper.pdf_url):
+        if not url:
+            continue
+        m = _ARXIV_URL_RE.search(url.strip())
         if m:
-            return m.group(1)
+            return m.group(1).lower()
     return None
 
 
