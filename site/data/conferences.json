@@ -260,8 +260,8 @@
       "Model Compression",
       "RL",
       "Deep Reinforcement Learning",
-      "Reinforcement Learning",
-      "Continual RL"
+      "Continual RL",
+      "Reinforcement Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -356,10 +356,10 @@
     "topics": [],
     "tags": [
       "GNNs",
-      "Cell dynamics",
-      "Flow matching",
+      "Graph Neural Networks",
       "Dynamics",
-      "Graph Neural Networks"
+      "Flow matching",
+      "Cell dynamics"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L4",
@@ -779,10 +779,10 @@
     "topics": [],
     "tags": [
       "bilevel optimization",
-      "single-loop",
       "Hessian-free",
+      "constrained optimization",
       "gap function",
-      "constrained optimization"
+      "single-loop"
     ],
     "paper_type": "theory",
     "difficulty_level": "L3",
@@ -1245,9 +1245,9 @@
     "tags": [
       "Diffusion",
       "Model Compression",
+      "Quantization",
       "Acceleration",
-      "Diffusion Models",
-      "Quantization"
+      "Diffusion Models"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -1545,10 +1545,10 @@
     "topics": [],
     "tags": [
       "RL",
-      "Bayesian Reinforcement Learning",
-      "Reinforcement Learning Theory",
       "Reward Hacking",
-      "Reinforcement Learning"
+      "Bayesian Reinforcement Learning",
+      "Reinforcement Learning",
+      "Reinforcement Learning Theory"
     ],
     "paper_type": "theory",
     "difficulty_level": "L3",
@@ -2583,8 +2583,8 @@
       "Multimodal",
       "Evaluation",
       "Meta Learning; Deep Learning Architecture; General Machine Learning",
-      "Benchmarking & Evaluation",
-      "Multimodal Learning"
+      "Multimodal Learning",
+      "Benchmarking & Evaluation"
     ],
     "paper_type": "theory",
     "difficulty_level": "L1",
@@ -3246,8 +3246,8 @@
     "tags": [
       "RL",
       "Evaluation",
-      "Reinforcement Learning",
       "Large Scale Training",
+      "Reinforcement Learning",
       "Benchmarking & Evaluation"
     ],
     "paper_type": "systems",
@@ -3520,10 +3520,10 @@
     "topics": [],
     "tags": [
       "LLMs",
-      "Transformer Architectures",
-      "Transformer models",
       "Inference efficiency",
-      "Text generation APIs"
+      "Text generation APIs",
+      "Transformer Architectures",
+      "Transformer models"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -3894,9 +3894,9 @@
     "topics": [],
     "tags": [
       "RL",
-      "inverse reinforcement learning",
+      "Reinforcement Learning",
       "meta learning",
-      "Reinforcement Learning"
+      "inverse reinforcement learning"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -4038,8 +4038,8 @@
     "topics": [],
     "tags": [
       "Robotics",
-      "Learning from demonstration",
       "Dynamical system",
+      "Learning from demonstration",
       "Safe imitation learning",
       "Robotics & Embodied AI"
     ],
@@ -4180,8 +4180,8 @@
       "Prompting",
       "Info Extraction",
       "bilevel optimization",
-      "convergence analysis",
-      "Prompting & In-Context Learning"
+      "Prompting & In-Context Learning",
+      "convergence analysis"
     ],
     "paper_type": "theory",
     "difficulty_level": "L3",
@@ -5085,8 +5085,8 @@
       "LLMs",
       "Reasoning",
       "Self-Supervised",
-      "NLP",
-      "Reasoning & Chain-of-Thought"
+      "Reasoning & Chain-of-Thought",
+      "NLP"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -5130,10 +5130,10 @@
     "topics": [],
     "tags": [
       "RAG",
-      "Physics-based Deep Learning",
-      "Retrieval-Augmented Generation",
+      "Physics Simulations",
       "Meta-Learning",
-      "Physics Simulations"
+      "Physics-based Deep Learning",
+      "Retrieval-Augmented Generation"
     ],
     "paper_type": "theory",
     "difficulty_level": "L3",
@@ -5649,8 +5649,8 @@
     "tags": [
       "LLMs",
       "Continual Learning",
-      "Large Language Models",
-      "NLP"
+      "NLP",
+      "Large Language Models"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -6142,8 +6142,8 @@
     "tags": [
       "Transformers",
       "RL",
-      "Transformer Architectures",
       "in-context learning",
+      "Transformer Architectures",
       "Reinforcement Learning"
     ],
     "paper_type": "methods",
@@ -6892,8 +6892,8 @@
       "VLMs",
       "RL",
       "Robotics",
-      "Vision-Language Models",
-      "Reinforcement Learning"
+      "Reinforcement Learning",
+      "Vision-Language Models"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -7612,8 +7612,8 @@
       "RL",
       "Evaluation",
       "Reinforcement Learning",
-      "Model-based Reinforcement Learning; Reward Shaping; Reward Smoothing",
-      "Benchmarking & Evaluation"
+      "Benchmarking & Evaluation",
+      "Model-based Reinforcement Learning; Reward Shaping; Reward Smoothing"
     ],
     "paper_type": "methods",
     "difficulty_level": "L1",
@@ -8630,9 +8630,9 @@
     "tags": [
       "RL",
       "generative model",
-      "Model-based reinforcement learning",
       "bi-level optimization",
-      "Reinforcement Learning"
+      "Reinforcement Learning",
+      "Model-based reinforcement learning"
     ],
     "paper_type": "theory",
     "difficulty_level": "L3",
@@ -8680,8 +8680,8 @@
       "Biomedical AI",
       "Fairness & Ethics",
       "Biomedical & Clinical AI",
-      "Bias, Fairness & Ethics",
-      "molecular dynamics"
+      "molecular dynamics",
+      "Bias, Fairness & Ethics"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -8727,8 +8727,8 @@
     "topics": [],
     "tags": [
       "Evaluation",
-      "AutoML",
       "Out-of-distribution Detection",
+      "AutoML",
       "Meta-learning",
       "Benchmarking & Evaluation"
     ],
@@ -9451,8 +9451,8 @@
       "Prompting",
       "Transformers",
       "RL",
-      "Generalization",
-      "Prompting & In-Context Learning"
+      "Prompting & In-Context Learning",
+      "Generalization"
     ],
     "paper_type": "systems",
     "difficulty_level": "L1",
@@ -9546,8 +9546,8 @@
       "LLMs",
       "Reasoning",
       "Large Language Models",
-      "NLP",
-      "Reasoning & Chain-of-Thought"
+      "Reasoning & Chain-of-Thought",
+      "NLP"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -10263,9 +10263,9 @@
     "tags": [
       "RL",
       "Evaluation",
+      "maximum entropy heterogeneous-agent mirror learning",
       "Reinforcement Learning",
-      "Benchmarking & Evaluation",
-      "maximum entropy heterogeneous-agent mirror learning"
+      "Benchmarking & Evaluation"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -11352,8 +11352,8 @@
       "LLMs",
       "Fine-Tuning",
       "Multimodal",
-      "Fine-Tuning & PEFT",
-      "Multimodal Large Language Model"
+      "Multimodal Large Language Model",
+      "Fine-Tuning & PEFT"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L2",
@@ -12449,8 +12449,8 @@
     "topics": [],
     "tags": [
       "Self-Supervised",
-      "Graph Neural Network; Graph Dataset Condensation",
-      "Self-Supervised & Contrastive Learning"
+      "Self-Supervised & Contrastive Learning",
+      "Graph Neural Network; Graph Dataset Condensation"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L1",
@@ -12927,8 +12927,8 @@
       "VLMs",
       "Text-to-Image",
       "Transformers",
-      "autoregressive models",
-      "Diffusion Models"
+      "Diffusion Models",
+      "autoregressive models"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -13903,8 +13903,8 @@
     "topics": [],
     "tags": [
       "LLMs",
-      "Large Language Models",
-      "NLP"
+      "NLP",
+      "Large Language Models"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -14443,8 +14443,8 @@
       "LLMs",
       "Reasoning",
       "Evaluation",
-      "Benchmarking & Evaluation",
-      "Reasoning & Chain-of-Thought"
+      "Reasoning & Chain-of-Thought",
+      "Benchmarking & Evaluation"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -14740,9 +14740,9 @@
     "topics": [],
     "tags": [
       "LLMs",
+      "Benchmark",
       "Language Model Agents",
       "Risk",
-      "Benchmark",
       "Cybersecurity"
     ],
     "paper_type": "methods",
@@ -15506,9 +15506,9 @@
     "tags": [
       "Info Extraction",
       "RL",
-      "empirical Bayes",
       "maximum entropy",
-      "Reinforcement Learning"
+      "Reinforcement Learning",
+      "empirical Bayes"
     ],
     "paper_type": "methods",
     "difficulty_level": "L4",
@@ -15550,9 +15550,9 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Online Learning",
+      "Dynamic Environments",
       "Non-convexity",
-      "Dynamic Environments"
+      "Online Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L4",
@@ -15567,10 +15567,10 @@
     "summary": "This paper considers the problem of online learning with non-convex loss functions in dynamic environments. Recently, Suggala and Netrapalli [2020] demonstrated that follow the perturbed leader (FTPL) can achieve optimal regret for non-convex losses, but their results are limited to static environments.",
     "key_contribution": "Recently, Suggala and Netrapalli [2020] demonstrated that follow the perturbed leader (FTPL) can achieve optimal regret for non-convex losses, but their results are limited to static environments.",
     "why_it_matters": "Online Non-convex Learning in Dynamic Environments represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Online Learning.",
+    "content_hook": "A new paper that could change how we think about Dynamic Environments.",
     "one_line_takeaway": "Recently, Suggala and Netrapalli [2020] demonstrated that follow the perturbed leader (FTPL) can achieve optimal regret…",
     "biggest_caveat": "but their results are limited to static environments.",
-    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Online Learning.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Dynamic Environments.",
     "url": "https://openreview.net/forum?id=DrQXDKbGgy",
     "difficulty": "frontier"
   },
@@ -15651,10 +15651,10 @@
     "topics": [],
     "tags": [
       "Fine-Tuning",
-      "Fine-Tuning & PEFT",
-      "linear speedup",
       "Federated bilevel optimization",
-      "system-level heterogeneity"
+      "linear speedup",
+      "system-level heterogeneity",
+      "Fine-Tuning & PEFT"
     ],
     "paper_type": "theory",
     "difficulty_level": "L3",
@@ -15896,8 +15896,8 @@
     "tags": [
       "Transformers",
       "Transformer Architectures",
-      "Panoptic segmentation",
-      "efficient models"
+      "efficient models",
+      "Panoptic segmentation"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -16310,9 +16310,9 @@
     "tags": [
       "RL",
       "Adversarial",
+      "Adversarial Robustness",
       "MPC",
-      "optimal control",
-      "Adversarial Robustness"
+      "optimal control"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -16732,9 +16732,9 @@
     "tags": [
       "LLMs",
       "AI Agents",
+      "AI Agents & Tool Use",
       "Large Language Models",
-      "NLP",
-      "AI Agents & Tool Use"
+      "NLP"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -16748,7 +16748,7 @@
     "evidence_strength": 0.0,
     "summary": "The rapid advancement of large language models (LLMs) has significantly enhanced the capabilities of agents across various tasks. However, existing agentic systems, whether based on fixed pipeline algorithms or pre-defined meta-learning frameworks, cannot search the whole agent design space due to the restriction of human-designed components, and thus might miss the more optimal agent design.",
     "key_contribution": "In this paper, we introduce Godel Agent, a self-evolving framework inspired by the Godel Machine, enabling agents to recursively improve themselves without relying on predefined routines or fixed optimization algorithms.",
-    "why_it_matters": "Godel Agent: A Self-Referential Agent Framework for Recursively Self-Improvement advances our understanding of large language models, which are reshaping how we build AI systems and interact with knowledge.",
+    "why_it_matters": "Godel Agent: A Self-Referential Agent Framework for Recursively Self-Improvement moves AI from passive text generators to active problem-solvers that use tools and reason over time.",
     "content_hook": "A new paper that could change how we think about LLMs.",
     "one_line_takeaway": "In this paper, we introduce Godel Agent, a self-evolving framework inspired by the Godel Machine, enabling agents to…",
     "biggest_caveat": "cannot search the whole agent design space due to the restriction of human-designed components, and thus might miss the more optimal agent design.",
@@ -17875,6 +17875,51 @@
     "difficulty": "intermediate"
   },
   {
+    "id": "pmlr:v306:dong26m.html",
+    "source": "pmlr",
+    "source_type": "conference",
+    "title": "Mean Flow Policy Optimization",
+    "abstract": "Diffusion models have recently emerged as expressive policy representations for online reinforcement learning (RL). However, their iterative generative processes introduce substantial training and inference overhead. To overcome this limitation, we propose to represent policies using MeanFlow models, a class of few-step flow-based generative models, to improve training and inference efficiency over diffusion-based RL approaches. To promote exploration, we optimize MeanFlow policies under the maximum entropy RL framework via soft policy iteration, and address two key challenges specific to MeanFlow policies: action likelihood evaluation and soft policy improvement. Experiments on MuJoCo, DeepMind Control Suite and HumanoidBench benchmarks demonstrate that our method, Mean Flow Policy Optimization (MFPO), achieves performance comparable to or exceeding current diffusion-based baselines while considerably reducing training and inference time. Our code is available at https://github.com/dongxiaoyi-xyz/MFPO.",
+    "authors": [
+      "Xiaoyi Dong",
+      "Xi Sheryl Zhang",
+      "Jian Cheng"
+    ],
+    "year": 2026,
+    "published_date": "2026-01-01",
+    "venue": "ICML",
+    "conference_rank": "A*",
+    "presentation_type": "",
+    "paper_url": "https://proceedings.mlr.press/v306/dong26m.html",
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/dong26m/dong26m.pdf",
+    "citations": 0,
+    "topics": [],
+    "tags": [
+      "Diffusion",
+      "RL",
+      "Evaluation"
+    ],
+    "paper_type": "methods",
+    "difficulty_level": "L1",
+    "difficulty_reason": "Applied NLP/ML topic (Evaluation) with no advanced math.",
+    "maturity_stage": "emerging",
+    "paper_score": 4.61,
+    "read_first_score": 5.24,
+    "content_potential_score": 0.84,
+    "interestingness_score": 2.73,
+    "hype_score": 0.0,
+    "evidence_strength": 0.0,
+    "summary": "Diffusion models have recently emerged as expressive policy representations for online reinforcement learning (RL). However, their iterative generative processes introduce substantial training and inference overhead.",
+    "key_contribution": "However, their iterative generative processes introduce substantial training and inference overhead.",
+    "why_it_matters": "Mean Flow Policy Optimization represents a meaningful contribution to its field and opens new research directions.",
+    "content_hook": "A new paper that could change how we think about Diffusion.",
+    "one_line_takeaway": "However, their iterative generative processes introduce substantial training and inference overhead.",
+    "biggest_caveat": "However, their iterative generative processes introduce substantial training and inference overhead.",
+    "read_this_if": "Read this if you are a beginner and want to understand recent progress in Diffusion.",
+    "url": "https://proceedings.mlr.press/v306/dong26m.html",
+    "difficulty": "beginner"
+  },
+  {
     "id": "s2:eabfc1846af8f09d6c65e45cb04f83fa397f6799",
     "source": "semantic_scholar",
     "source_type": "conference",
@@ -18164,51 +18209,6 @@
     "difficulty": "intermediate"
   },
   {
-    "id": "pmlr:v306:dong26m.html",
-    "source": "pmlr",
-    "source_type": "conference",
-    "title": "Mean Flow Policy Optimization",
-    "abstract": "Diffusion models have recently emerged as expressive policy representations for online reinforcement learning (RL). However, their iterative generative processes introduce substantial training and inference overhead. To overcome this limitation, we propose to represent policies using MeanFlow models, a class of few-step flow-based generative models, to improve training and inference efficiency over diffusion-based RL approaches. To promote exploration, we optimize MeanFlow policies under the maximum entropy RL framework via soft policy iteration, and address two key challenges specific to MeanFlow policies: action likelihood evaluation and soft policy improvement. Experiments on MuJoCo, DeepMind Control Suite and HumanoidBench benchmarks demonstrate that our method, Mean Flow Policy Optimization (MFPO), achieves performance comparable to or exceeding current diffusion-based baselines while considerably reducing training and inference time. Our code is available at https://github.com/dongxiaoyi-xyz/MFPO.",
-    "authors": [
-      "Xiaoyi Dong",
-      "Xi Sheryl Zhang",
-      "Jian Cheng"
-    ],
-    "year": 2026,
-    "published_date": "2026-01-01",
-    "venue": "ICML",
-    "conference_rank": "A*",
-    "presentation_type": "",
-    "paper_url": "https://proceedings.mlr.press/v306/dong26m.html",
-    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/dong26m/dong26m.pdf",
-    "citations": 0,
-    "topics": [],
-    "tags": [
-      "Diffusion",
-      "RL",
-      "Evaluation"
-    ],
-    "paper_type": "methods",
-    "difficulty_level": "L1",
-    "difficulty_reason": "Applied NLP/ML topic (Evaluation) with no advanced math.",
-    "maturity_stage": "emerging",
-    "paper_score": 4.61,
-    "read_first_score": 5.24,
-    "content_potential_score": 0.84,
-    "interestingness_score": 2.73,
-    "hype_score": 0.0,
-    "evidence_strength": 0.0,
-    "summary": "Diffusion models have recently emerged as expressive policy representations for online reinforcement learning (RL). However, their iterative generative processes introduce substantial training and inference overhead.",
-    "key_contribution": "However, their iterative generative processes introduce substantial training and inference overhead.",
-    "why_it_matters": "Mean Flow Policy Optimization represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Diffusion.",
-    "one_line_takeaway": "However, their iterative generative processes introduce substantial training and inference overhead.",
-    "biggest_caveat": "However, their iterative generative processes introduce substantial training and inference overhead.",
-    "read_this_if": "Read this if you are a beginner and want to understand recent progress in Diffusion.",
-    "url": "https://proceedings.mlr.press/v306/dong26m.html",
-    "difficulty": "beginner"
-  },
-  {
     "id": "openreview:YfKNaRktan",
     "source": "openreview",
     "source_type": "conference",
@@ -18292,8 +18292,8 @@
       "Prompting",
       "Transformers",
       "Self-Supervised",
-      "In-Context Learning",
-      "Prompting & In-Context Learning"
+      "Prompting & In-Context Learning",
+      "In-Context Learning"
     ],
     "paper_type": "theory",
     "difficulty_level": "L1",
@@ -18711,10 +18711,10 @@
     "topics": [],
     "tags": [
       "Prompting",
-      "Bilevel Optimization",
       "Machine Learning",
+      "Prompting & In-Context Learning",
       "Meta Learning",
-      "Prompting & In-Context Learning"
+      "Bilevel Optimization"
     ],
     "paper_type": "theory",
     "difficulty_level": "L3",
@@ -18939,8 +18939,8 @@
     "tags": [
       "Info Extraction",
       "Evaluation",
-      "Computer Science",
-      "Mathematics"
+      "Mathematics",
+      "Computer Science"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -20034,8 +20034,8 @@
     "topics": [],
     "tags": [
       "Evaluation",
-      "Computer Science",
-      "Mathematics"
+      "Mathematics",
+      "Computer Science"
     ],
     "paper_type": "theory",
     "difficulty_level": "L3",
@@ -20359,8 +20359,8 @@
       "Reasoning",
       "Knowledge Graphs",
       "Evaluation",
-      "Benchmarking & Evaluation",
-      "Knowledge Graphs & Representation"
+      "Knowledge Graphs & Representation",
+      "Benchmarking & Evaluation"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -20458,8 +20458,8 @@
     "tags": [
       "Evaluation",
       "Embeddings",
-      "Text Embeddings & Semantic Similarity",
       "near-duplicate detection",
+      "Text Embeddings & Semantic Similarity",
       "Benchmarking & Evaluation"
     ],
     "paper_type": "benchmark",
@@ -21334,8 +21334,8 @@
     "topics": [],
     "tags": [
       "RL",
-      "Visual Active Search",
-      "Reinforcement Learning"
+      "Reinforcement Learning",
+      "Visual Active Search"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -21383,8 +21383,8 @@
     "tags": [
       "LLMs",
       "RLHF",
-      "Large Language Models",
       "Multi-Agent System; Planning",
+      "Large Language Models",
       "RLHF & Preference Alignment"
     ],
     "paper_type": "systems",
@@ -23379,8 +23379,8 @@
       "LLMs",
       "Reasoning",
       "Large Language Models",
-      "NLP",
-      "Reasoning & Chain-of-Thought"
+      "Reasoning & Chain-of-Thought",
+      "NLP"
     ],
     "paper_type": "methods",
     "difficulty_level": "L2",
@@ -23808,8 +23808,8 @@
       "LLMs",
       "Reasoning",
       "AI Agents",
-      "Language Model Agents",
-      "Reasoning & Chain-of-Thought"
+      "Reasoning & Chain-of-Thought",
+      "Language Model Agents"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -26324,8 +26324,8 @@
     "tags": [
       "Self-Supervised",
       "Evaluation",
-      "Self-Supervised & Contrastive Learning",
       "Self-Supervised Learning",
+      "Self-Supervised & Contrastive Learning",
       "Benchmarking & Evaluation"
     ],
     "paper_type": "benchmark",
@@ -27338,8 +27338,8 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "Computer Science",
-      "Engineering"
+      "Engineering",
+      "Computer Science"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -27354,10 +27354,10 @@
     "summary": "Imagine being in a crowded space where people speak a different language and having hearables that transform the auditory space into your native language, while preserving the spatial cues for all speakers. We introduce spatial speech translation, a novel concept for hearables that translate speakers in the wearer’s environment, while maintaining the direction and unique voice characteristics of each speaker in the binaural output.",
     "key_contribution": "We introduce spatial speech translation, a novel concept for hearables that translate speakers in the wearer’s environment, while maintaining the direction and unique voice characteristics of each speaker in the binaural output.",
     "why_it_matters": "Spatial Speech Translation: Translating Across Space With Binaural Hearables represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about Computer Science.",
+    "content_hook": "A new paper that could change how we think about Engineering.",
     "one_line_takeaway": "We introduce spatial speech translation, a novel concept for hearables that translate speakers in the wearer’s…",
     "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Computer Science.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in Engineering.",
     "url": "https://arxiv.org/abs/2504.18715",
     "difficulty": "frontier"
   },
@@ -27865,10 +27865,10 @@
     "topics": [],
     "tags": [
       "RL",
+      "TD-Learning with function approximation",
       "maximum-likelihood estimation",
       "deep reinforcement learning",
-      "Reinforcement Learning",
-      "TD-Learning with function approximation"
+      "Reinforcement Learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -28346,9 +28346,9 @@
     "topics": [],
     "tags": [
       "RL",
+      "Reinforcement Learning",
       "Meta Reinforcement Learning",
-      "Meta-RL",
-      "Reinforcement Learning"
+      "Meta-RL"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -28492,8 +28492,8 @@
     "topics": [],
     "tags": [
       "LLMs",
-      "Large Language Models",
-      "NLP"
+      "NLP",
+      "Large Language Models"
     ],
     "paper_type": "systems",
     "difficulty_level": "L2",
@@ -29129,10 +29129,10 @@
     "topics": [],
     "tags": [
       "Robotics",
-      "Imitation Learning",
       "Active Imitation Learning",
-      "Navigation",
-      "Interactive Learning"
+      "Interactive Learning",
+      "Imitation Learning",
+      "Navigation"
     ],
     "paper_type": "dataset",
     "difficulty_level": "L2",
@@ -29234,8 +29234,8 @@
       "LLMs",
       "Fairness & Ethics",
       "Evaluation",
-      "AI Deception",
-      "Benchmarking & Evaluation"
+      "Benchmarking & Evaluation",
+      "AI Deception"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -29388,9 +29388,9 @@
     "tags": [
       "Info Extraction",
       "RL",
-      "compositional optimization; nonsmooth analysis",
+      "Information Extraction",
       "Reinforcement Learning",
-      "Information Extraction"
+      "compositional optimization; nonsmooth analysis"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -30402,8 +30402,8 @@
     "tags": [
       "Fine-Tuning",
       "Evaluation",
-      "Fine-Tuning & PEFT",
-      "Benchmarking & Evaluation"
+      "Benchmarking & Evaluation",
+      "Fine-Tuning & PEFT"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -30450,8 +30450,8 @@
       "LLMs",
       "Prompting",
       "Large Language Models",
-      "NLP",
-      "Prompting & In-Context Learning"
+      "Prompting & In-Context Learning",
+      "NLP"
     ],
     "paper_type": "methods",
     "difficulty_level": "L1",
@@ -31931,8 +31931,8 @@
     "tags": [
       "Model Compression",
       "machine learning force fields",
-      "graph neural networks",
       "Model Compression & Efficiency",
+      "graph neural networks",
       "knowledge distillation"
     ],
     "paper_type": "systems",
@@ -31979,9 +31979,9 @@
     "tags": [
       "Prompting",
       "Diffusion",
-      "prototype",
+      "Prompting & In-Context Learning",
       "Diffusion Models",
-      "Prompting & In-Context Learning"
+      "prototype"
     ],
     "paper_type": "methods",
     "difficulty_level": "L1",
@@ -31995,7 +31995,7 @@
     "evidence_strength": 0.0,
     "summary": "Prototype-based meta-learning has emerged as a powerful technique for addressing few-shot learning challenges. However, estimating a deterministic prototype using a simple average function from a limited number of examples remains a fragile process.",
     "key_contribution": "To overcome this limitation, we introduce ProtoDiff, a novel framework that leverages a task-guided diffusion model during the meta-training phase to gradually generate prototypes, thereby providing efficient class representations.",
-    "why_it_matters": "ProtoDiff: Learning to Learn Prototypical Networks by Task-Guided Diffusion pushes the frontier of generative AI, enabling higher-quality and more controllable content creation.",
+    "why_it_matters": "ProtoDiff: Learning to Learn Prototypical Networks by Task-Guided Diffusion unlocks new capabilities from existing models without any additional training.",
     "content_hook": "A new paper that could change how we think about Prompting.",
     "one_line_takeaway": "To overcome this limitation, we introduce ProtoDiff, a novel framework that leverages a task-guided diffusion model…",
     "biggest_caveat": "However, estimating a deterministic prototype using a simple average function from a limited number of examples remains a fragile process.",
@@ -33583,9 +33583,9 @@
     "topics": [],
     "tags": [
       "Robotics",
+      "imitation learning",
       "policy transfer",
       "transfer learning",
-      "imitation learning",
       "Robotics & Embodied AI"
     ],
     "paper_type": "methods",
@@ -33694,9 +33694,9 @@
     "tags": [
       "Reasoning",
       "Evaluation",
+      "Reasoning & Chain-of-Thought",
       "NLP",
-      "Benchmarking & Evaluation",
-      "Reasoning & Chain-of-Thought"
+      "Benchmarking & Evaluation"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -33741,8 +33741,8 @@
     "tags": [
       "3D Vision",
       "Continual Learning",
-      "Meta-Learning; Continual Learning; 3D Vision; Neural Radiance Fields;",
-      "3D Vision & Scene Understanding"
+      "3D Vision & Scene Understanding",
+      "Meta-Learning; Continual Learning; 3D Vision; Neural Radiance Fields;"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -33794,9 +33794,9 @@
     "tags": [
       "LLMs",
       "AI Safety",
-      "data extraction",
       "privacy",
-      "language models"
+      "language models",
+      "data extraction"
     ],
     "paper_type": "systems",
     "difficulty_level": "L3",
@@ -33895,9 +33895,9 @@
     "tags": [
       "Object Detection",
       "Fairness & Ethics",
-      "Bargaining Game",
       "Meta-Learning",
-      "Object Detection & Segmentation"
+      "Object Detection & Segmentation",
+      "Bargaining Game"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -34041,9 +34041,9 @@
     "tags": [
       "NLG",
       "Evaluation",
+      "Benchmarking & Evaluation",
       "NLP",
-      "Natural Language Generation",
-      "Benchmarking & Evaluation"
+      "Natural Language Generation"
     ],
     "paper_type": "benchmark",
     "difficulty_level": "L1",
@@ -34088,8 +34088,8 @@
     "topics": [],
     "tags": [
       "LLMs",
-      "Large Language Models",
-      "NLP"
+      "NLP",
+      "Large Language Models"
     ],
     "paper_type": "theory",
     "difficulty_level": "L3",
@@ -34134,8 +34134,8 @@
       "Fairness & Ethics",
       "byzantine robust learning",
       "Bias, Fairness & Ethics",
-      "stochastic convex optimization",
-      "online convex optimization"
+      "online convex optimization",
+      "stochastic convex optimization"
     ],
     "paper_type": "theory",
     "difficulty_level": "L2",
@@ -34977,10 +34977,10 @@
     "topics": [],
     "tags": [
       "RL",
-      "Reinforcement Learning",
-      "episodic incentive",
       "episodic control",
-      "state embedding"
+      "state embedding",
+      "episodic incentive",
+      "Reinforcement Learning"
     ],
     "paper_type": "theory",
     "difficulty_level": "L3",
@@ -35877,9 +35877,9 @@
     "tags": [
       "Fairness & Ethics",
       "large-scale optimization",
-      "Bias, Fairness & Ethics",
       "bi-level optimization",
-      "meta learning"
+      "meta learning",
+      "Bias, Fairness & Ethics"
     ],
     "paper_type": "systems",
     "difficulty_level": "L4",
@@ -37000,9 +37000,9 @@
     "citations": 0,
     "topics": [],
     "tags": [
+      "human-AI collaboration",
       "reinforcement learning",
-      "Bayesian policy reuse",
-      "human-AI collaboration"
+      "Bayesian policy reuse"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -37017,10 +37017,10 @@
     "summary": "In human-AI collaborative tasks, the distribution of human behavior, influenced by mental models, is non-stationary, manifesting in various levels of initiative and different collaborative strategies. A significant challenge in human-AI collaboration is determining how to collaborate effectively with humans exhibiting non-stationary dynamics.",
     "key_contribution": "Accordingly, we propose $\\textbf{C}$ollaborative $\\textbf{B}$ayesian $\\textbf{P}$olicy $\\textbf{R}$euse ($\\textbf{CBPR}$), a novel Bayesian-based framework that $\\textbf{adaptively selects optimal collaborative policies matching the current meta-task from multiple policy networks}$ instead of just selecting actions relying on a single policy network.",
     "why_it_matters": "Beyond Single Stationary Policies: Meta-Task Players as Naturally Superior Collaborators represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about reinforcement learning.",
+    "content_hook": "A new paper that could change how we think about human-AI collaboration.",
     "one_line_takeaway": "Accordingly, we propose $\\textbf{C}$ollaborative $\\textbf{B}$ayesian $\\textbf{P}$olicy $\\textbf{R}$euse…",
     "biggest_caveat": "Results may not generalise beyond the tested benchmarks.",
-    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in reinforcement learning.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in human-AI collaboration.",
     "url": "https://openreview.net/forum?id=HpN4xeDJQF",
     "difficulty": "frontier"
   },
@@ -38129,9 +38129,9 @@
     "tags": [
       "LLMs",
       "Info Extraction",
+      "Information Extraction",
       "Large Language Models",
-      "NLP",
-      "Information Extraction"
+      "NLP"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -38369,11 +38369,11 @@
     "citations": 0,
     "topics": [],
     "tags": [
-      "regret bounds",
       "non-convex online meta learning",
+      "meta learning theory",
       "PAC-Bayes generalization bound",
-      "piecewise-Lipschitz/non-Lipschitz functions",
-      "meta learning theory"
+      "regret bounds",
+      "piecewise-Lipschitz/non-Lipschitz functions"
     ],
     "paper_type": "theory",
     "difficulty_level": "L4",
@@ -38388,10 +38388,10 @@
     "summary": "Online-Within-Online (OWO) meta learning stands for the online multi-task learning paradigm in which both tasks and data within each task become available in a sequential order. In this work, we study the OWO meta learning of the initialization and step size of within-task online algorithms in the non-convex setting, and provide improved regret bounds under mild assumptions of loss functions.",
     "key_contribution": "Then, we propose a new algorithm of regret $O((\\frac{\\log{T}}{T}+V)\\sqrt{m})$ for non-convex OWO meta learning.",
     "why_it_matters": "Improved Regret Bounds for Non-Convex Online-Within-Online Meta Learning represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about regret bounds.",
+    "content_hook": "A new paper that could change how we think about non-convex online meta learning.",
     "one_line_takeaway": "Then, we propose a new algorithm of regret $O((\\frac{\\log{T}}{T}+V)\\sqrt{m})$ for non-convex OWO meta learning.",
     "biggest_caveat": "butions include investigating how to attain generalization bounds for statistical meta learning via regret analysis.",
-    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in regret bounds.",
+    "read_this_if": "Read this if you are a researcher at the frontier and want to understand recent progress in non-convex online meta learning.",
     "url": "https://openreview.net/forum?id=pA8Q5WiEMg",
     "difficulty": "frontier"
   },
@@ -38465,8 +38465,8 @@
       "RL",
       "neuroscience",
       "temporal-difference learning",
-      "reinforcement learning",
-      "Reinforcement Learning"
+      "Reinforcement Learning",
+      "reinforcement learning"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -38514,8 +38514,8 @@
     "tags": [
       "RL",
       "Interpretability",
-      "Meta-Black-Box Optimization",
       "Symbolic Equation Learning",
+      "Meta-Black-Box Optimization",
       "Black-Box Optimization"
     ],
     "paper_type": "methods",
@@ -39735,9 +39735,9 @@
     "citations": 0,
     "topics": [],
     "tags": [
+      "Meta-Causal Reasoning",
       "System Dynamics",
       "Agent Behavior",
-      "Meta-Causal Reasoning",
       "Meta-Causality"
     ],
     "paper_type": "methods",
@@ -39753,10 +39753,10 @@
     "summary": "Most work on causality in machine learning assumes that causal relationships are driven by a constant underlying process. However, the flexibility of agents' actions or tipping points in the environmental process can change the qualitative dynamics of the system.",
     "key_contribution": "To analyze these qualitative changes on the causal graph, we propose the concept of meta-causal states, which groups classical causal models into clusters based on equivalent qualitative behavior and consolidates specific mechanism parameterizations.",
     "why_it_matters": "Systems with Switching Causal Relations: A Meta-Causal Perspective represents a meaningful contribution to its field and opens new research directions.",
-    "content_hook": "A new paper that could change how we think about System Dynamics.",
+    "content_hook": "A new paper that could change how we think about Meta-Causal Reasoning.",
     "one_line_takeaway": "To analyze these qualitative changes on the causal graph, we propose the concept of meta-causal states, which groups…",
     "biggest_caveat": "However, the flexibility of agents' actions or tipping points in the environmental process can change the qualitative dynamics of the system.",
-    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in System Dynamics.",
+    "read_this_if": "Read this if you are familiar with ML and want to understand recent progress in Meta-Causal Reasoning.",
     "url": "https://openreview.net/forum?id=J9VogDTa1W",
     "difficulty": "intermediate"
   },
@@ -39783,9 +39783,9 @@
     "tags": [
       "Info Extraction",
       "Federated Learning",
-      "differential privacy",
       "Causality",
-      "treatment effect estimation"
+      "treatment effect estimation",
+      "differential privacy"
     ],
     "paper_type": "methods",
     "difficulty_level": "L3",
@@ -39832,8 +39832,8 @@
       "LLMs",
       "Reasoning",
       "Evaluation",
-      "Benchmarking & Evaluation",
-      "Reasoning & Chain-of-Thought"
+      "Reasoning & Chain-of-Thought",
+      "Benchmarking & Evaluation"
     ],
     "paper_type": "methods",
     "difficulty_level": "L4",
@@ -40525,9 +40525,9 @@
     "topics": [],
     "tags": [
       "RL",
-      "Generative Flow Networks",
       "Generative Models",
       "Exploration",
+      "Generative Flow Networks",
       "Reinforcement Learning"
     ],
     "paper_type": "theory",

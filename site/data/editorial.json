@@ -1,6 +1,31 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "top_papers": [
+    {
+      "id": "arxiv:2612.49083",
+      "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+      "authors": [
+        "Anikait Singh",
+        "Chelsea Finn",
+        "Aviral Kumar"
+      ],
+      "venue": "arXiv",
+      "year": 2026,
+      "tags": [
+        "LLMs",
+        "Prompting",
+        "Fine-Tuning",
+        "RL"
+      ],
+      "paper_score": 3.93,
+      "read_first_score": 4.65,
+      "content_potential_score": 1.84,
+      "difficulty_level": "L1",
+      "why_it_matters": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation represents a meaningful contribution to its field and opens new research directions.",
+      "one_line_takeaway": "We formulate this as a reward discovery setting and propose a framework, Meta-Rubrics, which infers a reward function,…",
+      "content_hook": "A new paper that could change how we think about LLMs.",
+      "paper_url": "https://arxiv.org/abs/2612.49083"
+    },
     {
       "id": "arxiv:2608.02271",
       "title": "Z-PEFT: Zero-shot Backdoor Detection in Parameter-Efficient Fine-Tuning via Canonical Spectral Signatures",
@@ -61,7 +86,7 @@
         "Reasoning",
         "Fine-Tuning",
         "QA",
-        "Artificial Intelligence"
+        "Machine Learning"
       ],
       "paper_score": 3.73,
       "read_first_score": 5.21,
@@ -96,77 +121,52 @@
       "one_line_takeaway": "We introduce agentic meta-reasoning, an inference-time harness that makes these choices an explicit and structured…",
       "content_hook": "A new paper that could change how we think about Reasoning.",
       "paper_url": "https://arxiv.org/abs/2609.38147"
-    },
-    {
-      "id": "arxiv:2611.22132",
-      "title": "DailyBrick: Language-Guided Synthesis of Brick Assembly Instructions",
-      "authors": [
-        "Hang Zhang",
-        "Qijian Tian",
-        "Yuan Xie"
-      ],
-      "venue": "arXiv",
-      "year": 2026,
-      "tags": [
-        "LLMs",
-        "Long Context",
-        "AI Agents",
-        "Robotics"
-      ],
-      "paper_score": 3.71,
-      "read_first_score": 4.57,
-      "content_potential_score": 1.0,
-      "difficulty_level": "L2",
-      "why_it_matters": "DailyBrick: Language-Guided Synthesis of Brick Assembly Instructions advances machine perception, enabling better visual understanding in real-world applications.",
-      "one_line_takeaway": "We introduce DailyBrick , a multi-stage agentic system that produces a LEGO model together with a brick-by-brick…",
-      "content_hook": "A new paper that could change how we think about LLMs.",
-      "paper_url": "https://arxiv.org/abs/2611.22132"
     }
   ],
   "underrated_paper": {
-    "id": "arxiv:2608.02271",
-    "title": "Z-PEFT: Zero-shot Backdoor Detection in Parameter-Efficient Fine-Tuning via Canonical Spectral Signatures",
-    "paper_score": 3.89,
+    "id": "arxiv:2612.49083",
+    "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+    "paper_score": 3.93,
     "citations": 0,
     "reason": "Strong paper score with low citation count — possibly underexposed.",
-    "paper_url": "https://arxiv.org/abs/2608.02271"
+    "paper_url": "https://arxiv.org/abs/2612.49083"
   },
   "breakout_author": {
-    "author_id": "chuanxiao_xiao",
-    "name": "Chuanxiao Xiao",
-    "momentum_score": 6.48,
-    "paper_count": 8,
+    "author_id": "chong_cheng",
+    "name": "Chong Cheng",
+    "momentum_score": 6.37,
+    "paper_count": 7,
     "topics": [
-      "Heterojunction",
-      "Energy conversion efficiency",
-      "Phase (matter)"
+      "Reactive oxygen species",
+      "Antioxidant",
+      "Redox"
     ],
-    "reason": "Rising researcher with momentum score 6.5/10."
+    "reason": "Rising researcher with momentum score 6.4/10."
   },
   "rising_lab": {
     "lab_id": "meta_ai__fair",
     "name": "Meta AI (FAIR)",
     "momentum_score": 10.0,
-    "paper_count": 11608,
+    "paper_count": 4463,
     "topics": [
-      "Achromatic lens",
       "Single-mode optical fiber",
+      "Optical fiber",
       "Materials science"
     ]
   },
   "emerging_trend": {
-    "topic_id": "computer_science",
-    "name": "Computer Science",
+    "topic_id": "evaluation",
+    "name": "Evaluation",
     "trend_score": 10.0,
-    "paper_count": 34836,
-    "gap_summary": "No explicit gaps extracted yet for Computer Science."
+    "paper_count": 7998,
+    "gap_summary": "No explicit gaps extracted yet for Evaluation."
   },
   "research_gap": {
-    "gap_id": "e13eca17-f138-47f5-9bfb-4431e7e8962b",
+    "gap_id": "7a3c6549-abe7-4e3f-b7ad-f71f2738ce44",
     "topic": "LLMs",
     "title": "Challenging to collect at scale",
     "description": "challenging to collect at scale, we propose careful design choices to construct synthetic preference datasets for personalization, generating over 1M synthetic personalized preferences using publicly available LLMs.",
-    "frequency": 6870,
+    "frequency": 1987,
     "starter_idea": "Fine-tune an open-source LLM on a domain-specific dataset and evaluate factuality.",
     "gap_type": "explicit"
   }
